@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Stormclaw-Ursine?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de8890c51396e-IAD",
+      "cf-ray": "a622a6cfacc94bce-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:15:19 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:05 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=CmiogY90SZ3Yg98yP2ejHpOWrDH.112idWyNuESMFA4-1794406519.2112274-1.0.1.1-SHX3q652gpISTnGN6yieMbNDIPtj5ZOz7xutEz3uRXxJZzq.n33T3muHTTi4s7PiALGEcfqExXk7KVpEsUmGtEWrr_5XaMbbrbb6T2GnU4SeFCPuVoyT.WiHMZ9jsMp_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:45:19 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=_CzCGaF_TenYexIt_GmlzrzPfhVr_ZfyUN3X2_wMGhA-1795966205.3829002-1.0.1.1-JQogfkiw5u8j15ZXDv3pxSwn62UNWnTh6.CISbiwVTYvIZ1Dyom7IImTDD5T_jzQPZmkYARlBz9QcLs4Ee2rt2r16hgxS_H4aKPkxTPFCyHaaylmAdrRCMo5Sc2JQSJE; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:05 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

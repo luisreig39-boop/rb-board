@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Body-Rune?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de76e8ce55001-IAD",
+      "cf-ray": "a622a5b9ef7e4c92-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:14:34 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:29:20 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=TXBb.QGX.X8fcnVkcXI4ZXr03M87Ei9ADTNTACrp2D0-1794406474.003515-1.0.1.1-tQIPnGxS2JMbUQhz8CL_6UJf6WfSJt1eQs5QPGkIIdp_j6phrpSYMQkFHB3eWXd4LYjZY6UU_bOZ2N5S_pt4nlFI7cgQz164272mvJUJ35oQZO4XgBjV7_hXexll84Iv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:44:34 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=L8Zhnu7y8RfhgdJanpXQMK380VcOuPz6tQEocRATZnA-1795966160.9501195-1.0.1.1-odKAO5clTrnAFO1s3fROu9hUTfqhFWYD2f26.IJXz3PKcsROuTaRR2PW7OhPalOOktLBS6SM4lureo3K79BfKvljsjOatuyPnKKzDhKgp.d43_TlKc3YaGyW107uMobr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 15:59:20 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

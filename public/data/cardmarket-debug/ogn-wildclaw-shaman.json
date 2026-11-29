@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Wildclaw-Shaman?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de989cf68de83-IAD",
+      "cf-ray": "a622a7caaad0ae26-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:16:00 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:45 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=XGXXlmzLeNdb75R7u.Hf0LyMQO6JL.3XHJ519gkeLNY-1794406560.2908642-1.0.1.1-C2ta6ytzruJo5VrftiwXNywMIwgnN_RGCzhCrDc0R4DKrCdYSOM2.0O1WUM5qGuW7Svfj_Sq571OZg.SyYZWBiRVkgP4D0o.882R.mjNrpjA1murhI2q7csbTZZbd6_H; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:46:00 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=yWxg5FVYPIT7.IcWYuHWnls4m3WTFsaKi13Y3j8HkGY-1795966245.5454035-1.0.1.1-wSXlC_bwjdqKHzS9.kLh_SkvUmL.lrFbVCX272rXmATl39xZkdLeA8bsKXnQ1IvGs7THIfXfXpqIy5hEaWpA4WiyZQptr72gSE9tvCQ2BC13U34g.9.VqGTPdtbojfbc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:45 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Bilgewater-Bully?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de757aae25001-IAD",
+      "cf-ray": "a622a59eea1d4cb7-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:14:30 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:29:16 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=5ImL99YSSTxJJA_M2MvZeUZwmYIkHUOgfwLSAqRnVoo-1794406470.3487866-1.0.1.1-JHHO7kkFiqK8bdC_gN3z.xB9i0ocNQvhn.y2Z4B8JfWvMG8D5EW5n3LEKi.joT7CYxh1B3cV8fsDyVH9yhTMqQiQLnjMgeON1nRBASoOTvNjk6MNd3QsDCbBNHbbCbt5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:44:30 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=VCkvq.cJfOxoQDtcvcrfZYZKHYOt9fsq9SVpkQBNwxY-1795966156.6227684-1.0.1.1-g7FUekr5rH7vZpYSkB9ViKQDDu1lA3ry.O.ijmOAa156ei0LFf0VgyzwPs_ipTWSUao3XIGDYgjmsGFLBs9rUWSHuMfJ7nEZ1a9H_BNEl1_rx0ctcmdX4ffQ79oy5m3N; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 15:59:16 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

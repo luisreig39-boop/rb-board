@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Cannon-Barrage?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de789bd02396e-IAD",
+      "cf-ray": "a622a5d30f724c92-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:14:38 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:29:24 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=iTcBktuVvviPxBvkKn5V4C5rI_yhh2W.MH3IFHpDgjU-1794406478.3593884-1.0.1.1-Y1k3_oAket_Vm.FB9kdM1Ra3v.QoIMbX14Ku.dEHoa3lZ6zLr22yxg0ouRAjZylZDmnWDzzCxKHI2TJcfg_bxUierd.AXXQvsuwv5T4e1h50XYqXJa5DO6f4Y6lmEKgx; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:44:38 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=6ehjgdrQuk81HnIenksVeZFOwGlIFKCLi1zv7ZETp2Y-1795966164.9653177-1.0.1.1-otA4BS_qmVxh0FhWPEVcgJ1YL_rocGO20D1w78NB_yiGpu23G5g2pFA0rT2S8cMHkEa3M14rNTW787KFgaTCfSdbfpxFX4KU_j.jY05WySUKTCjjAA6.9jPMSuXqZCd5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 15:59:24 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Kinkou-Monk?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de8ecd858d5d0-IAD",
+      "cf-ray": "a622a72f8f244c92-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:15:35 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:20 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Xd1gj6QY6c6bnDsHjyOxL1ycOYg0EwRICCqDwrZiies-1794406535.1811652-1.0.1.1-V.PUcl9dA6TCXyX5nnQZGqMmK7QMV1itzzx9sjx8XVpxNT5ltZ4wJ7KnOTyKOWyMMKn0BPggY9y4AIUAzTSgfekQDdqItJE0PHh8TbpOZVwHmijQPYHGn2xPQAFmWAyN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:45:35 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=nPlWHm392Q3W66.nRmdsPw9VQChNQunDKmE3dexDTr0-1795966220.7282007-1.0.1.1-O3QZ4tFb3jk6I2410mSX3B_ZUIRrxtneZYVbB8p8Ja.YgYDHXR2wqu3J1op1ULpvJFcbZy9FkXFwhf4jVHcqwZdyKiAVpcSN5L66jg7dpcAL8CU8gdj8kuE2AKdXintt; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:20 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

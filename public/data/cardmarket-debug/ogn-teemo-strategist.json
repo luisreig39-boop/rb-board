@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Teemo-Strategist?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de6f2bc63396e-IAD",
+      "cf-ray": "a622a53d5cccffae-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:14:14 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:29:01 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=1T0Hcp2Qpwm.LDr_lx8JDH7xKARPkRbpxjgjRV4z5tQ-1794406454.203859-1.0.1.1-kd6PYfVMGcZps3h2SMETM9x6GvFkf0bHk8wlH_A2Dbym3K762kT4HT3.mJnhYvR2lhSswYysjFmYdqtAf8FA7m68pmPZdP0oed0AdqppHTNq7C8jONiFZWLNheCcDwtU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:44:14 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=RH9Vt7gsnA3b7Etk_luxj4JSQWky2xDmJPy3dVn0.84-1795966141.01936-1.0.1.1-knQj4yE9qP8_7LyM1L9WiM7MVhPyFnnHc_RxVx0bX0dPAK5oZpwk6UsgDZWT5k6Ik9HbiL5WKYvn2yETuf094qolWz.T9x28tfOi3LiuolRb6nHljC9jeDyrmblfW0Sh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 15:59:01 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Carnivorous-Snapvine?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de9bcbbf62d85-IAD",
+      "cf-ray": "a622a7fe1f324c92-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:16:08 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:53 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=9YsjPMh9TIUMNIVuk9iJ6RGxiAUlbA90gzjvIH_Yx5s-1794406568.436742-1.0.1.1-Pa96_t6fzWJNkm3BmVpv95IndiWFz2JWtO6a8dl3ADDsljFcu4e3VGR6NZJeF8Nngk_1ebLEJp26OA6Leq1pWJKYog8tTRLl9eYQTmTuRQKedlnICbheYBMS5bgziJay; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:46:08 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=p48uy37YNbmlFRBW6HeWGwm3uAcYWpB_P4Fpj8JIfSM-1795966253.7780945-1.0.1.1-CXDaMqMn89dwdflKyC8l3KlWxd.L6tcnv_IJ2Ow4rr8R3P2PQ77kdW0qWYQdgoLrsLoPyKm0SgU8ybIWvA0OBpYUVgoDYHQKCJEh8Frmgf46UveLhhGEluIAy3RKQKId; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:53 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

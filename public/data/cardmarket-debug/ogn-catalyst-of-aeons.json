@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Catalyst-of-Aeons?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de8a299546fa3-IAD",
+      "cf-ray": "a622a6e8af524bce-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:15:23 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:09 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=8,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=iVR0vbkIQtxjlcixcQOzNWAHTq5sbL02z_7SN2v30Io-1794406523.302045-1.0.1.1-g.i_HbwVORvpe.RBXh06h49z5ClQtbz4vJLe76V6fiZ014VDb_P0DBacjW0XfQ2wnk1nvs6nR9KzuclmLt8n76Gm94.jxHYEIHaQsN60q4g4RRLZz.95mO5_qWNClvFc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:45:23 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=FLgY5Lp3W3LTO3Be0PRTpPGBkYVqA0IZxAYHafiAEgk-1795966209.382398-1.0.1.1-MJE7V8NZbfcK85p92vUxUreq3X_tV62xIBuciZJ5Vmff8z6cqLYrH7UYczMC9.qEswA0j7XOps_DPZK8PrcI9yp4_8gM8H4S0uuOVDMSrY029rpaC2VT8qloA1SGt.iE; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:09 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

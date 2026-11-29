@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Herald-of-Scales?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de8d5a838d5d0-IAD",
+      "cf-ray": "a622a719094e4c92-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:15:31 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:17 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=zxPVuAQxAxd5AtmhC.MruMj0qoyKS5gP3s.zTz3d7nc-1794406531.4680564-1.0.1.1-3aDknTH3HtYMEemLUx414cCi_woxT53T4zXnEi8wA3Aml2179gUhYxEofhXWjNZy1Wr1No.EfeNumoZMAL7HM6fNR.ZJn2.7G9nsuuXAu.hQM8zbkjmxT2K0LpbMDpjq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:45:31 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=r40g0OnF6OcEgp1dy8wAG_yG472wnO01494jUi4km9I-1795966217.1234868-1.0.1.1-SwPl9zrpyfNo.osz30qW1c9umu7UzfHvNhF632ltFz9vo8Z29mhbnUf.Klp81A8zxzkcy8jxQzTR3hTRhYbTGTENW4CJHqTqbCwQ05kUDULPE_fzMDs.qqaZJ47lMg5G; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:17 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

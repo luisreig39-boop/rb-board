@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Kraken-Hunter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de9d6e9cce9c2-IAD",
+      "cf-ray": "a622a8192d3a4bce-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:16:12 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:58 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=9VXOQRRnsBq0u6XMtviyG8qt8RNupwzLEFLuW3mbwb0-1794406572.6329308-1.0.1.1-lC15Dl8aEnbZUYqO91EuKf4lVruj8BOFvAE.I5QOj8CVQeDmu0oFZlw.rDWibMHDyrTRZnGdROORmwoWFg97QB2HSpUdNU5nAdIJB5V2KRa52iykVTWeCISR0OB6DjIF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:46:12 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=s9puKStUEv4cjx2T07ojSTSHYlhHl.MEpXCID7M9VNw-1795966258.1113803-1.0.1.1-9uGEuerJb385TBV2nsI.bBWodpkcGJ38z.G9XAWbRJpFT0cVMAMyxaKrymAq8WNHbmOhUcbIlAvdHbwgUBVqDjPdNFv7FeYoSp5PH1uAUXcylenEMlzt76Y3BVurP9_8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:58 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

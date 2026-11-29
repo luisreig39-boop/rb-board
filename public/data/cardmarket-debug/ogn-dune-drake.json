@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Dune-Drake?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de7f2eee2e9c2-IAD",
+      "cf-ray": "a622a638e9d7fb43-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:14:55 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:29:41 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=SEewVleBODuX8wyd30N6_EvVjMKVP4mh.kwi0KkGWHw-1794406495.1893692-1.0.1.1-ou1.4_hJEzlEvRnyM_FU.sj8RCIeQNEx20dTD.FT18hwJJ.WBSZzyhdzS_EO9bgU4Oh22misagNx_zteryDUHPgXdwRbM4AmPjfZwrqP.sXXBa0HsD3c42JlR1kPopko; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:44:55 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=y83qC_mghkjQvWlTq7I2X9vlQposRv0G01WNt1FpGpY-1795966181.2652042-1.0.1.1-lspSO3cfvYLTgyQ2_zXCoKlaE.xDUPHw2Ekbu6x3ryqV57eePxh6BxUghhiAVgiHNQlJGqpeR44wmPepx4Me97x5ldFchzXaXEojtMmlH7jQP5dv6NGx43Vft7Gzd0LT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 15:59:41 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Pakaa-Cub?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de854b9497100-IAD",
+      "cf-ray": "a622a69928611ccd-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:15:10 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:29:56 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ZD5XHTQvtZoMfBLZgOy3zs6m6TCrxuV4rFqdu3EbPnY-1794406510.8357058-1.0.1.1-BXANWl3OUUJ7R2Fon3R2Y1cHbaPl4dPZZ.pqIRbgHUW8d0Z.J9Ddf6cB7w6LJsUKGuQ2WU_z3pwNtNaev5nRrvWyToZu6QYAQ6fb_TacBzp23b20t90jnZThcDbxwAgi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:45:10 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=CiKlfDtRHJ9KXDVQuTPZ6sGsniitsxibGF2V.r1qvLc-1795966196.661937-1.0.1.1-EnaFa76dQEl4cEK31sgbqRsPaZEcXjoVtvB5zGj.KAZYLo8AIGDHkSGzIuWyC8bUt6d2CvXW7kXlCTPn4iOxydlxbX4tGHhWAfmiBMf3D1o8net8xZS2QqKaW.eMg207; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 15:59:56 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

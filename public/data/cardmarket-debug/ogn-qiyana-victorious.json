@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Qiyana-Victorious?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58dea554a8de9c2-IAD",
+      "cf-ray": "a622a89c2d9e4bce-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:16:32 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:31:19 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=BBra9E1j9xEvQ6I_kePLdAlrz6NVyte7CHKu0JIs8P0-1794406592.8499625-1.0.1.1-96POK5puxHdY_bxACKZSeiOVfkyAU30sp6W7SfEvYEy8Bdwu1mfYghPomM7TSCvDr1TH9MmaoSreQhsUF8VoaH9MHrrPKY02YeP9yTX4PdPBOCGHLhES3ylga2VhhlQb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:46:32 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=eYWWvkqQDPpsHfyJp9CkwEk4aQIa1m5k59yyd81PBGc-1795966279.0635865-1.0.1.1-TJxnIrN5igqAJb6ydk4J_kMLflngU.s9CwipIOk5nBlTYkY5qoja0asmBlzij1ceTA949bMyQf9iYkrWBZKADDlJ_fSwjSE5UUO5zx1rFSYtYBp.VVq2hBLGEbXga9Ru; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:01:19 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

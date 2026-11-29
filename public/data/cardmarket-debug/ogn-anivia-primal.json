@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Anivia-Primal?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de9a22d9dde83-IAD",
+      "cf-ray": "a622a7e2297eae26-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:16:04 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:49 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=9,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=D88tVZ9bkOn0SU2LDfZivigb6a6c3AX85ffY30QO8QQ-1794406564.1879523-1.0.1.1-n4AxbubUbG5PIIYkxRxtW77eoU5oWdSE7HUbrzE_GGaahnjdArQjME_1IrQyPECoXDytskptW7inTcqkKSiwU9RVx9aeUnlDcwQM9o1ENoqgm5e.xw3UCWpa.Zxw3yKq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:46:04 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=O5lGZtVl_Lhoi9WYaYEnZb7PqYuUmWWjllC1hEHU13E-1795966249.306872-1.0.1.1-iT6F1QhDAz1P1GAzDbto7wvbncqx2IOADkUo4jjB_W9CYL5MiEF7SzVVY3AFURlrwod3SrperlRRBZqb0BoRSObIp1yrkWZpNokEeqGW0xZNwyoSDq7bjRC2lOTpkujx; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:49 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

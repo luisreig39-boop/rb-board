@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Mountain-Drake?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de90668a2de83-IAD",
+      "cf-ray": "a622a7497b651ccd-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:15:39 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:24 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=2F2v5X71NljtZ2w01GO0ZDCeF5V1uWSs6oGxgemdj.4-1794406539.2691705-1.0.1.1-mMWif4qw5T8bx4at.DxXu1dtww9twJPv.C51sO3IuALHhlONF7ik87YCzMSeaRbJwWFEGPCmvRNdelL0jCGAeysURmf4ioa0gb3RTRkU4sNSYyzBA_v1D3Um1a5AB8R9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:45:39 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=C6QKBy_OwIk0EaHPXo68pts6J_kffPsQ8udmg7EYK_A-1795966224.8717957-1.0.1.1-AVm8ciDLncBxVJSr9pXZPJ54udD3JTjONApxHEPO8bbjc2zQrbhbByZyqd.i_H8sGcIRsK.uCxvkZIkJ8p_J7_Vy076QzGXiywiQbZy32vzEmhhbDoGLkdcLX15N4Jur; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:24 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

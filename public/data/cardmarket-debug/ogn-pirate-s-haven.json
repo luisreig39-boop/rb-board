@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Pirates-Haven?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58de922ac77e9c2-IAD",
+      "cf-ray": "a622a7639e3cfb43-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:15:43 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:30:29 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=RZyFjcjB5ReuQ2td3scdDS_GlnWHaTDT2KctbP.SiKs-1794406543.7862165-1.0.1.1-MvP2U9Ff87Ha5X7bfQKaxL2k4g1e9tEUNfF7mhADVIcwFRt4OHx0OYZ1VxcaTJ8gqzhixQmBh2u7M5eeEcjza7XbANorS3tpv45eF1s1gyLb81QzjvAhyhVMWybB6nyp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:45:43 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=6HI4QQy9HIfEojiQjXpUe88xMnguA8pxnr5OLUpjfAg-1795966229.055013-1.0.1.1-xRgsQIIs32Rb1sLOvjf5xtz6dHB1jgH.SW4oW3egTr27jaK_xJ.NesP497BoYVsbv3YKQcr71TKUB1zcq7dQcmbJYXqWcxDpqGfBbVvR6fzJHzkmCJ.NsGONgjg4WwN_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:00:29 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

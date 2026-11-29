@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Udyr-Wildman?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a58dea88fe42de83-IAD",
+      "cf-ray": "a622a8cf397c4c92-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 11 Nov 2026 14:16:41 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 15:31:27 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=6LVn8kzqzovJL5n_rz0dupXOgXfkr9lE2HAOMpHM_50-1794406601.1216962-1.0.1.1-5NTdhSfNEAFGdIV62FrHDl08G.twFcAr9SFywSx7dvmWbHEIfku4Z7220_nVQnNYBXGXmPABPJbOftzWwtMrcae1zRG_j8YD3slRzIuGo4j62LxLY.uvopq3_Y8OzOmT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 11 Nov 2026 14:46:41 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=9eJxWFLdMJE_UUrQC5BfS5jeCQho_scwgEO5l5L6n.k-1795966287.2391198-1.0.1.1-e1yJBcpyCboJLM41VzmwQWrhAOE9ghOY9v0zdhuxsIU0c1_JQgUApiw.Bc8M4PHnadL6uzI1eS41I5sAaj9U0fDX9NY5Ln2mnGtz5svj05fCM0MqOzJX9KEkxxa8Wtl1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 29 Nov 2026 16:01:27 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
