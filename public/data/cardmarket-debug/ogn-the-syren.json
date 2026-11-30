@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/The-Syren?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5967463381d123a-ORD",
+      "cf-ray": "a62c1e803d52996a-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:08:53 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:04:39 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ffEy0pxqrD3NVCqMFzkAfMI8BpCqbStmD3Dnfqj948o-1794496133.641989-1.0.1.1-2Fy7QRBbcbKlec3MSMzURFN8AWlaoQPNwLIMenU2KO6vpRSHzc0H0FHVeZmPIcuQvpy1sPdkpXfzeYPqAXQzm.VDUAsNXcA5CbkUhJiDxpyp1rDg05GaSXoQh3IBTfmt; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:38:53 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=MNykoeB07hbZcvQ2Mf7LDQnAuLTsF1ws1ndNzvRmBLA-1796065479.7198522-1.0.1.1-uAKpibm6dFoGHfVre8N5J5z4guy7epRXGk4AW2.jvUCUVXmKzwTLJRYPYxtaeMFO7s3fO_P_v1KQeV.1A8bsmeQF5ViVriFKj14l4bJBi6KTRKxEb0qS5O5Hb9ORL2aE; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:34:39 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

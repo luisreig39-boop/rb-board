@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Miss-Fortune-Buccaneer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a596754bbeda9bd0-MSP",
+      "cf-ray": "a62c1f670b6c1f54-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:30 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:16 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=0FhwaAhxHjRIrsa282hu6V9.81CmV34_8_zXv3Uc92w-1794496170.8386452-1.0.1.1-rJWqW_JDnJUJugt2vNOmzMOEaGQc4o4mA0ysuQXUCP8kbGbDqu6Zn1PLSqzMSX8Nnl5E_oVAJCD00.dsxuFeP01PSMElG1cbkWXsvfbMqWmeIGMPoXlSuavxfPrxjkSG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:30 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Z1d5prXAjrGEUD5z6zenKfflzYuGw46CoJjemnx87hY-1796065516.6439505-1.0.1.1-bQfG02yL8eKjnwhHKBqndObrGy.3sGW1nV_7iMa_mcclNq6wiSZM2ZnsovLYzg8ZViJ8p1lImrGJO3fbswKKKLD4Ob5Cmwxn.HRCxLQtlj8rNKa0shDSnidSlIR9wP3E; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:16 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

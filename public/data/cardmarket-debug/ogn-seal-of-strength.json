@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Seal-of-Strength?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5967245585ac0b2-ORD",
+      "cf-ray": "a62c1c6ad8fec74e-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:07:26 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:03:14 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=KuELUzXxaSH6RfM7bqpzZNjaLO3zrgbceBdmXa0C5Tk-1794496046.9375248-1.0.1.1-lB3gAU7SxQr5moM27Mb8t81fDfGJCNMEQTUWLe3pKr7XhI6r1GvvF.9FVbiTYJbH379GNeEtt3KjrYl685fJ0Oe2rxXk4sj_36Hvvk98SHk.ckAJ4q7NtN.KvoBZBb_1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:37:26 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=DoHPGM23ANjXJ7zuLTw71U9qC6n.eV6rHVzZrKa1MiQ-1796065394.379402-1.0.1.1-LMPFboMFdDBOPJwnxM7IlkXNU77JRFAK9kBCLNIW.z8aiuXKlCTDN2mCuBbXoxnUTqo0s0Cv5_69A4OYTm8YqZn84VDeOrld5CpzgxRYN.nezsLjhvYl14cM_docLz6.; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:33:14 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

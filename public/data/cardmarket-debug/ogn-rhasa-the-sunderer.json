@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Rhasa-the-Sunderer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a596757f9c22872f-ORD",
+      "cf-ray": "a62c1f9a4afcdbe9-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:39 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:24 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=6rcBEJGpO.K7modxvGuV5ZzrFKQ8DOU09mTXGuDzCU4-1794496179.1415515-1.0.1.1-VBMOlkm3VaCxJoqQg0.5onVB313d8lKVtXe__E4MMnvU9SKCO3r11lYYvi7FV_7QrysK81.JvZbKKqxLDg33EOmHP6zlSuqnXPlJNmSwKMG2roaJE1AwG7KfT4k3FIvf; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:39 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=3Pn706TZ5weJw34SNwJId_L3KLxj.fJKoEvNVL0AMPo-1796065524.8452406-1.0.1.1-4Mn13f9vHVaJx7y_06mjbwr.Vi5g5ATHRaMi9CyKKcE2Hq0KmRSDlB1AdxvS0BRvQZNXNhbVglUF3y4OZRQ8gKB4IhKTNvYcR5Mw0BmwfrBnw4_zAi0bEbninMxwhpxr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:24 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Cemetery-Attendant?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a596727b5bddf370-MSP",
+      "cf-ray": "a62c1c986bfbc74e-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:07:35 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:03:21 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=66VQezAvjWKMsfP6SRzRYDM1Yzvb4vvuOxkQbFlXMnU-1794496055.578316-1.0.1.1-7EG54ib9XLP7GKWStBXe15We.1sDep0FpO.sCv1BAjJhcGJpnRQUmDsRH4T1EpPot7qpgdljCwYtcQ5qtkE1LlM7pBMsiqRWqo5Eup6PRr7HGlvusmsB1tPkoLIE7vE4; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:37:35 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=YNnmo4UMbnNSKJl4Rxl_WbJ1x7sS0Mb8M6h_BWFQT_E-1796065401.6686413-1.0.1.1-oiNCE0TSFF92sqgm132ICswhpRH5q1HdyyI9FkxOJweVkMbj0E6Z4UD3VEhwmAsfJunCfTxxtAbaskTPinacmdXI45YalpRIHqWiHxpB981eXYFqVPZsws0hMM3o3mLj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:33:21 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Sneaky-Deckhand?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a596739b7c20c0b2-ORD",
+      "cf-ray": "a62c1daaabf9cb9a-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:08:21 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:04:05 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=21,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=wi5L6EFtZipjQBSC5XRYLPaEe92m9cZvCVpYgEk__o0-1794496101.677988-1.0.1.1-E6EtI8ehNiIfFAvPFIimYA9_A4k0K0nNtl04OiZvB5QiOWLfSRdQV88i0_HxomXFPHobm0WOwIuOIfMf_GI4qwst5balZTts1KX6JBd1h_raaa5ERWS883LztiiDmmKV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:38:21 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=xbpv3VetlMQcQyjUk1UuVgPhqGCUyPG3xpjSfLSQIWQ-1796065445.5424101-1.0.1.1-4RzatM8rOveUyi1gWoP2wF1UfbjRfm3up5tzq5zfix_Br9TXQ.NDirvItmoRtYQxmiN1pUDIWsbmjLSs2yKKd1M0md6EkNL.yvt0a8NbaZkDa_dwT9XUoy8C.fZdZGYj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:34:05 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/The-Harrowing?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59675c9294eacdc-MSP",
+      "cf-ray": "a62c1feb0f57dbe9-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:50 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:37 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=s5kqtE5zMM6ZOmza.fHsiYUrWAJYtYuIIgsoEkQBnNE-1794496190.9111402-1.0.1.1-2y.FLE1JArPtrLTkIoRy9pz8Qp8OZxaUEPaKGJ49XI8DPFK9M2mFOolKQuvUoe7LkTzNQXw.dLBxIrd3Rrwep5uiFsQs64Kijp_GsPSvj3lx39V20U7wucAZU873gVe8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:50 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=_mFmtxWrgCxl2QlOtSbWAtnVkWTZQFxDws6gk1oDoE0-1796065537.7707758-1.0.1.1-MKfdtNxOUSiVxrMd6yATX9zwCy23umpnWLxqxTv9cLdWuGiIivgyiBwi_cEmn0OeNAdoe9vP4OVME2bOC1mKFbA67aYg6Q8xOuVKxNqvXL_dRVBzt0Ux.1BkVdhiIg2S; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:37 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

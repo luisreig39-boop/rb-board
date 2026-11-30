@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Teemo-Scout?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59675b2c9d1acdc-MSP",
+      "cf-ray": "a62c1fcfde57dcfa-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:47 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:33 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=88z7uUOTvTr2YEeLz_UELILd2xiYeQB5jsEfxyFSJ9c-1794496187.3325458-1.0.1.1-vfRwJz7tmciFFXQxt4Pwj5ZqnlBEDrKEhgjMU_89xHivxG_8PbG9I8Ig_xdSkojdIv3UuTmf.HnIcxfIOEzoChyLNMUSMUVc069NQOEC4W.MgXMRxeHx8Bk622nHccn8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:47 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=DsMUPa4q3JQXaEqZriUuOkA4k6dli24F1tW9qRaf.gA-1796065533.416739-1.0.1.1-ijuGrq2RvVAKMKTl5IWr6nfOdWR0Wk8QOwPFUndI0pUAC6Eg6cRIkztPmFaH6Nvy3GMDxNvHgMKER88n1VyFd0kbVmeOiyGowJ2x5PFW1r7NBeueucZrUPedHi3TG.ck; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:33 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

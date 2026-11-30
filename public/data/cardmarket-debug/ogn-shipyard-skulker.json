@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Shipyard-Skulker?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a596738389acc0b2-ORD",
+      "cf-ray": "a62c1d942b93cb9a-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:08:17 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:04:01 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=oD5Hi_kRJqspuBRaJMmdG37nijStUkPFeb0DOgDY.Q8-1794496097.8421233-1.0.1.1-aIRarGD2Pfo_DA0ZF61sCYtSpOKxKMPnpPdxiV38EMyVQhB1eixp8Fnp.93pj58DB5XVoV6M_s29r1Jaz0QKiCiAKA7a28.qdUYNQxd0hSFYw2v7cTGzRupEFEH2YJxo; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:38:17 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=vl_TejR35EqNYRz.JgLrZAKyAu73fc02RH73.EfiikI-1796065441.9436655-1.0.1.1-mHScX9pTKV_xFesFzpv9mkG7nnVX1akFVo_AGXOPle9xmvwIUEPNINucqc4vaxJei1fQPxoCBCu6Ay5izP_1KHtXHlcCyNR.YzYJSzczYpemy1y6J5rG32Jo64UOwuaz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:34:01 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

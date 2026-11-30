@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Miss-Fortune-Captain?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a596722dd873c0b2-ORD",
+      "cf-ray": "a62c1c52ebe4c74e-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:07:23 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:03:10 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=dxiJuRaoGc_yPr.HR7Dni35fH0kfMEL5ZFxd73C0dvE-1794496043.1835-1.0.1.1-B9e5PSYITm7e7xewY2PMXcgDYDsFSdpYA_nqbiEUOxx.ZJTf2V5j0QXM.SDarRxWzqzJ0x33LFjjSKaJ1Qb_5_TUBM9fSWmtfuzPU6MM6A9P0ro2oLSsKzVtqR2ZYf8G; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:37:23 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=YwZfWQo1XSSSRWb8zwnr4wSAuW.p0Muedu6XHfuaWLU-1796065390.5482147-1.0.1.1-Q6xrknPKpRkn7QXfp8yAyPB36Y0NPfCOHy7iMyfXRSaaFItdv_udy8G7H3XwAsZzTbAW02nllUSMTBzoueGWnYU2RrMdiTuVtzSBKvGuJ_XeSeDoma.2vhss7xmVsFKY; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:33:10 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

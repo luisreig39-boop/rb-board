@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Twisted-Fate-Gambler?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59675fdcd50ad0b-MSP",
+      "cf-ray": "a62c201b8a48dbe9-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:45 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=kk2XOpa5iYBiRYJf.P_ZzS0bzRG3LCm.EWwtybK8lBM-1794496199.3276913-1.0.1.1-bmJhBfEwfuIg2pY6ZKejqq_xKj4XKAudBRcX8fissvrSPlgc_Kdu2VA.mHG6GQBiAXVaFDuekclsaOiDO.qXel3_YhbFjGVpbe4vSHIBVrs5TRPZR5dBdFwyzb7RQKcU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:59 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Sc8ugGTVQ_JZQ_NEd2ytsDF0QLjH9yBrbUV3TO308bo-1796065545.5258417-1.0.1.1-NfvWJy7vbhQBS71WvKXRgtPntu8fI8TthoWM7rqi2iitcdcv7GrSyqI9nxVItHtRvG6R7I91m6mOm2v6oxZpgzNDsSs319yMgzaTGmDzgX25Z8BbhCxlizgcQ4cvxNr9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:45 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

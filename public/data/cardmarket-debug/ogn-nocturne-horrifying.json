@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Nocturne-Horrifying?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a596756598b28bdc-MSP",
+      "cf-ray": "a62c1f81de9adbe9-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:34 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:20 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=zBBKnnEoiLNAYnxZZPAadUNky2FWavI1nMGkfMlw.Sc-1794496174.9793127-1.0.1.1-AxEXFgmY7iDOkwNCq1RI_8FJejmmOm828jmoRv5IsZJPlCO8Ci2GDIzAIavo_rhDr1f7wC567hlDqrG_CAs6sV6TkHLCMlxiTYvSXIXUM6kZMdG5VSB9oM7p0KP4Vp59; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:34 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=qsVEWEEfGc_Ob8eTGqgHFesqb94Iy1U5NyFF7QqyTLA-1796065520.942105-1.0.1.1-9fzrcgBBFgUHcMwtzuTHhCFhdYK9x6Qo3RdCYNVvlkASYNHLXfr5zHQEF7Wt_XwgUT7PXvhznQyIx8cSEA2ODrED_HF3yLHwXSXVS7rw9RIcsB2p76e4DPCaMZrNc.sD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:20 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

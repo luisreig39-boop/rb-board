@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/KogMaw-Caustic?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59674fd6ef8c0b2-ORD",
+      "cf-ray": "a62c1f1c4f1d3ad6-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:18 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:04 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Pet8GB91k0Vla9G3ZSkgyQVvZh.Pu8WWWEzLROrqoag-1794496158.314622-1.0.1.1-sz2_P7e7aCtJY61.RLGH4I4QsNl.Kx78LfX14t8Qy.Z5mkiuEbICOpKPBZoCcvSN1I2NGrz8poxGrwvsfjJahILBx0I0N3HTydNwE.kpuYOcwA9CBwzq6CU_AcvMZu.n; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:18 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=zJqEUVnZlBkmmVEyd.HD.YizO2VTzmSQcMnSTgTGiVQ-1796065504.6896296-1.0.1.1-nEP6aXYUmwyFbR0OkgFkusOu.5RAGcqrRP.gQBvr_lqXGVyEjeI351r1kVjKGHUGE5niXljXYChS_8aAXe3fKEp_FZarvG8oRsdHcyX68_RcrwX9HN.2fkTEIrKC7Ndn; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:04 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

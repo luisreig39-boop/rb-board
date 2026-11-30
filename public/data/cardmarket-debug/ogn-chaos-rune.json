@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Chaos-Rune?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5967297fea2123a-ORD",
+      "cf-ray": "a62c1caf4f63c74e-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:07:40 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:03:25 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=jcIwEEbvf5IYr25Qm0zMdKchO8CGD047jub9_yfqZQ4-1794496060.158454-1.0.1.1-W35.cHheTk.8rmpwsx6ABXOIz.EZ5CKj4THwUv528EfhLawUaWPxgG4dRnpAUy2HqCxA0a4vWSHnUHIJojWbIrDWFJIFlFnCXs_chnh.ZEs2YVox1GggMc8dnBIA6Hrf; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:37:40 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=Q1a9toqf40RS1XuaPqhaL7nO2aDfOt.kDL75mkRcjds-1796065405.3327024-1.0.1.1-PbpTaIwRGrDviOdwj2Kq4x9FewudUemBYSG.kqB5.i1U3piWDV.2PC1IiDVd_e8WBFBcTPOI1j3nLE16tHKslc4seWaLMe89m.MyY7EThDE5g.pnlzv853aRc_2addYf; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:33:25 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

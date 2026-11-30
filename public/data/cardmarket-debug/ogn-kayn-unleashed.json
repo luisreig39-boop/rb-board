@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Kayn-Unleashed?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59674e2ce259bd0-MSP",
+      "cf-ray": "a62c1f020ee6996a-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:14 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:00 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Qkcbdd6bXSqapUK1Jnr2Dk5Sfbz.6ZLSsAngvUCHeG0-1794496154.047923-1.0.1.1-kC6sdLb64QpRQw50Ojb7u15nIg7MoCKWlMesXVOqw4YIpMjH0IykNOdA4ltCXyvk5y3Pl6aGlmN2NKOcw9N200tAHHcGsGHSZr9y2hXWksEfjxm3oKYPG82HRJiPBPl.; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:14 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=a4YOXNnuMALMCTyuHuhvRUVfCmX6Z_PsX1Iezh7pE90-1796065500.4848495-1.0.1.1-swhrPWSfG6siJfQs8mhYT2YDKPycALeZQYep.mtsj5FNmeaiuDdDXs3I8M.9WdLXBOqUnark0Fd6Qs4pdy2PBXvsN_NUjY8A_Pah4GE9UjX0pGtbQZPdmKwFyc2Nlqr7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:00 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

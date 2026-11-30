@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Soulgorger?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a596759afdbdacdc-MSP",
+      "cf-ray": "a62c1fb65b2ac135-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:43 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:29 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=11,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=9gQ.HeOAe4xL59do2FA92LQNhqD.LsJYQDqOtR9sOew-1794496183.5247476-1.0.1.1-n1FmL55qrw4GaSWJZT_LSeXs_.FZ2pZCgSld6BOVE79kn3CUTCburL4mEu2s8JG27lZ61R759Zj4uPrXbjPxOexhq4.PD0hc36KsqO46ZLrK5gmozUqOTH7j8mmEAuMo; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:43 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=l.hWusDWlah4weTNumfUVGt7aisoVUR53KjXqaYzp5I-1796065529.3347607-1.0.1.1-jwaRmGDLNN6MoRPx35x4Mc56Y7WVIYbiI3AgCkdOj.9TXMkdnJJJ1kjPK1FOR_c6IGUoU4G9yMBpEdAsAwbmEIyU0p1l5tf_d8NpUq93ZL6XY_kVt3K_2N9.NBLexOFr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:29 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

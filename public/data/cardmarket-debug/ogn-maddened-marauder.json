@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Maddened-Marauder?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5967517d9684ca0-MSP",
+      "cf-ray": "a62c1f3628da1f54-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:09:22 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:05:08 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=QsItJlKY3U13y_BEtZVSEe9yA1u9liSkV57G0B9wU1w-1794496162.5411305-1.0.1.1-4JxxqlM5KxoJNRnldobo0vgG.bh8LTymHtyw5Ct2_A0dlRAa1TubMMb5R75uGNUUqKJM9mv26KtUL7IHbmY_sZdaJmGrizFRBkJTdR9EuCQrIf61CoPypQT0RtJ3XiLw; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:39:22 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=R0WbMuHmQAgLLUzdCyxoYtTt7u7DSMgclnuCEGoUsjI-1796065508.8271914-1.0.1.1-XvzEH0dC2n2E5CfoET1.PlyG3mBem6sjWx25hcS60YH1sKmZ.R15dt0l8dIOckgPJfo74fQ4A.ajZHUzcXnTX.NbLdaJIwhVJi_jwrfuOiiRxUgRclu2iKrOe8g_dMX7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:35:08 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Fight-or-Flight?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59672d0dbfc4ca0-MSP",
+      "cf-ray": "a62c1cdefbe3c74e-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 12 Nov 2026 15:07:49 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 30 Nov 2026 19:03:32 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=QYKpPb8Z2kToXtb4hmeNmrKDY75yPrv7ColbIh8HACM-1794496069.2541103-1.0.1.1-twfIGhBGSMngyTyYuJdWg4xFYrCQ.9EjGrEyN5L5WQd7M8e7BCLmwWDidq05XP3A86hhmRkXud18Ix_H1GcCqEzq_XYflOZttWRy_nIOv3YBThYNTeQfCM.OSAzW02Sh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 12 Nov 2026 15:37:49 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=DxRlEnNOGj48vIalsiVn9x7LtzPoKDh5clqdCumqpnE-1796065412.9598541-1.0.1.1-BmsEPHVf5hJNzxQTfx16PBApxhGB5rZgOVlM.6xF1F.3iLMj7SVA1K_ESOqgEq9P1PvpLdwh_zwcJb5dw2efOB6usDHhpQV52sDsDYv5jf97QVpGrdzKYFLBJQaOKREi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 30 Nov 2026 19:33:32 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
