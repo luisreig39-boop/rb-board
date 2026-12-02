@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Leona-Determined?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7d288e93d501-DFW",
+      "cf-ray": "a636d44d28913e97-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:32:58 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:16:23 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=EM_58mg6_rREuewOACpbTQGAxtxPxUUkuWZQZEBg8bY-1794580378.9626162-1.0.1.1-TI2s_nrZCmy8URvGluIblYoVJkS9fYKxDgUbL5H30fV0qeCFhZGz33UIxn6TJDsFWLUCcflFPz0adpgyGYL3HKSfFgd4BG4yjLf_YI41ghv78ZKH6jLYF2b5IaL8vLm9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:02:58 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Ba6hQPZ7Fuxb0k0sfuoc.7WunnHYIm_e4znhstKzh1M-1796177783.8690462-1.0.1.1-QPo1yBT51YwDa_njMe8TjqBEhOyrlZSD04c83c2NR9kwC2NTFxblGyhhHYto8kpOmExaiRwcWESNOev8tduK41tjBqGFce7c19jOh6.tnKjLRTm6XKc9n7FebIe2DKUh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:46:23 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

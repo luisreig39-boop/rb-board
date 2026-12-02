@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Forge-of-the-Future?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7a7d08bed501-DFW",
+      "cf-ray": "a636d1cccc678021-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:31:09 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:14:41 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=XcPM4aYAnq3kCiH.M9x.Gi06XNRdlvU6KmLsbX_YxWQ-1794580269.6065845-1.0.1.1-FoqVM2Gpdo_.PsOW0.1sK09WfOUARm7_ZGnxlXAhYwSjKKE7clKOasjR7aEBJhrU9TzhuQ8E4fJb5gZmSN1cdvnWJ0bK8jGgoMX8i4L8YInm1D.AcXDKsDRiA51G2C21; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:01:09 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=FYgdzUnojwkbM8rG.uMP3bdtWO_uJg8_2reEDiXePpo-1796177681.405016-1.0.1.1-NnjFBgN_72pZwekppmFcxrcoO3tMQc.Cie1ZAdj6CQkOOlaCX0HBfSXtPTnMzkNth0.kXjlAZZRNP_eff2iIVRkTH9ZW0XAWUfFHEElfEASAYY5vfYKDbbeqUCFdDJd1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:44:41 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Solari-Chief?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7bd86c89d932-DFW",
+      "cf-ray": "a636d30ee8077ca7-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:32:05 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:15:32 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=OqQNAt325O0NzH7LsDVkk48lMgDoLIEGF7OymrWlFZM-1794580325.1844823-1.0.1.1-24gGUAf.p2h7Bze4kbW5vRmzVgC15Vp5E0.If8p7nMjQrtkeVpCYrdWcxBzWix9tFCJnoUaFE0wfONt0R3IHPzrdds5nB4PqYg42ptnBRYwvDbgA8barww3HX.TB4ZQy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:02:05 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=ZyMY6FfyGp3QCwn1e6nKHMGQbuNhu9yrbyENsEH5ELg-1796177732.9435103-1.0.1.1-EIwTGqZZH9_E5zWoTbG3x4IkdC3brwyXVohVThjZvwIg8U_fR35SJuNYlpySHRnGKTYM.PcD1ISDLy7nln9OgYRVNh1sMBBM4Wbvxlm1u7rR1WUyjXMugIIbhLQiBTp0; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:45:32 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

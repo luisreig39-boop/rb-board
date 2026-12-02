@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Seal-of-Discord?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e79b1df622f48-DFW",
+      "cf-ray": "a636d10f8bb58021-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:30:37 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:14:11 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=2DpwunSYA3S_7aRw.eua0BvWsp9aqb8EyrmAtjvoHR0-1794580237.1013243-1.0.1.1-JsREq1i39QZrQ7ieXDekk1jOcZU8pM7mhOvxi_w5VzETB7C0lVkp39gNfIVgiPIiQL8OL8f1vHQqnrDtiTQy2Ph8pwp0q7a9TFuV_pd2jFCTq_G_8BtGrKhPchXTcQVN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:00:37 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=.ojF3JsdhZh0E3ecxQjBRzjgQ6iRfS__3azFic6ECWI-1796177651.1269588-1.0.1.1-0iMxqmq8K8GD7wErI.MfOMW_ZMNlCFl3NphaC_Dq4ojggso7ihBXUS3DXSAF0OGHiDFrFx0ScuW3HsFh_r6z7MuC7gxK3VDW4xsOSqEoGJjMSDwxoKKAh46FxI0kOWUp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:44:11 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

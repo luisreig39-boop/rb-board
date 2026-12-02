@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Cruel-Patron?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7a1c7d15e7b3-DFW",
+      "cf-ray": "a636d16d5e318021-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:30:54 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:14:26 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=VyWkiLn0ed77LvGYMOyPYNHtF7ylkL3rgBo7En_OKx0-1794580254.154657-1.0.1.1-L4WgY910m_fBg3GisV3XE.cCUpR6H7YUGeOWfe9aYSmh.RYmGA20TFtK7soaI0iQqMc4ddaxMZTsM2SXiMZS3BAhM5ZXSq2wOGb336vYViF3txEjAH32n_agHZzdgVw4; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:00:54 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=8salJQq617z3eGV8Kl4bYwZQfK52UkFBg.Yframfs24-1796177666.1434186-1.0.1.1-edH8iyWebdvXV0bi7hh8AM7W_5FGmzMzeqQeEEky68IvzKQ9PPJiDj759OYGQyBdbin2DKnnBthmCtEwktde4hKdr2jY_tMiYxjc6R0Y4gfL02jSAFtYc6LIX35m_VZl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:44:26 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

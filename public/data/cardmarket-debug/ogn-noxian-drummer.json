@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Noxian-Drummer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7b8708de6bfb-DFW",
+      "cf-ray": "a636d2c76b523e97-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:31:52 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:15:21 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=W6lzbVGBnJSXKEE5oQZTuII5TCS9cpNNL_YAeL0cKKo-1794580312.163679-1.0.1.1-OT.pSEhdqoA09F5ou5NaB9IyjLdZZNbM.R59waYJbRjFBn_UpcMel_j10IsYbc_L5ZWiSIpcMIBY2KZ0jOzTGT4q1VgnapoaoAjuZ48zAPs.0TIi2zwfsR5EGc9HjS8l; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:01:52 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Bd05mAU4_2H2y.ApnUNv44G48FqQQt7yBmJiAIMYYiI-1796177721.510126-1.0.1.1-CwaklnU3hJM4eRAuczdtYu7UPDfQgwboE8tLOBKi9rHJwb0G._FDZiGQ_JV6Ind0y4yhl3_uu9MZtg2LTh4aEM1hyhegbj6dN6G4EDkTs01p2P4ZdYjTvu1C2LirJpNq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:45:21 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

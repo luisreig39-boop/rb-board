@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Vanguard-Captain?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7b1a0b746bfb-DFW",
+      "cf-ray": "a636d25fd9870581-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:31:34 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:15:04 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=pEqOpPbCiPy3ha89Qj0cdD9cDSAaPjed30MovDdU8mw-1794580294.7321932-1.0.1.1-PY8tCpGWCrVNI6BQiO.pPD_D1.B.u0lNBaCAxVsblrriuGjzUe59RIiSg.3v_6qDN.m_m9nARfC6pIsxZ2RxJClMEBSJoSliJy8vyBPnAzfOqbjNh.wJR_49FXhpf6MN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:01:34 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=qsWeZPvizREo4dhgI4muwyv0gPWed3yU6mIfFKrdQKA-1796177704.9337106-1.0.1.1-EZdx.baDTgUC4oSvSEnvykCLXwMhWQZe17nPO9IT3CS7bSGWzh8iqRpxgiTLYai3EpQutlAdrK6QRX02LHyIdwoW3aiDA6QUjbkj2nDMLuC_pa3iwpYWvLZyI26RXyxK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:45:04 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

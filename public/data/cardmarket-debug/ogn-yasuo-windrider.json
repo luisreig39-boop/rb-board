@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Yasuo-Windrider?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e79ca4c302f48-DFW",
+      "cf-ray": "a636d127de248021-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:30:41 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:14:15 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=QXdtynzn4xTwcP1p7Gh2GUoBnyEHl5d0gY4tbpYM2Bg-1794580241.0069652-1.0.1.1-cklpTsNJSb_9nZBz32tfDTK.rPVsKTI6rQD5yQUCmoo26l004zV8_0IFQ1XgyHlfOS.huZHs5p1ENjAOTPEYcx_cPdq37WCDqJ.J9L_NfW7AWPCqLXZKMEFhqJ1ACJub; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:00:41 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=IByj1fj3VKHWe6msVHFhPWXeS0ik.Jqep3Ps.v5p0jA-1796177655.025012-1.0.1.1-I.f0WVijLQiy45QzLdQsTccoW6rPaOIhEvM0v6W1aqwx_sQuvGLTK3o5_u2klCNb6WknZox2M2eovDxImyvCbJl1hq7XtQLLq0x2ojP0RAyJCLUf_iEEf4zid7xlII2p; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:44:15 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

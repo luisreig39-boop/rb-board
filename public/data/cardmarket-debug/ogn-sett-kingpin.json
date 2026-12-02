@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Sett-Kingpin?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7d58d961d501-DFW",
+      "cf-ray": "a636d4807c618021-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:33:06 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:16:32 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=UK3K1_vDz8GLfrbS2xqVobXevF.ymBGPJnjojO2op6I-1794580386.6951253-1.0.1.1-kBoQmqIcXlg6WxaziTcIIDKsNbxPW1f3QUq9FnynD9QpezF9BjeQ8z8Bj4HKC528UZxQ23zOO6dtZUCXK7ZZI0CDWFqIY3OmEQ62qWzrnvnUTVrV1c_A.CsKlVY.sqZy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:03:06 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=SalUZBbYPYuNOc9mP1N7LR3EtA4go3UoeGgfZpGyNP8-1796177792.0765772-1.0.1.1-XPjoRkcCT14pbhONHspSEPsyEys4AQp39onANPohx5IcP531uUKVr3uilLQZLJoXoNuLptWzvBv3oCSlZMSpBfW43M5.OqQPjtfxC3PaGI3twsaRZ.M7XbcV6oG4hbfK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:46:32 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

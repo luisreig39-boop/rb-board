@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Imperial-Decree?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7b6abb5bd932-DFW",
+      "cf-ray": "a636d2afddf53e97-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:31:47 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:15:17 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=wr.czmbnruyRPyBHUSGQh9zWIe4i7j.h77gDY2BVNvg-1794580307.6332126-1.0.1.1-Zn0Wl.KWIPqdcpFnY4F2AToU90JI5Wo1FYUiDgfVKrCLhgf1.yYLubSot7nogpRQC_vcQcaH4kDZ8qDI9bBr2PUm3bxpMGSwG8APDuhVJMrKeIusJl2eAmGkI2fXp.Hl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:01:47 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=RiY5PpcptA.6KPWKuGtYyBRvf6_nCD9rQA89U6ETHwc-1796177717.7336538-1.0.1.1-yI1N0ikJYsZA6ocNGOf2Dkzi7wqwuxDQeJu51nyg9yS3ThTlobv9b8ZS06q4Hj.l0LZOhuOrx0o3IIuhoWNVqYP6VtHmMgMWvii8QWABknd83.Dej0OpfBvbrHahD.aJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:45:17 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

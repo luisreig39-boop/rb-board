@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Grand-Strategem?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7ca3cd8bd932-DFW",
+      "cf-ray": "a636d3d17db28021-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:32:37 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:16:04 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=7JC8xSkatWSVFnvOgYRBtoRayuj2sU4sg9Cfg8MJ.ck-1794580357.726705-1.0.1.1-_USp3lAyUhM9vyOossTN88PWgw.Nf1hJFpiJtdQ2RpzOB9SeSY6umlXl5b24WdiBN0RGzU7S2vrk9I1Zv1V.HTLFHOEAsEAtl6kDQ4D_UiJnPQqF72TyNqnqVtMa8EgB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:02:37 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=.YgXnlDNeGYJsY2LgNUlBQhDg51Vsm.sXAqnVLpyJxs-1796177764.0811255-1.0.1.1-eKan.5vdMU.jUOQiz.Nkyz2lxbq4d6zfw.jnaippq98K_bUBeSmZRZKcAZG6AwhhZ7A68wmjaDcKuzt49XUUYnp1qm8eYi5IuyLUwX69WOT.jVRsCZNgoWeInb_rnt4Z; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:46:04 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

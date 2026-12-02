@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Vanguard-Sergeant?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7b36f8f3e7b3-DFW",
+      "cf-ray": "a636d27a9f787ca7-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:31:39 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:15:09 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=mOpleM1JoKXZWDnMPURQ_RGZepd1f66uE5rnrF_z5_w-1794580299.3585353-1.0.1.1-xDmn6TGp6Wki_5RSDOJgmaPNZ9Vx8Nergbl5nuZIXbUrXtxZt3lrH640XaGBKo5_iE3eraRYkvzZExACDHLlX1n9NJW7xmyPuwbgcE967c1q93UhifXlG2gJOkXFiiKZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:01:39 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=DKokCBwHEIBnFRwsqz3iyHu4vchWzTu9cBCS2m3fE5A-1796177709.2218025-1.0.1.1-kVRkZccZbOgklH.DL4XmTas.i7KfbKuVwxavOWTYgMAeHbabzhtGnC_qiUKuCbg1v95En316IEotKofGcQ1XsGTKriTn8EuhZwQpK0a6nIpSKWeyDw0qH1fp.o_bznk_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:45:09 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

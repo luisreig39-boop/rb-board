@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Spectral-Matron?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7bef5c0ad932-DFW",
+      "cf-ray": "a636d32a3e41602a-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:32:08 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:15:37 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=fuCA1rzH_8xtwL1YG64cQkz.QJfPcvNEPfUHK3tCMaw-1794580328.8567135-1.0.1.1-lZmd07g2OL1GMHhE8RC3AiN7LgCNzhiEq5t.Bg8tqe04X9UQWDylySgMI3TqhPkKACInv1qMjjvlQqjwwm57M7FaYUwjG8Wb4kO5ZSMtrG.rJ_2J.aCXBsXNSwGy1VDv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:02:08 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=ImH08PneCnT9kSEKR.VjihLjSOnMgNIFPQcDSQpDbq0-1796177737.3206074-1.0.1.1-7GhtlGA0gYLzDPIASViv7zdUFJNOPE21GuXkEVn4Uv6WWETENhnqKdpGcrWLbaTHUkhANUj7DG26Z10bY7_lzgICfFQAzCgs5a.eeoWJ45Y9EeIkBuCAL.PTsUuGVWHq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:45:37 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

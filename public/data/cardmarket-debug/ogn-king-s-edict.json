@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Kings-Edict?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7d0cbf35d932-DFW",
+      "cf-ray": "a636d4361e423e97-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:32:54 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:16:20 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=oB7OpSYExcEfL19FI8opD9ciu23XqJ7pzK5Fs40cxKM-1794580374.517157-1.0.1.1-JeFtta125NTkhGgXrS2fkqqmCtPgQz6Zwi_6cqJ2N2v7yi8RVzt0fQPYTcDFEDEkc35Nqb0_h4vX8BBmwKqUoXzO5vykTfCQ1hv7THkvuK_V49ykcpYYiRbcr7ZIKUa0; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:02:54 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=kQiTzV5WYPf2zO1qXSKXRacfKyo.qPKrLX97eDY0h0k-1796177780.173545-1.0.1.1-t.ceL21aS_0K5PEWZ7xbvEI3AW9rFLhUXpPGn7ECbSukpMzRg.XfemAIm5uzDMDdf1k4efFHp2vexVvPw3Ccq_HLXxBIQl3NLFWj2NoGa11wCVJ85JLrvoLqsC4kOhpv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:46:20 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

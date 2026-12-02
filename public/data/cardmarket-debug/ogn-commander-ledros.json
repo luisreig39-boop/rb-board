@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Commander-Ledros?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7c70fd0fd501-DFW",
+      "cf-ray": "a636d3a1f9887ca7-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:32:29 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:15:56 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=NAC0zKrOksJae1eLXwmqn0sJHzAk3llfip004PbrJvo-1794580349.6010456-1.0.1.1-UTqeMMo2k.8hzMpj5W5ShAdsI6IQ5X8YI_HckzHevk01Vl14yZFETJeYyoHsT3awkIcK0eBiUZssjTLgAySeeeEI1ymCfx7D79vKWbgx9fNe5ol7uBZ5mNFv4Dh1sWo2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:02:29 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=e0zKPLSF2G2oLfM0Zq6yXHXSYUFwCkdfxF.aSvCf7EE-1796177756.4739504-1.0.1.1-2HD2CTcXhw7pnodezvnZWikoiaow6a0MwWA8lL4yYoc.DQE6t4X7FoC8hNC_KBvNdqbY5H1mh3MokBmrhS82KOSPM3ZfrX5J42Cw_yjV.qiQqN5oMuLfBz2_dPPISmCu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:45:56 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

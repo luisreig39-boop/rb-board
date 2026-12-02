@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Daring-Poro?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7a4f5b02d501-DFW",
+      "cf-ray": "a636d19e3ec98021-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:31:02 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:14:33 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=yUQYOZLqJ3cForeHGT97FNQt0p.Hnmf3acDWF_jq1U0-1794580262.2914686-1.0.1.1-08u4TSfYWGmUNV4JCgpLEF.dAJlZi6ZPQlnFd9tJRdwD8BQ4Rbv6Mvrd1WXPUiMy2qME6YJXONwitPCNE5XwzzCVo4C8F8H5hzWi_2a.pTkm2L_KgsDKrDNLImzZlGJW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:01:02 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=10,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=rcuq_USOO2SYYhmLFLCtNDPCAxPWZhQL_SsIgQ63LVw-1796177673.9582772-1.0.1.1-PlmY5Nu33ljTz2KtNCBs7Ek6o42s0WkjiMt8eSVezFufSFQI4cJ_7PXq2qU4dR9ntNQpjW0gSTXlnkT2_IVYntb4HG6.xycexIjuYZ1.iJOC_wUDiaMNbpLMn6v3SUFB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:44:33 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

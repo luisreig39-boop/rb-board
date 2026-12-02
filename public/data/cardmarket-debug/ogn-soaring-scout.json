@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Soaring-Scout?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7ae7bdc8e7b3-DFW",
+      "cf-ray": "a636d2307efe0581-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:31:26 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:14:57 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=7we8EWv8OEdrERV33rwFVTdixjPI7IMe07fVzTt4qkM-1794580286.681898-1.0.1.1-tWkAwe45foPJ7rvJDKD_h7VgQGrAGjzKgns.BRepBSZHtx49gNZuwSz1IEL_gRPpAJUCm93S73ht5K.uj9bhIqc7hd7.zVmSkrPE0EjI6K_y5NGYhMiseyU2UaL5O_6c; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:01:26 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=Bp9X0fxd0_OrLXRw22uRdI.sjEChv2IEa0Kxe2jKSsE-1796177697.3610632-1.0.1.1-6w7CtHD98AWbqYH6vyJ.zmKWAR22gRKPDFO3hcdmWez4PE.g2btpvk9g1qm7Ef7IVuPeNkDe9Fd2RDLIy11AmGk3U7hNmHyp6L1mlZSQGZhEYo5R02QZRS6S5m.6Pgrt; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:44:57 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Vanguard-Helm?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7c260c2ce7b3-DFW",
+      "cf-ray": "a636d35cbd757ca7-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:32:17 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:15:45 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=f6OfFZl.6FOeoLBH8eCxz.zjdMRIlrTAmffJcygS0NU-1794580337.6078398-1.0.1.1-mbH_xAsP1BAFh9xcuKOs.Bxs6W_4V53t1EQnXWGzF2fAGgSISWrWHhE2lH93NbonChznXzpA8WmO8bJtYRe0iVvLm7WDWfYgEwd0tiSO1U9GrunceSDKAmF5U0PFr6me; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:02:17 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=M7W.0FIMmnTzkPAqtstapooFPKSKe.yf4pxMceYhk18-1796177745.3966172-1.0.1.1-QW9V5uQH02ABarQ8aeu3J2pPFo4JcREdusJf9yttTQRSNSnqZkS.mPrcQbLlMa6HZcgFE_eQmSIqpSRaSPdaiSDHxZeWqtV6iF16B.YOO20Lon1HzeTpaWi3J0w69I.l; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:45:45 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

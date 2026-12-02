@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Albus-Ferros?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7c598a2bd501-DFW",
+      "cf-ray": "a636d389dc2d7ca7-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:32:25 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:15:52 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=8uKxuQP5CLf0KY3vad18IdHDp2Co0Cq.9dRjzVXEzSc-1794580345.847838-1.0.1.1-o4usp4rxPvedDQC4t_DwvsZwYnE9QRlqZ6x6X2a5egZSWH3VNA3eWLmAOP.zSyFhiL6gz_jAHg502fRoEOqA0KLi15e3ajDVKDawCRdwDGkv4bx8xXSypvbX8GeFQRLl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:02:25 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=vH2EL3rW1wYrUfSAtANavR1u2LiTgxnpT_a5HSNrecQ-1796177752.6199136-1.0.1.1-d7H3JokZnnJQ6eMBBaDyX7cEyGIt.NOYUY1i1yxjRW92hJoYq6hm8MSvzRZRev3Ut0S.UheJO0gx5_Coiz8aBqiG4NT7oRSFs1umO2vA9HW.izThRa9tAtO_yQhQXBY6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:45:52 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Petty-Officer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a59e7acc69b5d932-DFW",
+      "cf-ray": "a636d2189be40581-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 13 Nov 2026 14:31:22 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 02 Dec 2026 02:14:53 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=9UOMqdtxgpvIY96QoG3_Uml2.aZmmz.otDlqxDaeCUM-1794580282.3077388-1.0.1.1-flAEjKbnxB6VcvQlvcxs4ij8r8Cv0mvHBqz4N57REu7lNLK5raaG0Zszoo268NMW4LJzirHN8O46qckagais3a0pPuzHFqf6FDZ4U7tFQTGtP2S0FXQ3ki3qEqhvKI3b; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 13 Nov 2026 15:01:22 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=uPJEYFJZqaKNVo4.C7oy97_Z7kNZb6BliNlfE8AJj0k-1796177693.532632-1.0.1.1-2WagpUDxcL0PNKl2Ym3XlCJ_ksZDkSNXTe8poPQVC6SKkzNwRjqoerrrs01XPlBj8indc2qq47rfphAsr2NF9Sn96AQfNZm7XQqKnhE84zQLaT_mqCvPW6YE5hx0jOu5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 02 Dec 2026 02:44:53 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
