@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Lee-Sin-Blind-Monk?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65b232dcdd471-IAD",
+      "cf-ray": "a640bb8acb19acde-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:51 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:07 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=3Nmd.Fzy2EeH4QGViE17dkjVBMci6TYs.PtnYgt4sw4-1794662871.549933-1.0.1.1-YJ2bulLWTNUG0S5P.PS2OqslI2EZeYLv1XpTXkaPJj4lMTiePC3S0.BGDGzBw2uoDJxYV6IliCr6QHr4yqAzeO9qy3QdyO0iRS25C8XiObEMa8._1e6Cehcy0Tlz7bJG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:51 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=Jy71B_az.FnZXkzmEZQ66UhGa7yyqfjep3NGlBjrI9Q-1796281627.3248906-1.0.1.1-NXsriyU0auBwA0xppDebivn1h7i4aBD1dwIQhTYFW7zuT0m0Ge7gqtCEjjbhDoz.L.GQZBiJ91eJZKFLMmNQuKaKrXLzYV2PNmQ.c777OMRyp3WnSeQ79.YJRbp8QXgv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:07 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

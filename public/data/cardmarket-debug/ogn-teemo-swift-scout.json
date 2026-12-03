@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Teemo-Swift-Scout?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65b71dcfe2072-IAD",
+      "cf-ray": "a640bbd6e989ff32-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:04 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:19 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=1SxCH.V65F5NAEf.hhJ09pozEALqxQWJgibgMKXNWtI-1794662884.1387312-1.0.1.1-a9c2HPzekXja1NVIqexdPDLzOZRrwme5Kvlzvd1OuXmGFQL0tyBsyvOZI8EQmRbz1IX_jgTP0YpBC7zv97NGK01F.oPChtY7SpGBdtOjMHvTKHHVm3PKS2ACHPdGuvHN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:04 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=i8OCEEo5HU2AuUT6KhPeO7j9iCSng9I04YtAta30.3c-1796281639.5104427-1.0.1.1-QIrdkg5.dljqIj0IZy_JdeLc7CNPLNnnuEAYJacJUF7B7PfFYIKj_KggyHmzvXMGipYfpj7mKBBW5CC4_u_1WgQ4_yIe3VfmQ9UAdVFSP7k5SmqFzYZ4XEFofJmttxpJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:19 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Miss-Fortune-Bounty-Hunter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65ba38c282072-IAD",
+      "cf-ray": "a640bc091e594aa8-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:12 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:27 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=_6PhH4b1HC6pvX4JrnBemn739EeweHtsP4VO_E2Oftg-1794662892.0843203-1.0.1.1-YjJPvxwY.THOf4.U_Gk9WRnrc3MzmNtsuScChGb58ljiHiQjk7suqt8TCeC6TG0xJa7HBnHJh59S47OiaCBjJP__AbBLYMi_.HJBAwGLpx8Xin0DvD7VriwUyO0dz9x7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:12 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=Gdrze4y2w4hNBC38573w1.s5Njr4W210OwgvDO8YarE-1796281647.5370057-1.0.1.1-B2Dr.Ry9xJjLbWsZoHExAK2nbkBhZ2a7F8veqEStPC9POmVAAsA0gf9Kg5eMiRJev6xE8ck8Ec32ODvaILOEq9.zTTkJbmYrsqqDPIHIQZlI_O8AwMduJiEX_QTPHK0C; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:27 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

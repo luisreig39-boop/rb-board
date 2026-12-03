@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Hallowed-Tomb?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65cd3ac8bb268-IAD",
+      "cf-ray": "a640bd2eec75ff32-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:29:00 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:14 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=svOCwpM6z6pCtFmvvohhPhDFgwR.p4PdurPOb.84OEw-1794662940.7418265-1.0.1.1-0zWxl0.rNoPrx7sJOGIm6Z.Ccak.pM.RLQ7ft.jRnE7a_WiwnpQfPfuNNIU9JiX0FMwDpPrVHILvYuuEUMtjeyk2Pmupkw_BoJ_triNS9YrgG7vA3NYRMZFLysDf0PAI; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:59:00 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=kkYZLNRVdxzzGGakBLKtmZBGc2jk8TuhugqlTbCd9MI-1796281694.551308-1.0.1.1-BCf6_qVDpla2Heg6AKaL3Nla_cRwK5tB.hjEOQmHlatXZdYJZrgyKb5W2Bbqv8OIphFOm0UAgh4vojYfSrwRiNlnV69chCUEbsG0ykniC5ohTCkTjnSMqzB6SK58eg40; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:14 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

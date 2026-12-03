@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Reavers-Row?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65d380ee70582-IAD",
+      "cf-ray": "a640bd95fa19ff32-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:29:16 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:31 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=jhvglx8ljQwknun3nEW_x618qnwQUEGbbH6.CAt7xpY-1794662956.802752-1.0.1.1-4E10k5hSSdvdT0H.60jqNWavf_.03ZhY4pOacC5XzCwhAt7t_K2Un8P5VpDSEjC5n50QhK.RBHRL7WIz_Q7wJeo5gFrsM5v5K7Yv7wXgStbzUE4vuaKtagzAGJ02z8IN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:59:16 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=pO.tRux0GVTUsTkPFwreUi4k6laa4hDDaPa0UT2SVOM-1796281711.0388231-1.0.1.1-VvlaetZ5TNFiDUR_rMQy.IpUP2F1cpACodkBpNINPL_1vhsIRfucTHxXANrmneV5KqpAOfPLNLP1YweoUGBYynt_5iMvePEH_v8vM31FwyKD3ft.p52UjLtgSjOIkrTH; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:31 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

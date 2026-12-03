@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Sigil-of-the-Storm?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65d6ed9796006-IAD",
+      "cf-ray": "a640bdcd9f75ace4-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:29:25 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:39 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=WT7zhJGombA0oiBdr_NGedvT1S.cyljGi21mW.60o_E-1794662965.5739796-1.0.1.1-Y2nrIkAuXaX1J4WY.ejSX0XAVAcVS4hMAzgDcqv6FGGfGfEEBl21bBggNXiiYCwz592s5YcZvSvB.nUdyZiuRt63cgROaVG2QtkUy3qtGMMBV0oObvRxYViKsq5tcnem; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:59:25 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=5TrGp0i9Mu_dVtHuOVLvVp9eY2kU3qLSYKKgT3tFljE-1796281719.9356-1.0.1.1-HqDFWt8wo3DBzCQrSrwlYfkKtmGgEZyowMKyitIzIGaJ23MOsdTlcZ6u5XmScNlkAOVW5SpAvcUXDEkspm0cPOTIDuHsmhfIqyZ5QDZMBnX96dH7cWaa2JAqWmeKudqv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:39 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

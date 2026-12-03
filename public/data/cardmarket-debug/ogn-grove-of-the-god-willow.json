@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Grove-of-the-God-Willow?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65cbbda2bb268-IAD",
+      "cf-ray": "a640bd178beeff32-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:56 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:10 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=xMokdytucH.RP8ZSvDiw3QIQrMdv2mTUo2rnHmT_On8-1794662936.9325452-1.0.1.1-7Pv.YNvbEY6IW_fYeSfKikk6jWpjEOgHE1wrJPyn42PdDFLy2Xbc2sDk2NQzv4EZUqXad7yzCca7AGnvBjy_O.bDTdvquvkyl7AaWwguEbSt8mxvy0OvEAnNEpudZSME; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:56 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=AseMjl6ovpNIQf3ELNkTzKG6vM88VM9l49vZhONC0IU-1796281690.8080745-1.0.1.1-vwnw7VzFqaex_ndoMsTNH9QeHqbeaMTkX6.HSAlHjOhe0NHNPvop1K5dzmKAD75zD5X08_eJ0TcAszzErcdnm7tIvmo_JaLj4_07igJuqD0U17aFgo1a_mRwP0SKquFX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:10 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

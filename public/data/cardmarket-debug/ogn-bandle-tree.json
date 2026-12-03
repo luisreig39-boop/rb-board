@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Bandle-Tree?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65c85f8524944-IAD",
+      "cf-ray": "a640bce53e08510e-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:48 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:02 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Iajnbw7NPAPAyeow5rszaElLsJZE8_PTbIIXn7pK2Ds-1794662928.3160362-1.0.1.1-cGnTvs.jRmoLJr7oZFQuOF_qLIloW3yKYnTUY9e4uo0wX4ZVbnvgU_0UE_QAwhKQl.YLV6dYym7jxQwnvXVOD.4AzADx0l9huqjCwFYLVqt5aAQf1XzPJHpaPhCdlu1.; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:48 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=lTghcWJlI1fTSTk5PGt.XaF4o5aA1V6H2jHs26MKAtA-1796281682.753896-1.0.1.1-L_2EcUTYenaNKNcqx7yM5eN43ha_bFJS06.iyKwOMCLlF.ZJjfThncz7GyBUFyhl.myRq4zDCwvQI5WhyFNgrgRtqHBS_oRC9XKrgUV6q5Qpzi9YF91rdMfTKJ9S_JKJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:02 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Darius-Hand-of-Noxus?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65aedce1a2072-IAD",
+      "cf-ray": "a640bb592b4f4aa8-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:43 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:06:59 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=pMliEN0SzdYnk9UHrUEUD5R5bbue1OmQWXW13m3pxvk-1794662863.0096486-1.0.1.1-q93wZ1uzWbEbKEQWsckiV1DraQdxlNoYMtNzoW3QrV95Rljn9_YWi5Hs5hbSqhuY2sFmunOWeEdEHsBL85MJxst907UG4jBymaPeAkfjYbKMyPYRzPrfuG6ugRM0.eBs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:43 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=g75SknIJsDD5Czo6SBy_ExfjWU.j0_RcpHHz3vEJyGY-1796281619.3906202-1.0.1.1-vEwO8knWmBqtYcJ2z1aaUyfQ33DLDwOkRhxEgalXkhM6yuAJfucFDbCgq1HhSojCMuasN2KNnagcyQfnzb5eqYXl93sNxRfVVjKR3yXfIKxFc95cwBAPjWDmXGv4RRGx; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:36:59 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Sprite-274-Buff?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65c26683b4944-IAD",
+      "cf-ray": "a640bc8639d74aa8-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:33 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:47 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=C22SqQahyx41twR3OBho4ZXTUvJvPIld7ZLHKa39Kuc-1794662913.0283256-1.0.1.1-RaBFF9gB75MZfMNnwoOjti.tNunhpkLNtd2LEXyr6fGZPqUiG9JTpXMNWcrCPdbDRTwJBHqyYf5xwvIbxjalckaCUlchExAOuUqkZab7mGoLhkzCi_LEmwWLyBv3VPhj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:33 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=gJZi8cDps5Vg2gjFv8zQyF6Ql_rBfh81fjhoa7pMFhg-1796281667.5586002-1.0.1.1-e0KhoKv0945e.KFV0XAb76m98nbF1QVfRGJ5j4yFEArkoZi1GjqYF7o6Hu12HeR.x7XJFl2FABJJEPR7XeiYifFrGOgT9EaCXG.M7eqk4NdcbA.PF6a2O1e7xUItCV0d; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:47 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/KaiSa-Daughter-of-the-Void?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65aa0aa6d4b80-IAD",
+      "cf-ray": "a640bb09f9675b23-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:30 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:06:46 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=LrBq_dfVhbdfSkHCuMWsmXKHUB_w_WSv8W989Ron.ak-1794662850.6717703-1.0.1.1-YZMcbXyRcRGqetjbhjJpTkf0ElmrM5ehRnptKgq_24Flvz74veFhLuHSXzZwjE4E2C__hF6nL5R_odvg47y7BdKDRTw6IogKnjnEWy_eSwCS8saiwEoTe.bH5bdR8fWG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:30 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=a7eymDmXIn0NkvWR9zRgfZ68QyApB3odbZwCb5wunn0-1796281606.7192194-1.0.1.1-KDnoZH5Vl.2HaLL8rXuG_YPAbkOZ0kZlhzbfaA6ll2iaTx8tQeTyNJgOP.zPjJO6DH3JpYV2NHndCwZ8vbRprgMrVTHciPXjTJbwoef5cuZkKG3ydtpnvTk8eqqfvP5E; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:36:46 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

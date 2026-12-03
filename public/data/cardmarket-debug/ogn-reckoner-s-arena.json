@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Reckoners-Arena?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65d541f89b268-IAD",
+      "cf-ray": "a640bdb21d31510e-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:29:21 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:35 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=P3q3yNDwG_jkRiwO1DkhGRY7ddGPuTevSZTgatZKoPY-1794662961.2980394-1.0.1.1-28dKz4BwCIi91cPCAFzYlp_0RThF7UWIGJA7ll_2MGy0wD5TRZfdJH9B5pfn7wS1yFULvHJrqlFPu0FJMovuQMzOuJ89VZRgWtToKN_.IZzVC.CXF6fUgvFjKoMPW3vM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:59:21 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=J02mU4wVKrEyY.CAkrq0FOnWiqnPsHkeHaCJaWpRHyY-1796281715.5367231-1.0.1.1-mfgIOnIe4862cEdWheART7BvOUng7ra0lWpROe6Ac5aoG1PTMZ8u6.IOV5.CJZPbvSbeLQiR4EedpiOJWdEnI0M5ARYltdYyzF38xuMHFMwJY6Wu4HQIWUmqo0W4lK.D; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:35 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

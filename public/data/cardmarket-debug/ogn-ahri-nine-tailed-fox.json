@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Ahri-Nine-Tailed-Fox?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65b0738974b80-IAD",
+      "cf-ray": "a640bb72ccc2acde-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:47 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:03 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=c9RFUrxPB0YzMJOyEJjhZ3BjBFMDZxPF6P3KRJE9M4Y-1794662867.075164-1.0.1.1-mWiokFQGly1cW2UPkTyO0GSkUq5oIuKW2km2jgObgugVARo6ZXqOAAXpE0vxUtPUcqZ2CmQ0Y2uwmCLRgryofb.7Oh2C0n4n2jfDWw7Wiyg2CA5yxYgmmx8j.7L60R4L; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:47 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=OG5Hl4oG0oAq0_VQG_aaN.ZfvmB_AiPIoyB3eUJEaxg-1796281623.485864-1.0.1.1-8YkGJ9fUg_2jbqffWSokT9id0VqHp7DaQeWMZfiduamKk3u.kuCmBInM6.XHNMdRMIyqQTjx_gWVt1RyLB.QBpybLXKfBgHNmLBFWOWOz8GvZVq2CHmGSrnyBCL5L0J6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:03 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

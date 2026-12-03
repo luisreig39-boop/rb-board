@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Fortified-Position?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65ca18f3ea471-IAD",
+      "cf-ray": "a640bcff8bd6ff32-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:52 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:06 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=tW9iLIvwEyh8r9jc5h7zfs.eZ1ZyeojBv.OGI6K7sOw-1794662932.729504-1.0.1.1-K8ywDyYy.tK1ra4rN2dyJpc_ZH4ckrrno13V50ez7gCqPY499u841gEF5vxQ.ut0p.FO8DpMDiNy0Sq7wphKb6XkN4tQmflz3cDw9bQn9Q1I6KCHqiu14Akb6Ia_8QiT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:52 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=9Bwaryi69hIPmUMuBJwvZJhV78ScGYe6WHbPlhedb7g-1796281686.9679673-1.0.1.1-yvLLWKnmHPRXLm4q7TBG3RiRUrvRAIhT.gVPO7.6gG3qReE.Geo1uAUkM5KWIKZlJ4s1gAFNBAvfIJWtL_daomg.hkXiG7eMnKCkM8atGN6qEUahub67we.4wBSTDKkU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:06 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

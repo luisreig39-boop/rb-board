@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Obelisk-of-Power?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65d1cfe63d471-IAD",
+      "cf-ray": "a640bd7c3c2b03f3-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:29:12 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:26 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=kFSvJwuXMTNNOWsoxAHcpJ_3ZyUfWA_3VYhxi8sxVvs-1794662952.4791083-1.0.1.1-h8UnlJxJUxhuh4wjBDMLzk3iawF.rkqYgJTg0REn4E1ZsLrjs0aZa2VgAbVXCFhUa8QYHqBl.JFpq4hpsl1MYzm1Trf3B2rEtHtD77OONWU2E7IFIE.Rwh0IajgHtewZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:59:12 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=55JGGGGeqrQhtLnBYPtZbsBr_jhdkDTp.DtieI_YakM-1796281706.9146385-1.0.1.1-cH.0eFY5YTYO2yS9TtwM7PxBoZ_uQuPebTkfmdm1qhjPV.91dwmTJs1QhpyNIrq3Yt4IOP.1PtjzOKMYjeFGPxSiXRYsVvUGO2XAYfdGXnsIAHz8rTaFM7xTY3428WIL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:26 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

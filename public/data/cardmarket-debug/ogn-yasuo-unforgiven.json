@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Yasuo-Unforgiven?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65b3c1d41d471-IAD",
+      "cf-ray": "a640bba61d8ca1df-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:55 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:11 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ibaHuRhUj58Gwsi3D.ekrZsLc_loBUfSIviVJTDVimI-1794662875.5383701-1.0.1.1-uJQrM5mhNfyfGUtcdxE0CsTA4NRT1xbecIBud1tvuAsqEVCXOCtR3Lvz1f2eUApv9xpavRVFguzbgkkzkkcNY0SkeXfNRVSi8PzuDbHUbsVmrbRJcjgkAFCAyEcyZA7g; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:55 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=8AWJvcQxyb1pO.LR8hbjFFyoZ.jrknHOEc6Ij9ruZIM-1796281631.6918275-1.0.1.1-yo4zhanMr34PkQ_KHQbF7S33sJtEYkt3Da3nbs6euOfR8okstrA.oVqc9GNJGDH8Zo6FOwuW2w2hwHCk_8KybinEfWCGHHGLN0v1agAuKfkfU29fU8OBzggvrRm6xddD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:11 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

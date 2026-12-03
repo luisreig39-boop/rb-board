@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Divine-Judgment?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65a59b9324b80-IAD",
+      "cf-ray": "a640babd7a9e4aa8-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:19 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:06:34 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=4fug_1YW0H.r7tFBHiL5jDRilRu9E0hA0aQZNISYr48-1794662839.3206942-1.0.1.1-acWRY0Mc7q7v2GhJRQtznsUhRzTflyyREzHl1BbNF41EOT5HUvHUyPNZDCh4aCZyHsWLtg2Wvp.K1I7FVcLefHWLvGGZ4C3fhWdm3_FrO.TGbcrRhhS3hHw0QeIF_IBm; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:19 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=MPJIfkeI4zQjXMDJsOKGomGaSIwUI9p8Q8oFKq9EWik-1796281594.481528-1.0.1.1-H5ThNqkKYj2CKJcMXkTB.NTJ0.aeThPj_ysQ3zrcq8XJNnZ.yMeSlZsD5olCy1md2M_Rdz82eskEdEVSzRZnXdGqg147P_vIDZYP183mEYI4u1j3NB6KhcYYA_ZCKOjo; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:36:34 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

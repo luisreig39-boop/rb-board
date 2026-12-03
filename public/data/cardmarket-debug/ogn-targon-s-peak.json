@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Targons-Peak?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65da2affd7560-IAD",
+      "cf-ray": "a640be025a7a4aa8-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:29:33 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:48 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=UVxNK4KYx1CzO9xw44eu.H7Y0obReHTwJjzgiAU51MI-1794662973.8619885-1.0.1.1-K5c5zMxYJIoD2ABiD8TAtD79g7s_eWhL418pTZmW0p0Sh_FhMaQV7_sQTvCKBCjCugisL.anoMwbkTIbYwLddfTp2O2bWtEmvg.RmPhDAFSHSMDVMMUG5VgrO.LnwzEJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:59:33 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=o33UQWTimH8un30ENT31RskCGnDBjs3HhLJ6Ut69EAM-1796281728.3722332-1.0.1.1-.yZ2TmD3NyazLwdHQ1OK_hA4sWQAzvCFZrE3v9VrMU9e5HZYzdKIB0DNAeuMYGDEUgN7yTboEBGIYr7qzkBSCIpwNldn3XmbQcqfDs3lt5XUb24GOCt_JQ10gKpmqxwF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:48 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

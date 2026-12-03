@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Navori-Fighting-Pit?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65d065827d471-IAD",
+      "cf-ray": "a640bd608f82510e-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:29:08 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:08:22 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=EPLZelFTFqIgLHrXz6TVLJxnwXbdwiVXwm6vWEbPOs4-1794662948.8572128-1.0.1.1-MzkNvdREq4oI26.5It6XfFMvk.VEvjwhbwstWJX0I6y03y72m_aJpGAOakojBpgABQSlzOZzASHnH8LGp7L7Ee2A24vXq2AcYJwm3cb4.QktHiDKhkIFSiUE2haVihFN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:59:08 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=17rCuy0rjodYwwQHIj2Ho9rORBELZyNCfTNqeT07Ka0-1796281702.4862812-1.0.1.1-T16K1dVVrCrzYDX1xEFHei64OhkST5cmtSIeX1Ck7pupQ0RbVkjFaaeiN6SndB..UKNjjOmHWVo9tEtDKC65SjbRH6Fqr.zy2AgiGkp.SEJayIBq8PZBu99fQKNkNhHk; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:38:22 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

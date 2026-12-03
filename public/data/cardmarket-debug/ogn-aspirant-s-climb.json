@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Aspirants-Climb?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65c564f5c4944-IAD",
+      "cf-ray": "a640bcb30f114aa8-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:40 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:54 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=GHQFbzdX9PVc40IJcLWLwoZqsn57qmBT.7clC.LwDcI-1794662920.6862237-1.0.1.1-HJ77cKqzGrGPvNucZLVuXoPgE0ykXmPPxVYq4.Ck_oXXETgMIUMBKexEunpO4o7cBwO3LW2e2QnowefMAiB90TgVYOQS5c8Y8QRlE.rmIg_f0xb_rZ9cVx1fnmXpNt5W; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:40 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=TPhT2Ls3XcCWvW8Q08ltde_nJ0hVpx_1d9Sul70X7fQ-1796281674.7230515-1.0.1.1-vOZHHQT.L8L7HdTBU_EGEFNdlhZAh962tfAL9.hUQG31Wd7Jy.8akMtnY9s1p1mOdUYuF6sohjhRwxehRmtf.r.3Bc65nSLHUT0m.X69ijfXotqrfIooxXQDHTrBk52d; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:54 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

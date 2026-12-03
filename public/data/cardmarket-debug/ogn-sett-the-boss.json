@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Sett-The-Boss?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65bbb1a662072-IAD",
+      "cf-ray": "a640bc252a37ff32-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:32 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=b6B9fkSeNm5mNNq6BDKYkVDVCgFXrxWlYaCQigGKJpk-1794662895.8567765-1.0.1.1-s6JNQnurR6AstaIJ6YXKQTUk3sbuquFuYLaFiw4mRcSem3u6hjVvrL8lOWwxVYLuJt1NMb38nBDZEQKk0t73qb1XeHAj8DtlwhZJTjYSKXM7YUIxdsFIHh.PKLUsC4Yx; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:15 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=rQEDkDUFRTyUnHySpguR2vkSjrvkgA4_9t9oCVFiHgc-1796281652.0230596-1.0.1.1-aQpsXf4YOWyqzVrMdAAw1rrzXfnxkegsthwYIHRvhxRaoHZFdju63fZy_iBLD0qO0faObxeYu1NgiNbFSIN7HQjpByEFVJHefFYt4YQf2DDxbE2cjSHyQ2jy1WY0xbZx; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:32 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

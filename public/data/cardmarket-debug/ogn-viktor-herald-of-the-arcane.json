@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Viktor-Herald-of-the-Arcane?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65b8a5b502072-IAD",
+      "cf-ray": "a640bbf21e264aa8-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:08 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:23 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=JS62qCn8HYm5Rkoh7NuOW6jlGre5UytfHE9lJabiZL4-1794662888.054631-1.0.1.1-8vOp6drLxhFA2Un.SpWsTqnliDfSGtfxB_l2ZAKIOSFA_gzaYv82MaX0jAbDXN.5bQ5FcQYi49_hL_bsuLspjWkJ0dRVW1Xxa0KvGeBdgSFV2_mQ65BEG3CY_d1LuqA_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:08 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=O4gepA3QBoPNncTp1CA8o_uckR1Ro_Nqv06oaCwO7XU-1796281643.8552136-1.0.1.1-A6TJrMfKESs8kngNh6Fn8pQodba_z.nOq4Vtr9mcOinKFc2p2.c4hMHlSi.273biOeo.uz1P4lmXYlzkQ.Bn719xmErM9grwu6.wLwpyUIclZV34xDfoGUYjI6wDaWTh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:23 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

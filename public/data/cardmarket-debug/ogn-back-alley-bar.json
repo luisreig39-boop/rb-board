@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Back-Alley-Bar?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65c6d2bef4944-IAD",
+      "cf-ray": "a640bccecff3510e-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:44 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:59 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=XlKbXHBx3btMyXoy.vTAZHZ_oZIMnl5sE_xui3xNx2E-1794662924.348946-1.0.1.1-EJTnJNAterXhqUkAMs_mY5dARDstKCtyJt.AcsDiAaV8VKzF8yDjYwNVF0rvCuJMSccjOrt2kXsPxoMbQEi5wiPmNE9Q3myS5u3RuGjb2CFMNSmhFwnPhcA4o.oGhjiu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:44 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=kmDsFifQV9Opnp9N8dx5iYY2bEpFW8ahMzcKgZBEG60-1796281679.1675353-1.0.1.1-Or3N6C.JM5oR95syJW1HitCfjRC5WA0A4klXOP_mJ3IQh.Z6lpfMbjxBWy5lEUyUhT6w6rvCT1knIQKPZcqFFmQsc9iC6WVyav.6pHyc1hqa.jMQgsTkEXunfMl69B8D; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:59 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Shen-Kinkou?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65a0c2a462072-IAD",
+      "cf-ray": "a640ba720d7ca1f4-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:06 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:06:22 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=cxSuo6.AIqWe7hpkvtUwD0GlIuDHoMyvByNBjeYoZlY-1794662826.911084-1.0.1.1-yK.fzaefU6wpN4brOb6Iw5YXg2InKtw.Mz47ydjxsSOv1OmyeJRJtnmwudRVfH.dCVhpp5m6w0YZ2aBXFn0cS6ej0i0NeCPY_eGJgHBabdfTiyRyP_I0FJIselH2bN.o; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:06 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=dVQl4ZAC7YCYV2tUSYI9gcDleI_mddP3GDZIbNzCm.s-1796281582.4107234-1.0.1.1-iepSNTl6pVM2ERbc9eXyw_x8pNLJXR_anKki5aZrge4PXOFgicZr42os.4bQcMN8WcXuZqUy9Rm0Z6qRsnUIRxrqCBTq73pkhmTpsYJXWD.d_Qdrzhl52hKJwvzU2Ssy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:36:22 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

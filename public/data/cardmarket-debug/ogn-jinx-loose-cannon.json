@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Jinx-Loose-Cannon?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65ad53f142072-IAD",
+      "cf-ray": "a640bb3f2bb8a1f4-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:39 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:06:55 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=9FxqVNYIfSfderR5_R6.9Hv74B4bxrpOLgSfELyq4Fs-1794662859.0813043-1.0.1.1-TtOxinhvA4aAz8wA23KBjg4.5Vg9ShW6E60Zd9FOZ29Y_mvOCUFyC5cE9bzVl8nnZ_yuDLDDhmVxgeG3Wviw13S4y7.NfJDHHMQWjTKXgKAyRQPCFuc.p89tZAYz3AHE; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:39 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=BJoU2fF1xaVpXnbAGew.DTKCtIBc6xt6JOBmlUtj3eg-1796281615.2300758-1.0.1.1-CjEdeI4ZFF3A_oZlW4XqvLENdPoZBTV3meyRWgEkfHep64TlilvVlktV54b6Fmp_Icf60nQfyhstcvD9tx8ZzizFBjXtQdxI12sXE52vmZUuycVaIYHU2WHRxzPNoY5E; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:36:55 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

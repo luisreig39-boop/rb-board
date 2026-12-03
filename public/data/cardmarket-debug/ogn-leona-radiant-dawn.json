@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Leona-Radiant-Dawn?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65b572b9a52d6-IAD",
+      "cf-ray": "a640bbbfce43ff32-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:15 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=DAbEDzA8gaCJAeg517qJP5ZpeLrDxy1WkpBzRHzQME8-1794662879.86976-1.0.1.1-ejqT0KB.GL7xlYc1HPnNzCAbkoawhu4RvnDVpb5DBAUM8.veTV.C9jF1LY6mOD2haHQJ2DXEzr715dA05EQOy6UPZuzUg1vgJr.JQxobphkdqBCffdaKnSas2gqqt.oa; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:59 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=VcN5hCBIvKB7h1hKzOAmsP66iFQL_TIF_32LJAQj55A-1796281635.8016365-1.0.1.1-cKQHiTKnNoGmZd94SM8Uk9CkxfE9hzJicqW26mKEaZhETVh_MFxSwFjDirnMWdIa0Rc.VZPahDBNl3ikfzXk0bLjaWnK32X.xO6J4ZZ.4Zn1K5Jqtum4YoU_n7CyC9Uj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:15 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

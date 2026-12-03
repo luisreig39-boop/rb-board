@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Darius-Executioner?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65a3f2fd7d471-IAD",
+      "cf-ray": "a640baa10e6ba1f4-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:27:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:06:29 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=m9ZhZYIeam27hRvVfJxhdQ_.SuzQOP2Qfqa9ubNlpv4-1794662835.0711212-1.0.1.1-scbO3aQQlglQr5ENniFcz1ADyMNz.z3sVJs9Q9JaURihNQOKCyu6wEniYNdVJGbbJG7Glc1Z4srEjJ69kAGLRry7o8Tsbd.77HMXZeUZbMNPfaEPFkI6.hU1bx75gq3X; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:57:15 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=947DHp8c1rKDM6ws8oaC6RGOoQmVHFcUOMcT6VAac2Q-1796281589.926766-1.0.1.1-JSyHVd9XpV8wksJcDCniLLGbbCF4anN9ie0s1zOFRRPlNsMDQUBrtoM1Du0kMphDhRohDj3tdh1i02tnOyWvOQ.Q8O7xiQ_qL_CMBtcX_yxckYayBig3ToT7EIPKE95K; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:36:29 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

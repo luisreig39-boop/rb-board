@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Altar-to-Unity?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5a65c3edf3f4944-IAD",
+      "cf-ray": "a640bc9c8bca4aa8-MSP",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 14 Nov 2026 13:28:36 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 07:07:51 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=16,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=2RpXKc7ZlqFqjXFdd0aUlaVBGjyC.K4BlEHDXlbfGFA-1794662916.935452-1.0.1.1-A1.EjVWASXgjcyhNJ0Sb24yJbgkGM9UObpnsRC8sE1LK3yQEwYkHbJShpnvDWIVgVQvCtGtJ6StmXZ8OeuZLUmr2S5q67mehxoxGrsW50RoQdFCAeHnrAYp.EWrOge1V; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 14 Nov 2026 13:58:36 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=8A3z8HAUp82q4UpmlxaQlNoGyorM9oLbHN9LK4SIGMo-1796281671.1230078-1.0.1.1-_1X56EI0_YAlmKcPgNjEi.LaT_b4ExxTrPC4rqJQjx70BxpVJ0J6q3DGq_I8sNDlVpjvFq2USsxFnvTCzUpUi.7n0dts_UqgUEP0FxxROijx.QlWUENEekccOfGZkQvV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 03 Dec 2026 07:37:51 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
