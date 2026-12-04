@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Zaun-Warrens?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebdcc5ce54ca6-MSP",
+      "cf-ray": "a64b9895e9759c40-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:18 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:45:38 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=_Be2FBsjhEFvAEvaq1MHz9piXYM7nRJeYW_ToxStfJw-1794750798.7815027-1.0.1.1-Yz6fZUbgdSGKM8OP5kqKf00OoPrxCFdfqRsGQqTvDWX6dkk4sYiV_WIhegzCgJFalTsJchUdMBTrAjaHbZDG6LyPpZliwAzvgnmUAyo9tvnjMjEX4L59f1D3xL4c3leg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:18 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=9,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=wBt6B8Es6RQdg74NxU6ybbb3uHXIf6Klaau0T8mZsiQ-1796395538.8650045-1.0.1.1-yKNYNkAr_7NMEjMZNj4mNX8nObLRfxAx4UMcy0rEsYGM0STQbkKUylBnM2i_tiOE7Fd81pBkB.zwP89XPiEQMdZz99UEPrQH_AYtGOhV87es9vNGMXuRl9h9r4to5rr8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:15:38 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

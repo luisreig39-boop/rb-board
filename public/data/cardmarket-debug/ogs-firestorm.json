@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Firestorm?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebe01eacdacde-MSP",
+      "cf-ray": "a64b98c8fcaad61c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:27 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:45:47 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=5XhF5vIKKtP97vV0ymXzxT2KFjdgbc8szlL5bYycCjk-1794750807.346537-1.0.1.1-_3wLFC54j79o.mvjLihWt3hGXW5mh4yEd7gFxoDklRhuCcrTSUpVbQ0X1LjcLGK5WtjIWHPkuyBRsiWpCtsM7JcL_we60X2S7Mb.xynstRIqF9LGRTOxYhQU_uBKqZFF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:27 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=egwUmpNbusmnhQ0CVj6i92BNbbLoKqhxVr9NP98D96Q-1796395547.0403914-1.0.1.1-fs73pU6MWA9lz3gD_hURQsLhNQx1e0Qqgxj24ZkNywOvlhysn.fbGx1bje683cLqGCZeuD4Rol0_.ukMqQd6SawJFv93w6FJf4AiULM9j4SsbdNcAucDWSWN6vd7VeEg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:15:47 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

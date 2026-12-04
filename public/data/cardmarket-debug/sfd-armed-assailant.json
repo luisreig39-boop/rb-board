@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Armed-Assailant?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebfeee9009181-MSP",
+      "cf-ray": "a64b9ac2adcafe99-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:46 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:47:07 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=i3UmWCVFWWnvn68oYspc64ves3A0pUIGV8U.yv77K0Q-1794750886.2275805-1.0.1.1-Vb_O0PFd1EkhVt9XZzomboAtb5EPXmKV9T.mIlrjCYI4tKFRGsluc.bNk3ky8boo2pD0qv_ixotBbCla_1GtzE6wlj4MKgDZURIbKnwubC2rjJBfSm4mOTdl3wnNthQZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:46 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=k_7afxu8Fyb3knWHCGb1H4.WTaMWUOKhogiHjGETl3k-1796395627.9466295-1.0.1.1-jEaxuVIcckmIXoL9ezfmG0hwokbSPAB.rNPvx507dsptnEGPQJ_ql3OSs1qRLjOlbl35rDwdxUH_rtwHoVeV8nwMvhRixkl2uALXiSq77xp1TKu1QbXTbaRRJQ4KYJyc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:17:07 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Blood-Rush?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aec00b4b024c93-MSP",
+      "cf-ray": "a64b9adb9b05fe99-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:50 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:47:11 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=3i956YlPmnG1TKjXisgp_XkgyWuBsRpEikYMJfV9U88-1794750890.7706673-1.0.1.1-f0upKT2pscbgEpj1_hQHqPlGU6Ci6CotVU2UASlT0847GfzbZJvFwvixQyoy4jvf3VHrteciKpj4i5MQa0txHTIMQXTTv4ea7ETHuXxkSOc.7aXSI57lMgRdbUrwCirJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:50 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=dharO_6nmwAhJ15J2JmidFGOEYXjDT9D9Y6iTD4LeXw-1796395631.9383938-1.0.1.1-XbMBhQpR6mmwh11S4Lv81uGv.Vrjocw8If4hLvo2xuyl_whyyYo.KRFq.TFoRDRizr6z7tkkEpU9qWu1GxSjXwMQLsl_O6v1BYVdiD5t9RLoRo9iFu60yWK8FBJ7FFyh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:17:11 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

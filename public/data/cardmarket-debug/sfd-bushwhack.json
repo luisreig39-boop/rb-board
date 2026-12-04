@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Bushwhack?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aec021ec2f4c93-MSP",
+      "cf-ray": "a64b9af78ff2d61c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:54 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:47:16 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ZOHaGkmeh8L3nGEn0z4QzwCJ1RHCT04V9SQ74ecrblU-1794750894.389551-1.0.1.1-kQWBwvIrxr3.AM0bn2NJFp71BoZcq7kFcIsvqiFbQn5hbt8eYMaVg4iGzpo3yjeEDu3DPmxabuM2LtMk_UAp6.Zdz5.OKJn156t8VMoFJAOMY667b9Q7r.zI7Pei3GY5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:54 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=n3BHJ0vDoVTnegTaHaannEQmSi0ncQn1WQWr7ydACtQ-1796395636.4123318-1.0.1.1-lV.KS37S7WY9IFmeewK6dTYw9flpiJANNoJZYPsKLch4wqIwT2drshGK9FYWHLWk.BAf7CIqk6g5T2rPE6VhmXDWnmAJDK0g2gFnU65OPvU5Tyk7T0KwUDEJp67eEtZa; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:17:16 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

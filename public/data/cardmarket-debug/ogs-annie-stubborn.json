@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Annie-Stubborn?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebec5ab424ca6-MSP",
+      "cf-ray": "a64b998e8e3bda52-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:58 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:18 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=DhpfeISk7fQ7U14swRWXKYI3w5_Iv.cC6_zzd8jkaGw-1794750838.6691046-1.0.1.1-xcrFOLwToaZb_wezQusLS8y.915jTyAwlsRXWaTQR_epjBIB6DqlOv7xIqlF53fTYZLxPtk.Wd0Ti_bCk5ix_Fua_aomH2sHY.8bzrFSx1G97ptPleTCzSm72cYmasB9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:58 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=9RqtROMrWu4FmFt3HUA1WWXcmJVrJEKAoGaGxGuaHX0-1796395578.6428375-1.0.1.1-DFH4NuZreR9ZgZMKLyzRL6koLsrNTkQKKk6SCUUkwhBCzYDuFfOiY9NFhwhqQn6cbnWHrlP7M8CQAAhkw.7vKA_fo3QyrBV7G_jXWCIrlEa5MHZrHUf.jtzt9nXp3fPd; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:18 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Sentinel-Adept?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aec08b5b039181-MSP",
+      "cf-ray": "a64b9b57185ed61c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:55:11 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:47:31 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=NRJ1_xdZBZqAv2emt4QjlF14fYf6NlH2dLpv9LM7kCI-1794750911.2559178-1.0.1.1-xY78H_iUat1E14v4O2RTGXRPXaAjaaam_APYIthxzcGWA_6KPN0NTLtcAcciJyWuU1iVl3mETYTUZdXJ2Dt7mi2NYLnBis0HyC09FkTaZ6gNDZ1uI_E0HtXddRRO7xik; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:25:11 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=popESwjstaeFpWU0UoEGtQdyfXsBVjqF.9ic3qBiLoQ-1796395651.6947308-1.0.1.1-PhVCnIMBGdkwfQY6MVF0KkjeP4SdLfsl.Nu9foAuxc6GZ5Ku2cTiB5vFwKsPvJwZV2YROQzhR5sh6Mn5tuU0w.pYJxSNTwPsX86FFj9TyzEoqx_z5L0G9klG44O5P2RX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:17:31 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

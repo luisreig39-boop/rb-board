@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Garen-Commander?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebf10ffdbacde-MSP",
+      "cf-ray": "a64b99db1cceda52-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:10 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:30 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=8kqQlEiDyerB5K3cmIrQP10NFczPlZT5UgVn5WkCyZs-1794750850.7158964-1.0.1.1-lbMCgLQ1FY3U_tJsL8Bq7CTiBG1qnTaCLoyImXmPnjeg.t93zWoNCs9OvSYXxGQWbBG0rbMM5wSCq.f8Hi8q4tNG4V6n6EtRcuwgSSFS.9_wD9BpHQ.qca8wpI0iY0OE; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:10 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=mgBLQhSgWcCYnLUCuyU_9s456LmbrnvL7M9xmyjJ5qs-1796395590.900667-1.0.1.1-kLrtS33HnPT0bVPv1gHYr8dBGlVEJLLy37b4uH9KkeXXLqj98eDBGll54PuHbE_UL3JiTPZr0XuFBEzB9rgbbf2b7EvUipJf.NaAEbLE5Lm9OabbOJfW_nCetoA3x7nW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:30 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

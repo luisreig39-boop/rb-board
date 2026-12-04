@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Void-Drone?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aec0b97a289181-MSP",
+      "cf-ray": "a64b9b8acbd0da52-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:55:18 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:47:39 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=SSTGhM.A_V5bI_06bjE9r8nxQMzFl7SzZxuU9ZVfKGA-1794750918.635885-1.0.1.1-UseYJXTvA6tOBiQzerLL8APlwG0V5PcVJ2Unj9TI4pw7Lw334HRq2Ov6YvNn5HCyIicn1TFb3.W4dnXmypRVC38y90qtGRfNRZe_WMzBTxpp4MvW2BLSPLufVe1joIJo; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:25:18 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=HhrOCi2R0H.5P4zhQzAUm6tWOEnorwyo98dO5mDHAlw-1796395659.9662912-1.0.1.1-zJ9oR1b3jUswjVBMykTPn47jKmEJBFpfK8SchltCr1E2odYbrP4E4cZT5RxF0stH9k5TkPBSUUyyCZUwiGDGtGyWkuJuerwgiMl8JNCoGXmIKw3b6e0kY9H9IzVMLqk0; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:17:39 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

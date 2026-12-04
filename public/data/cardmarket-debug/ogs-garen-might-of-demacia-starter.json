@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Garen-Might-of-Demacia-Starter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebfb99ce8acde-MSP",
+      "cf-ray": "a64b9a923b03fe99-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:37 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:47:00 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=R3b4dKWV3h1tI.odys2yO3sDTBBMFPloDIAipvyO9eo-1794750877.6967733-1.0.1.1-61TzgfI317unwJ2Q2gkxEPDMj5WzgkI6M9x8sG9rn4vCrOXHAy0uZBpV9qUNRZE9Qo0yC3.arWbW.t8jjAZ8f.297tvpyZfTcRQPN18GvSOOxk1h8nQVP9s8ECKiMN4S; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:37 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=pQN83WXdbab8pJALZApjfJtyWdK6z8F9wd.eIZRG6sI-1796395620.20055-1.0.1.1-VQjJQDp40mvgDK2CZYrQB3p0f2FRTe3XunnwOh5OLmOww4CvX3_dWta.qrCjTL16t9hXonSA2KF67U9V0uPWzrgJzkU1Bbv9ueDJdpVr5sVRtFcWnnorgjadx3u1ADuv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:17:00 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

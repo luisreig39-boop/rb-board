@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Serrated-Dirk?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aec0a2df1a9181-MSP",
+      "cf-ray": "a64b9b6facfbd61c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:55:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:47:35 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=w2oZ.fjpcDj5NdieGmn3xi.56i50qf.zU8ik5l1v2go-1794750915.0180097-1.0.1.1-5hnMPRKQp1jsrBO8vNjrUL.5OAgX0pErb4PXxFlu9D24lCvgwragsYkoViItNaIc6xUXwEZgG8d_qT.9RIwcAxG8EUjf1iMDGSWxbOGzuIchpUJogYNJKkjtVnKeuVC2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:25:15 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=Xv_hFvEIF4im9ILt7.et2VKLbRYQW9S7KRdxp5Adkts-1796395655.6245356-1.0.1.1-aG4zfW0nWQEaaI.svt7akrrDZgbwrk6W7nl8jqn_w_SmwL_fyt2dDN45IINF2PJfndfjA2iNbLohNhzKdGcXk2tWJ0k0vax6SP0InZ1zUGQ6IKVkFUnXj8irpCPtEh23; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:17:35 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

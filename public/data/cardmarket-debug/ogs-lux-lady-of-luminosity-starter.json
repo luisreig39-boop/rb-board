@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Lux-Lady-of-Luminosity-Starter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebfa29d79acde-MSP",
+      "cf-ray": "a64b9a77a9bbd61c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:34 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:55 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=nK1M4_UoQjaxJV9kgduVZUPNMZ6.GqcqqbdUYEpiwfU-1794750874.0209076-1.0.1.1-V_ceWSroQFuGDTYLrxhiBRSUPdjF4yL.KGPSb_UaJu4fqCNcWOjmL9c2XTsZ9MNQRYBNfLevs3tv6QNbIkmuQhzXUwZwuUNEBxbCGG1X2my.ttH0i94vQYJd0lGpFKq2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:34 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=kljZODxbiX7hNcHZCxIDgwo2_fPuWVSZ98ow8TLzpVA-1796395615.9428997-1.0.1.1-UngEVAXS36LlUfN0feXEd6ULwW1LY9VWzaMOjJuvMFKXvM5fx1.em.jxmYmlDPfXv1SToExdne7nHESdHPAhJgDTJfKmTYDdhjX9tSh9PBVEcm7t5v.NkXRymU6eOm4M; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:55 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

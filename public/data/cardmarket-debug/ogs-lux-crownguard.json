@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Lux-Crownguard?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebf2c9afa4ca6-MSP",
+      "cf-ray": "a64b99f2c8f5da52-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:34 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=CEwU1Rpi2Ukz.KnXRvekccedw0fn1ONX5eL.D5EoX.c-1794750855.1391098-1.0.1.1-XE1m_QOTIDv4cbdCLqtdymefXV0bcYKUncuAmdr2KHIpUl3GK_W49eqS8lMHxhUnWv8xoQaj_qMFAi9D4X5bTCJkS65ahhQRSeEesajnbkrZbDON8N6wZUv2iSUUAc8k; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:15 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=FcDaGsLi7iCVFwxO4cFtY2EL5h6zlwBtEO1NmNlWvIU-1796395594.6842859-1.0.1.1-.JXsEIdvczG8iEZmCdv287JProQ7MFftz89rppfLqey3bC40z3YToyD6DMf9GWJNpJZPXKRvcIRbACQPTtiFpqvgapJr9LnbQ7TCam0UdOQCfKb8dtqcTSTAhBhnq2jH; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:34 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

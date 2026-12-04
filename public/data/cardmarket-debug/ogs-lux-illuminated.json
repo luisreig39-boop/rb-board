@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Lux-Illuminated?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebe60bb4aacde-MSP",
+      "cf-ray": "a64b992d9a25071c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:42 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:03 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=gdSGSdti5vhdf5LvZwNSifGaOcVlhbgUHWVbjYBJWJ4-1794750822.5215106-1.0.1.1-rZ2meYRNMQgH5QrzzNWUlZLSf6xOsq3Hm3gS7Z3DUwTthqRFDa2Z8O9Jdu1hwws8izPdH4FSAoBuLPhGtQWhmbQAKd5wDpqi4LXunq2th7mg5L_Oq9ZlzkHGWqCaLkWg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:42 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=rpcY2mKbnBoV4UlgS1DOaiUOT53lzyN95EypnHswYbs-1796395563.139031-1.0.1.1-lac8iJd_Du3Td1nXoX6bLRicoI04a18EBF4FEXfgBJgOPWcJyiZTHoDFbSZ_tlX.O2jqcbc4mURIonvCaw4VpXZHQswQc6c6eV4e1nIer75ftn9heJpDIHkFNKg6epm7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:03 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

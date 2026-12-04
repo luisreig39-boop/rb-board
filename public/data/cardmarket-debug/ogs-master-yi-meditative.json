@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Master-Yi-Meditative?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebe2fd8fcacde-MSP",
+      "cf-ray": "a64b98fec9ff071c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:34 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:45:55 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=IVLrC8Ekepcwiej4776VyXsc0rURw3t6fIKwyTjhaa0-1794750814.6996746-1.0.1.1-EkvD82c4QQdtfxbwcwzJjcUC9iKfsgHw9FJzqcQb0y_klPkhgC2jacdnB19qaxO.nYCHn3SkwnDftECKgWu59KQi0XUdPhWsh0yKN_C2qzPQZhbQUh3Ls_o.m_YZD5Js; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:34 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=CAUfKvMFLbckrLXY8kW4Dm3SOvfacBMfCHFZAelHHEQ-1796395555.6500504-1.0.1.1-ZEbaoQen2daW9TSlaHlGKc60Rygy5tc_Wta0J4ynFJD6CuUXXUaXUWuRA8gDjVebKUgzpC2noomsx54mruRpL7fFT31HZtEYIMww5SJcZlxPGxZlajvVFcU4TMrspzcr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:15:55 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

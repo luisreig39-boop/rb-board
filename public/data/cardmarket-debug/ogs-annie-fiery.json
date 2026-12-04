@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Annie-Fiery?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebde57b2e4ca6-MSP",
+      "cf-ray": "a64b98b0d81fd61c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:22 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:45:43 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=TxhurknUNI_O.IX9huuPG2hOs0sf8g9BXll6hwzHhB8-1794750802.796492-1.0.1.1-kaM0YlW_qn2pYbi3F0wpwIbjebiZH8uMwLAeEW4gHRsXo_TmJ8tkX6VA4DpkGdcdP6p8v4MQOILZRC_12vjlJn4VEsxShcIrfGZU47Lqh3JtntAgTpnEEqZJyTOODsdV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:22 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=Yq9VUzt4vVrHP1KKLZClEYHyDhvM.rPC4OrfWzWAs5Y-1796395543.1795783-1.0.1.1-EUjyFaM.QZNRFd8JytHOHa_ZissciqQgH8qaYWgUIANp.Ck8FCqChY8WyfGrp462RFLU5yzRPJ.EsUOWJEjIGCOpmCRCZjQAmxEZY_dzRBsJna9MCBxmiLw4XoX6Hj2I; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:15:43 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

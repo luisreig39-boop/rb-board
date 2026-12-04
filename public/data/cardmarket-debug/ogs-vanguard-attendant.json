@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Vanguard-Attendant?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebf5a5c864ca6-MSP",
+      "cf-ray": "a64b9a270b0248fa-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:22 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:43 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=EEB5DKD7VFGFAiECxB9hXD2d9vINoUpn30ZVdB4DOfU-1794750862.4610677-1.0.1.1-blpiBo.NsmTLqmqmdkL0N8LJdDYT0h.zhfJgjhTt6FgneOh7mL3zJreMT6bN8XBkBnY79tnATKS7X7kAz_1wnhg032OenyvVVHq0cr9Mj.mQYYXUCbM2ckQemuSn8PLG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:22 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=MbUxBUgLZKeY5yhFnkbXIz1cV6ltdeCqtR0x5mzrZYQ-1796395603.0454168-1.0.1.1-LbBqckJ53.rvqf5FL954nZFm0fICsRttYYIlJ6zsfn7kbO94mA9.dK9bOG18C_zuI3krGOJ_uCEl2DFfLIETmLOqyWyDu51cKoUKSe_R.wDoNkHJ9Dzf4gEtmceoBg4A; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:43 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

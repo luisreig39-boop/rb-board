@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Eager-Drakehound?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aec056dc0e4ca6-MSP",
+      "cf-ray": "a64b9b286d60d61c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:55:02 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:47:24 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=hnn5dgFGrvGFTT.Yh4DDNGhXDYoAjLOl6fx0yM89VaI-1794750902.85752-1.0.1.1-5LV7pBdiWcqXg9tYBIvYiHU26Ip65pKCp7WZL9VR0AFLMTD2k4H6_X4bA2WJ18HPxRriFn9hgtgSlzznUnVyEifDnb3ycDy_NwIlpIo9WYxTYQ6n6bgyGHLB1G6TVamC; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:25:02 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=LlNX7kCPFVEAvRt.XeoWZF_wosuhMSy4pY625kMeUqE-1796395644.228785-1.0.1.1-3G2uuArJa9LP95kBxJFbtcXc5N3DWYBAjfgsLPvRSLIbhnXynUGliSKtzZ5r1d7no8UZP0mdoIExGN4JR2FQhM1cqET7jWBT5NEGfQPftrxVaI9f.2QJxS.gmqus_tDL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:17:24 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

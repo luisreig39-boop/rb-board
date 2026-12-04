@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Master-Yi-Wuju-Bladesman-Starter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebf87facc4ca6-MSP",
+      "cf-ray": "a64b9a5d7c63071c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:29 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:51 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=1oAbUUTMNa0rMnn7RNpadsQLz67IiId6.0tyvEUyp0U-1794750869.7620707-1.0.1.1-HhqHiV5OezkfCCoqgmkrMXhWE6HfAUBzHBxbt_XvdAFSMWuX9.v2lUSpxnlsrAwio0Mzwsn_rH1wtqKE..jPdHs6XY02htNd39QRemo6NgnOfGcCSoLqwxC9b2aftiJq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:29 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=eH.M6t6DME2kmyrTTnRlvQ1drEYwtyfy76frjVse9CA-1796395611.7534497-1.0.1.1-jeSTKaEMieDEuPqCwvxggNIIWDdAjYBI1guE2EoULCGvLFGoALRyhEY8PAvAT5d8cETjYsmU0c9l2tnHyASQTfMG0tFeo770CAs.iW92pfuoNCbh4JfBspDDCYYhlwNd; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:51 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Master-Yi-Honed?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebeaaff52acde-MSP",
+      "cf-ray": "a64b99747bec071c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:54 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:14 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=f8_qNfFDxa7.oX8qdPCDnAgjtJOM8Crzx6dYXSenPGY-1794750834.3960984-1.0.1.1-JPu3.714w8DLoUS7svhC5UcTtwEzjolY9SqvZoqPFyv7_870cYfAE1yNgFOn5eOAMMRfisivhH1sA9qUT4RvglXyZwU1kZKR8yGtb7l6CFQdJ0IvoZsjymGKkeXjjLyp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:54 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=Lxvi.f9xF8chO6Q0CobZpxx_sLDJIiL2jtpr4gVPRtc-1796395574.4748616-1.0.1.1-EJl21qA1v4kMiojJZnYaibxM6cYgOAKNArnTat6VMVPr3I51vNzLFLoOJUx58fhxifQH2n0ya8CdNs2RW978NHtDANwLIRrEyTYQQneTTZlvUO1IVPVJbGGR1bjFo9x6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:14 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

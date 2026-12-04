@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Garen-Rugged?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebe791ca2acde-MSP",
+      "cf-ray": "a64b99440cd7071c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:46 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:06 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=3PwPb.bvRHSP0_Nq8Lnhct7SLzVamNxi3cb_e1P7E2k-1794750826.4179695-1.0.1.1-_scuOxnnyTjDNFyq7krKd3cqc.ERFHDknRh0mlbrsKHXXOk3KjE8TaaYTSAPrrrxiHsEUc15R77rkkG_OMZObXG8bHvKpQSzJFVtDtXj5S.dRAnWcd6PkYYsy32bDSqA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:46 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=s8LUGsPPQoiasyEet98rT9UlnzGPHfoju6B7eCBFk1E-1796395566.7278547-1.0.1.1-zXzKHNwHp7J7h91mhDxqEUdgvdaMJW7Vn_3UazX2rWkmGghZqoqfugLZ0m8WiCWHLEBZIDelUHfnLmH6p1cFZCG9RazTdgG6VwbPtJi4hwcu0EKomYKw0HlsPMM2f0QD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:06 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

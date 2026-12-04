@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Gentlemens-Duel?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebe920fa3acde-MSP",
+      "cf-ray": "a64b995cbab0071c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:50 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:10 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Y6aK8cFVO.pL4TZ8ATLjwdNjUn3AlfU5Z8hZU6SMtXo-1794750830.4083848-1.0.1.1-qHiMIVbE2ee3H4LScu.NtHWG9LG2jkqR_K8.wcRuHZf7NA4bo8nXwvm2lOAslf5MUaXQhp4ldlXGzV7EokLYyzmiRDZznuWRG0RYSwX94cGYE8KZe.X0hhtijcETPFVR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:50 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=rjGSdZSHitfDFf_knmtkwB1u0uBdUXTeuIIu7VExvUg-1796395570.6724923-1.0.1.1-.SZiA8KQC1QuBhGdVzRt53ijSvMvztF7FmOBul6DJiQC.XUr32A2e_IuPcxjkpI_e8IUsyLsQq7.vy2iAhe4SNPnTd7XU9Rb56QdkF7cjTLEhOgPn.9zR8MEjFftI1iQ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:10 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

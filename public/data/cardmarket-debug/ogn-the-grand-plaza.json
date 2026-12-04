@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/The-Grand-Plaza?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebd4d7b944c93-MSP",
+      "cf-ray": "a64b981a4e6cda52-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:52:58 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:45:19 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=X5Bb5vz38oHoxi2wU9bOx4PT2jgnrzTo6FuzzVZowEs-1794750778.4806519-1.0.1.1-s767cI5rJipADXBMOXQa.W4EQm2TmHdgoL88J51eJYTpYMkXAqnqBvsFMXqz1KJqBP1F4RTJ37Hf7.QHBJMMQKvSjMP4OD_II0sgTgLUFEfKWjcAEq8Gy2QZZvZpjTDk; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:22:58 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=FS_qL4Qx5.zT9.dUx8zkSRB0ach4iEjFVZmwKadxDVQ-1796395519.0886648-1.0.1.1-Q.1d9jqmBpuDJ.9GJ5yzY6RxzszzPHOgoH6JwzrJ9TKKng2auI.QaMCFDd9ZDyEzdraloIg8506sF.SigxsugGjXkT68eadueCVG1tr_ISuXfT4XfYHClnniXK5Bevxu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:15:19 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

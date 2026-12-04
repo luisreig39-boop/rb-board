@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Origins/Windswept-Hillock?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebdb3dfc04ca6-MSP",
+      "cf-ray": "a64b987e8ebe9c40-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:53:14 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:45:35 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=bVPQZ4c_UORrdBwDqnUVgcRCoSqN0vFy5lMugHRnz8o-1794750794.858333-1.0.1.1-kK9z4FpiHUY_5dzMvhJqgftYVv5h0WbNZJqoEmSIWsHb8fGzjSMp3gnMdjL4hAxgbfX0pigH03kWRYcGNbdF7zEq4BeQUcM_pySEBjc3y2V7YCnxNsfp5u0z7iUstkCO; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:23:14 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=6IYSnfAovIdSgsG7HmAqDRxGnCASiYWZ0GA.vmPy14c-1796395535.1304436-1.0.1.1-rZ1vYp3gb1MW4vdNaZQEGsPSzqwPnpqDkP7gFmG2rFmMWgHpEBDE7Yb0hLZfkdPVFN0elqX3jVXWd.sME4On_1qXd9RrDnpHlhcpT7yIsJtk1R5Ij4SN0oCdZtBVeB.W; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:15:35 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

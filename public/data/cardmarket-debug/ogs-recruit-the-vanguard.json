@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Proving-Grounds/Recruit-the-Vanguard?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5aebf440caa4ca6-MSP",
+      "cf-ray": "a64b9a0d6bd6d61c-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 15 Nov 2026 13:54:18 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 04 Dec 2026 14:46:38 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Tnk._k2bj0w6RWv3F4RPP_X47G2ZnZEjmhv4ANykxiY-1794750858.8864667-1.0.1.1-DNF0oCsN7o062AOqEHOlotKDJjBGaN2LfS35iew2OBji5bPsdnrg15aD_J0vETjdgRBjRADjV7E6QsQbvcX2N4LtfK6nls6zu7neZPGp0P836M8Sy8l8KMFFkcJjHeVv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 15 Nov 2026 14:24:18 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=k4u5Gd0Ib.33h9E4QYnlklK_tINlxrDO8zyVsJ7p4j4-1796395598.946817-1.0.1.1-cqqYPjdAAHzDpxxyDVyBYwfdAXlFAr6ZYqU1oxxs9DB0ZTRcH5560aYI6cbIKEvk2ZjIpKgt0wCP1MT5mhqp36oO6aagjuO4PNuyKC67DklolppnMl71Y4EJFbQ9eo6I; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 04 Dec 2026 15:16:38 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
