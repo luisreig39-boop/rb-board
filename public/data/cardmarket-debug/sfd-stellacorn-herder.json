@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Stellacorn-Herder?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b797d378dc38a4-IAD",
+      "cf-ray": "a6541dc01a8ae190-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:40:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:34:39 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=LVe.yyUzQYXi7yCszg85UAbIDo.NErAiVzD.3AoDDL4-1794843615.277237-1.0.1.1-WJGgUra9qdR41WfMYMEkQ_ymR62FyEXHe7IbMvqCEZtdcFrgcM_tmfFns3DaSXDnyuRulEhZy4OoxGtAjcTCpajm4XqOazFe1u1.zdpbmy8ua4P3p77Hm1AjY6bV4QzA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:10:15 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=bGaN_XRK4jE93mAP.kuuLUdt6D6CNHpxHBo9gmUv65c-1796484879.3723168-1.0.1.1-1GXDgf.DtiPfg0dvWHoc20QCI_jlaWa0AVfEItNei36sRfHshv.CKkB.snQr5ZnePDhgYJOaYnBaPsCmQ5goA.y.x2ZQcKF5zQFHbSF0ISBLmZbwF8_.pCSie203Wwcv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:04:39 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Perched-Grimwyrm?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b794934db04a2b-EWR",
+      "cf-ray": "a6541a788addbe47-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:38:02 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:32:25 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=P_j16UfJ7lZaYcu9sp0CYEFB6abAiVQUlA2MGRXDu_w-1794843482.1307292-1.0.1.1-b2hsh06p4UKH5b3xWbgC3KIIrVTEcAeclRqvk5z_YI8E5ih9.j1pkGjEXI5z1pVpGtyqS5fhFx1pIP.RVXAddLm7sBo8sTuxE5bJJLlZvGzVdCIThiTEO8cNpb78JvIe; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:08:02 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=uKjA2mnt5LtOEkRgXpvI3ax4L.4f.EM.CMVHFsDeUds-1796484745.049023-1.0.1.1-lqOs5MNsZrekd0OmNQWKs1.P67x0yffF3amOUUOXE9Ng2A47PMlGFGFpc6pX9yi9e7mufx2pCdlXC.orKd39yLJO4ffuEbPzBccd9DWRNMOzfN7eqCnFXaAmgKHKQWuu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:02:25 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

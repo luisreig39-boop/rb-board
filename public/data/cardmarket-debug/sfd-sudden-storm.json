@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Sudden-Storm?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b794cb2fe8cf61-IAD",
+      "cf-ray": "a6541aa6bf69be47-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:38:11 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:32:32 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ixHKUEaX8x36lu7tjC0ysjpZIPbqvQc6pYOh3PteATY-1794843491.0648522-1.0.1.1-1X7qWL.j9BQPS9ucyCvxb7wU5eZCiWB_lxuhZAdkVBhOn_Y00C1egvIxFV0U.J0xSgwOQUBHMTdE5hzAq_Y2S51wBps.rWICzSQ3w5T2W1koMoVxQiJ7DH_fP4wEEhIY; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:08:11 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Yd7hiUsShobHCALFRcM7rXuXFbiUHXaqdU16NS4uM_0-1796484752.4385355-1.0.1.1-AD3XrPdXwGnj44rsm4bPQdBSSWlRtnt4ju9qYAwvFcmFlMGazA93oqKJxvb4sRugnMP62gz2lI.jveud3_Ya3zVnLiIVOFyw4F_NF6CJZMUOqMvPL4nz1y9Ui.x9sjyT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:02:32 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

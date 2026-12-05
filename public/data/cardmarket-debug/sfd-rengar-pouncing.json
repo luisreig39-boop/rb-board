@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Rengar-Pouncing?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b7959928928c63-EWR",
+      "cf-ray": "a6541b7608ce1c75-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:38:44 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:05 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=13,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=JJXTOCuGR.nO4o2a.U44SnmcSugwnGefwEUIZ.npero-1794843524.0312462-1.0.1.1-onGw4Q0fh3TS4g7DGECbLP.AFqHS13rzypAE1lAnHAnaMMMEprbEmoH_OHXWLqwCToSJpxUkQA1n5H9Q92ZCNgzXPieyvpBqT500_D6jeJM_2uRSX0ByXMgyiVV8Pnhq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:08:44 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=mgBofLbjGSEZrUQ02.rC6YbdFtrvSk3PozPANkfCEs0-1796484785.6123047-1.0.1.1-Mf879FQVu5uZXusvZaiHMLhb6hLryIm5pSaJN1VzcolIwi2euOjPPUHBnXPIYV.uISqqI.yfjzvY8GHuKd3SwxINpw5HPJ.X2SXkKEOadZV6kDP7HgqflUW0gGyqDtnc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:05 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

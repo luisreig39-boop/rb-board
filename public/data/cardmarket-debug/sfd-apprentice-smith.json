@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Apprentice-Smith?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b79723cd322978-IAD",
+      "cf-ray": "a6541d13aa4ffbc5-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:47 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:34:11 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=g3kKf8ofegkXAhiWuuHAOKhHkuPSFsZavrKiVchcplk-1794843587.1669383-1.0.1.1-Xsl9fd1Z9x.8.Z1It.R.OWriy77Y8pBc_wMKlN_7cCJKvyNuUXvUJ2sJHaU4C7Me5qv_OTrJuqWKxhuR6vzCcTIfgcWNRsyNPCuOiiOWzvFz2_Evxs1x4bSoYbVPE8TW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:47 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=MTwua9FwtE58aNA7LKrAZdNmdoTbxpI4_siW7yUZh4o-1796484851.790566-1.0.1.1-atbRIjMlDGcp7q4jctHlegFImIFM.o_Hn.HLIpAngrpVaj8vJzBPdvGydgGB6QnRvUZ.J_rnqT8pL1E4GShc1f2eUoRTamOBOMMWzMQoECv95h7lvK6RkzNmGhIoCDHr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:04:11 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

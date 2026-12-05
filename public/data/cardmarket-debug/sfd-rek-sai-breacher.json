@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/RekSai-Breacher?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b796003f1b4a2b-EWR",
+      "cf-ray": "a6541bd9ee60fbc5-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:00 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:21 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=_0fOJFh06cdPk1L8R22tJQIA1PwPaP0oj1DrZdkc2hw-1794843540.5164876-1.0.1.1-1aaVtJM54LCOc_4s5AZLnaOr7MiF85K3mwFp1MWm4ZIkyrwcte_5SSs_Gsms85jKf88ltZY9UgWvpW5SOPAryAJJUuFilLrexSLqV2ESpalz.OJmkblXBeOAgzDm9BDP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:00 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=dCQJr0sKuIc05qgdxTuS7QmUV6cNIRsHNLlRAkM24c4-1796484801.5832891-1.0.1.1-meT1FviPljSibpXJb1hB2B5pcDiAw6a0XOdql9807X321C3NZygS2aYMbQNKY5WWCN3la78tKUVXds6LLk6JTT9aC65jKS1egk.IE76lgfnlgXgapX.IZXctkNW1oKSY; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:21 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

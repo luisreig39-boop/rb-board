@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Feral-Strength?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b7967a8ab93529-IAD",
+      "cf-ray": "a6541c5adc4f8970-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:20 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:42 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=lCH8VytrrRbh9OGa5LkWIFnj6wH6odwx8SlWl43bqaA-1794843560.0900583-1.0.1.1-OAHe5SqWmfMm4FeXcY8TSddktQTcoAaAl_TokSbU4NU7vMHy4j5Wfbtu8iDQIseLuZypecBbQOI4iwh3zYa2h.Tp03XimZj0WJE3ZOU.UPnqcLU9bTK.uF0dEMoQg1LF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:20 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=kvRV6P60DaV97RomkJwHyZVZxxAIiRLzmXwABa4orqU-1796484822.212993-1.0.1.1-uEM8qBl6gUfPlQZiZcuwdaB8gLoqYYPc5Z058mtZI8c3Rtwu0Yrmn75uZsPkaDZUL1xVJbdVEC18up0c9W.HcfGkN7eRyAztJ3iktRhtaETyX1yv1450F0yE8UTzPqlV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:42 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

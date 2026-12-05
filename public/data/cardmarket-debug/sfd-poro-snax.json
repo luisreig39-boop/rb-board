@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Poro-Snax?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b797a34ef2cf61-IAD",
+      "cf-ray": "a6541d8f7b46825a-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:40:07 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:34:31 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=hlrBdiOto.m8pmCGZM7Vhd4v8ldU0tIm5uDNNeIDWBE-1794843607.5693233-1.0.1.1-KtzAsqlGE1P7l4bj_ckJm0lLwMDQCqpZHT_aZa77JUNsReOXRfdMpd_16.9XqY3SEGBu1J1FaOujunKuMqxH4rdSZnfMehFi25xIiLPnEsSfZZskCzbILLaX.vFtrQcn; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:10:07 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=UP...HJLnV1ZEVnljjOu.aT1uvpVEGbCbXcHPa3A4l8-1796484871.596416-1.0.1.1-yNphlD.QZqrRuTv2jOFP159o9oeP1ir8n8N6OO04WAxD51yMcgSArkks4fBIfGRRvdkRD0fRsh_OCnKLxccpe30BP8mU.nRA0SRVN2fjoah7gAJYw_y1OAZXu.r10Mhf; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:04:31 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

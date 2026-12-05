@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Janna-Savior?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b798508c7538a4-IAD",
+      "cf-ray": "a6541e457b4f1100-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:40:35 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:35:00 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=iDnQ0P95yxDdmyt_X9OH0Oa0wgP6FAIqIXWn3IR5uM8-1794843635.2922914-1.0.1.1-v8CJzFPPMbuFTdyCI6DI3CywYxaRNoehLIuUR1ET.qr7ARbvUFzIWIf6Dz9BBDvJ7VtBZ27aZjXVgCjMpH6ZaCKtHEHBYQUgahmPtR_JdR8.3msD58lZ6.CH0b7uUV6q; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:10:35 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=UDuzxAxHaOwfgjalDTPmkjhtPTPsX8.oNSaHd7kfyvM-1796484900.7223282-1.0.1.1-n.zOhZgy.UwDceIadpIi.RLYsg.j.K3gK.n7ZncSGNOEhO2vdGUpKaFu54z4P6._8s_kWidtjJnMWZpBb_epEwVUJoFX_9EtF27y3o3cvc7gZTkkPk4r9J2W.rAcrtih; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:05:00 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

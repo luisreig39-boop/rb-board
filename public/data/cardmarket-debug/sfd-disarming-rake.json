@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Disarming-Rake?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b796436aad4a2b-EWR",
+      "cf-ray": "a6541c270bcf1c75-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:11 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:33 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=YxdaF4iClFU884KjaxklGdKoUOW8n7bY4l_z5jGHb0k-1794843551.2709038-1.0.1.1-_AnGnAcppbkAroBjK_9ux6GYFKNJqblmswNfQ9004k9MQ3wXGc51skISZHmek4cSPKPyU7_QADfq9bEZy9MXR0adA.J9BktWSqJwsTh.sREB3njAFXQ21EibhnApdKpt; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:11 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=cZD7JtENNoyHEwSzJZ9o_11CplWC5_RvnSo_V96Wadc-1796484813.9304733-1.0.1.1-mtxlz9kQ.Bqc175FlSM7nQ.gPg2mwmQkR0la2vkhdCU_Msm2lUoLAQGcAX_txA5PQb5S3ZuA.eljfmVyWEGYMAmZJC4A16Opzmj8.bRwufiT9O1qeeFX0WAe892f1aCm; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:33 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

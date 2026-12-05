@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Piercing-Light?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b79562fd793dec-IAD",
+      "cf-ray": "a6541b44de3ffbc5-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:38:35 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:32:57 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=nyraZ8JesuTqlSNTbamnIWSTxWH_UIPG1GYqNQR0nFs-1794843515.3606684-1.0.1.1-qQqCAZhE0v0y.6Sy.LS3RhAvHuRoVlH8.mxCMBqeLEUimOmnlVQOHxTr8vUVZ4QG..ASK5UCeK.GF64ewbU7OtgLhHD1fhZr_iAQm2mJNaQjLfb5fk75LQFzJeAOuBUq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:08:35 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=lsvdPZzi2XlTFK3BAWp4VR64CyNAF898qhKyzWJakxE-1796484777.7392588-1.0.1.1-8Gw3p3mNTGKgkdQkdPWMfeB6z7vRE1nL_iW2pqTA4r_GciEL1FHQLYAqEFAaYZYaBDVBilI6W9yUuqD5HjsF25kHtu8ANfWQ1MX.Y0MOeWIcXPFjmZk_1WCHwyFxrv6i; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:02:57 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

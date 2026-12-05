@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Navori-Scout?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b796c19bd03529-IAD",
+      "cf-ray": "a6541cac5afbf371-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:31 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:55 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=9wkzrhj.QnmXizVZHGabPWjDGS.edy646mZOcgzmDXg-1794843571.461025-1.0.1.1-L2stvCHUblinuAPuLkXFA8gev1OChSLIsQ9xeJOU4gej8vstIkN06LI0isNtPydaOUPN1cUJn1tz5OGSyUO8oFXEt1G1dmTZvYHQO9lTqsNDf91egn6NLM9hNfJebrwA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:31 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=QRS8dbYd97CWX_9PXBK4CDvwvAiCQZMK6mYhX7bwvS4-1796484835.2531948-1.0.1.1-WRwmEHl3McSY0Rlk8juLC0fKr.KKHFu.x7KWGjdsjxsgMFWnUTsB.Q8UG75YK69RG3UxLrfMPpbtc1ExRhuvOqyA98njPekHZfW7IzNENWSVijOtEcNr6i_.yeqOae7d; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:55 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

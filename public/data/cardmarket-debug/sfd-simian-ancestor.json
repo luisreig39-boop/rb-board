@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Simian-Ancestor?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b797bce9b738a4-IAD",
+      "cf-ray": "a6541da67815825a-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:40:11 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:34:35 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=maWPI.mF_H98j6AqjnZwX_hKoE36XT6aKRD7taYQi40-1794843611.6696916-1.0.1.1-uqFDKB2gUw8HqFlls7e592JyepPoIAt1hVRsH8HRPpqtp_qd5VhqLC.ptzUbW.OI_Nz5ATCyWcnzJJ8cDYAHkIp4cP8OxZ7sMzxMWWVeRSfbZP4EFRWnbJDlWPCYAt3p; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:10:11 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=5pH2CR0iI7H_ID8rrHW83Or48Uo5tGL7ocTErvU8AxE-1796484875.2732365-1.0.1.1-VQYWf7EH3qyK75wLJpJUUwymGWdMgkXUFwnyujUTxeDsKM60VzDNRfqOYiFyInSdb.iYH4JI3yUi35DTA2ledTsjn3V_bPNjhO57xQ_qoNdm4YzesMg2kZtaGgPk2fnC; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:04:35 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

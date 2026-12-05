@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Royal-Entourage?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b796f60f532978-IAD",
+      "cf-ray": "a6541ce21accb086-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:39 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:34:03 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=2TZshNJswxTPn_4LfRLt2V2kATizh09NTxjmLc3hTyI-1794843579.848107-1.0.1.1-h_QUE69goHFsxe80WBJpnWSMiaA.Q4z88BfJszOCxv9yjuFBm2R4NCcOsMJ4EraPfHJU7PGr0hSS96ZhsIQMKu12SxsbEWZV0T6wDYcz6vcXVZDQtfaDaIJx1fMHWPn9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:39 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=5jacjfKibKddeHwcOZJ7O3M_jJsGxo4xZC_oMnhqalI-1796484843.8543046-1.0.1.1-lSwLPfy97RmVDjBYdIIRfmUcIw991jSJT.Ebwmchm5KEgsZ1lXVocB51ri7sa0XAMLNLJsjmKjGdpDqPCSHl2C2fs0_fcBEssT6RQzXz1jeOi7hrrhMhbqHsQS.aeVWn; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:04:03 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

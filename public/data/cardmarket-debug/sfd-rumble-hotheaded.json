@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Rumble-Hotheaded?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b795b2bcd38c63-EWR",
+      "cf-ray": "a6541b8da80c1c75-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:38:48 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:09 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=7Kjaf4S3YSyKiXCj_9Jv_QXqm5On2aJOvuGLxPUzHbI-1794843528.1217308-1.0.1.1-JnogQV9MDMqH1HKa4PtdsvlK2Kq77ylu_XJUHjS8Y.RLS8gRQ1uJDCCHnrtkvSmytcsdWCVizjtilEV0PbIHK8S5Ya9okdnynC8Dg94a7rucd_MnIv3MbQSBm7z1gKfK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:08:48 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=pKWxaJ5uSBjiCcNHif6papK6ZToNX_2Uk.p9mRuF1XU-1796484789.3875372-1.0.1.1-Z3oHyp9hRyMCfTJoowVOLrE8N6R9Pgzl_0I6pLAPT9H.MGyHT9dzBTuhv02lP2oKuyzmLhq4PXXNCJKjx7JDaCZJ5sLBEPnBj_YNq5EvPfs7vC4E0Htf5SRqPEBOvrSt; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:09 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Lonely-Poro?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b796ab3f803529-IAD",
+      "cf-ray": "a6541c918daab086-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:27 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:50 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=VLlYN.qG3URF8NmqZpkh390fMgoROTRy2qIT49Hg32w-1794843567.8746688-1.0.1.1-msQl0qf7VoxFHkSFM2Yf6jAH0wW.Qcfdv4q7tROkIdByoI3oMyj_wd1foLbrNDTeeSxZ2ybxSH32sUJUNeP6ce2b8TwpyyqM67JNW7K6NXZnGt8mSlKJm6OzricHmdWV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:27 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=fx4Mboho5c8U3.vHsUcNs1pGlcYze23U5FSwFcC3IxM-1796484830.9704428-1.0.1.1-J5kBrtfeqTGPW1No5UE.9QX_jlAhZNqBduIYQJGVGo8CttkYyErAmmpXanF71UQnwdCWKKf4v_ryi2nIhgcTh.cOhyHzecbM6fJ7WQGXxF9nAdXAArdmAD_0w7VpNptz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:50 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

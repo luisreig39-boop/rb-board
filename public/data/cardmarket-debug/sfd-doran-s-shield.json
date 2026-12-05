@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Dorans-Shield?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b7965f2e3f3dec-IAD",
+      "cf-ray": "a6541c427b368970-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:38 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=WTnuEh5OY8Skzrwk8p9WIKJ.Jlo06slRx7y20QVWFSo-1794843555.7076952-1.0.1.1-NCR9czIyNJGdnxZb0L6H.G2JERekNOGRa.FRLMp96Q0zxJOZQPXNZ28PwA.HTG37rNQLjycSYjoBz4n9Yt6NLgBm5HcOJtG7L.omeprEFciKFFww9dJa7HgE38ipJika; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:15 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=vKfDcFTWabo6dAPfceiM1YXVw1ZKuwsPbRlDVhKJuKM-1796484818.3127592-1.0.1.1-zFaGFcM0LwQRpZWJyBIaniHLuYxKqs9s0xdz9B_nyxdQkxKCuW3YvsqKZXtPUy2in9qCNgVgEVcjGygann8eTm4qr0b.FjMQ6J9wrvjo8bCEWR7YJKT4t8oFx85ugsw3; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:38 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

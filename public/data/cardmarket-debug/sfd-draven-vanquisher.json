@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Draven-Vanquisher?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b795183e8d38a4-IAD",
+      "cf-ray": "a6541af53fdcfbc5-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:38:23 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:32:44 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=YzgAk5lDSTomzCFLD6XSEGD1zxMtmUBE9cSd6Z6fLJc-1794843503.3983896-1.0.1.1-mpm6SLhL8pOhI9M7o4_lMt1iO8pWUsh49yJmf5Txa7vPWmRA0HmtkK1PfuZGIazNNo7HFWo2_RF0dsiNa.I38VY8GrAMlt6UioZZndd73D.74PgqiEkVzjAxZJMiYTsD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:08:23 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=bCGJxdVT0zd1ewdTxs26WmmswnqjCvO0f6FAg_ut8Zs-1796484764.994645-1.0.1.1-EmnDUowvzU6IY12_AqlIAzQM15DjrL7H0iVWJPU7thS.qHCnP7nYrnv9HF1uSUaCf9DARvAj_FmJthmfbGwPXy3VvA5cwv846ylQx5NAG6VG9yimEUAMBlQHXyfQ9mSV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:02:44 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

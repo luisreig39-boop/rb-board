@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Lucian-Gunslinger?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b795e78cb84a2b-EWR",
+      "cf-ray": "a6541bc1c93bfbc5-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:38:56 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:17 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=gjiD2vWblkf9m43RHMW9ucZRP.RY.s6WdZMv0J4mJ40-1794843536.5660532-1.0.1.1-UWEyrqLoZnxA.neGhTYsGtVJEJz8w1p_PwnreLDfL_OmAXio_uEK9MkwxIkNGBKl0wRi2Gg2UPM16Zznfkgrbo1YxKJiwPjPvyaA9eirweBmFzt0vo9yYNI3JK.ej6M5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:08:56 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=UhSJrBhDbktgvRZ7fQV4XnWYiR19usW4UXjFWqGBwIo-1796484797.730718-1.0.1.1-.bpMC9..JdDY1yEHYD86vudMvYtCanhP.4MRK5FLGqZetkkoNXe7SZyEPgr6JAPwfubXj0mpLybPUrZW0_EJWbPO8fFeC3WYDlhFI0pzfCzPuNkkcPWrk1vAJ9SKmpMN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:17 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

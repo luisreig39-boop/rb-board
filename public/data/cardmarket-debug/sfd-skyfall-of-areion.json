@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Skyfall-of-Areion?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b796169e524a2b-EWR",
+      "cf-ray": "a6541bf2cfecfbc5-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:04 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:25 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=lqkJFXgOp33ybt3TkrJCfjlD_6_AHMKr9PP6D4Z94q8-1794843544.093324-1.0.1.1-SGkUygmBpQ36x3YJDS9vux0qWz3KIsiQMxol2bane2jvZH0C.f6XzqP1JaR1uRPoRRx77GoZGM5Z6LXe012Yx9Ifu0FqihCl87i.W5wDqXNXN3xSwgDmHvzEwRF0AOex; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:04 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=RXzGokrrxhXxgJa0JyRvoHHMMxz4DMT5TWPK1GPD5g8-1796484805.5614133-1.0.1.1-NnWdi8iUFJ70YANyeJnDgGxcmSCvW3S5ekCIEec7qXEc3Ujdc7KCZMUZHRYRG4ntCBN8fBJfWcCKkfiZsYGn._Cd5lGXGDPpvwXOHGFjm1YS00dQp40nnjBXJiZY4.5W; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:25 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

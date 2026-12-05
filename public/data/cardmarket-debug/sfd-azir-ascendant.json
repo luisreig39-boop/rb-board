@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Azir-Ascendant?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b79802ee4238a4-IAD",
+      "cf-ray": "a6541df4daf5b086-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:40:22 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:34:47 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=5hKP0P8AVz7liK..AOVIcRGkTwMOUVrF2Vd.splQvvo-1794843622.865689-1.0.1.1-tHPHqvoSTBvOJK.a5nWVlJ8EP1EVI.tQ6rJYOmXZzp47W9_mjYcCJRUuhcJXqkbkBB_CpvzZ.Fn0sdv3SVK08MTf3UpirjMz4ydkoAu8VGgWnJY1rlQApQakxfgf0D6l; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:10:22 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=rV0AEDKyqK9txIxnfTKCrcm5UosFLDCQWZJLZQnCvv0-1796484887.8207326-1.0.1.1-aP0aQ_55IZGaTQzV_FdZUQwrRM133OLoL9XFz7eZtNqsoMKxDJQGW7jOECzAZBeOPJKeWqRHBVJdanGcxNTcAKoZWhjA25VF9mgZl30EM0w4Js3AA.v27vPqjoP6emt_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:04:47 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

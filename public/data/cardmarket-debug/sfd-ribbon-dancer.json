@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ribbon-Dancer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b796db5b66cf61-IAD",
+      "cf-ray": "a6541cc7db06fbc5-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:39:35 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:59 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=X9va2Vs1_nv_goHcIPEDxuq0Vg4Jfz7OUkE5MIKzOBo-1794843575.5805085-1.0.1.1-JeWHwEdPfc0KEI6N.x_QAISV0zyp5MfaDP2i9BjcXa9TYLLa25R6zA8SBIP.HIgsn1hYL4G0byFcaXGg8Te6mStGjlUKj4YJYaYQoDwy8yOKcHnJM.7Yj5AJDTWWbEtJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:09:35 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=tWH9CgqCD.xbzKzpKgijk576m0m66ozf57LbjotMhyE-1796484839.6549551-1.0.1.1-pzsP5zeLsknMXl57tg_EAC5JbjTPIl08Z6cX64yZ1P3_Rh3Nic2zM_.4OWs0f6dkHlMd1t32o8bszwnqffAPKbrbQcgPwDs6pTnSlgoOmdzp1p9tl1D9CqFKaFMe2LA1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:59 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

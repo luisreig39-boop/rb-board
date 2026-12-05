@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Aphelios-Exalted?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b797eb6cc238a4-IAD",
+      "cf-ray": "a6541ddb4ce4fbc5-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:40:19 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:34:43 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=OOZt3eQMIMQniXzlk2DnJmbpf5MRkjZDU0yQEfulMzo-1794843619.1083686-1.0.1.1-C.vPzFgaUu6iuh2Zthl659johHwkp9yqylrF8EAkNI4OIOlVlOdnkQt0azq8z27aWlywgbMaEsjS9nN5d6FcNhCGWIo3PyxEKcTowklXNfpB3bpqYlkzB102rQFX.G4I; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:10:19 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=_fVk8Rw1GoCsYLhoPH.EzXKqBRXOGzMIXOJZ8DR5sN0-1796484883.7222111-1.0.1.1-DKGBVizj6ndboyDs97n.N._qKaq8mIiI2OVNmUA2N1QPazCF6y2k3eEzFeFdjSey2vzOT.do0yuCtejD8jwlXvjMMY.ewwQnHWiA7lZUGNppQfD.R7oHvsXvDy9HWbRm; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:04:43 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

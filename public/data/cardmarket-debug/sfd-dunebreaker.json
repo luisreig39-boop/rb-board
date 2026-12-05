@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Dunebreaker?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b795cf1f3a4a2b-EWR",
+      "cf-ray": "a6541ba69d1f1c75-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:38:52 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:33:13 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=pDyhN.It_kfkJeJ6Xct6OB4u8.qRhbGdBLf8oHMn.kc-1794843532.6585388-1.0.1.1-un9IlOQLDxLlcfys5eKKCA_3wFsHQrDalTxODJsSa1VBb26MIEwGZ.t7doews2Wmh2LQWu.HIr_o.2RlgFinS6I4c1CAFDa2d50zkXqXPZIjSlZeIXk09FAAbuF0goxh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:08:52 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=vLNy6CLAqSY.w4XNS.Z6UfEKM0xS_l831Jda2esNOPQ-1796484793.3835855-1.0.1.1-65iXZL.fQmObzrKtmC7_ezO3k9UpFL6MH93iOUV.UEN7wRde1R2VWK804YmCeWQZ59K73QJkEnjJ9WuFHywMHN0gl5izgPHR.wTE5ODXu2qnZYhuhosmxxh9c71BuVRI; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:03:13 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

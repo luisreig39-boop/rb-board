@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Long-Sword?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5b7954acb213dec-IAD",
+      "cf-ray": "a6541b2a189ca0ca-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 16 Nov 2026 15:38:31 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 05 Dec 2026 15:32:53 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=5B.WrQ_l1143lTM922inUpDus15YRX3mIFy.5aOzRoY-1794843511.4824271-1.0.1.1-OThyeH69DAK_SSzYPKQKNR1S1KHT1BEw5ggw43V6UVk2dNDD.RQGiCVUQU4HPYc573fmUjzPfTTW9e9KSF51LNmNdBvLQaVIiI0uiNOKdWD6yyY0XJHgCn9rnyKfJF7Z; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 16 Nov 2026 16:08:31 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=gQZNuacE1sR4mqV0fusd82zSjcRrPXePljVqNaUUHAA-1796484773.4616425-1.0.1.1-.Ax8croF4wc2UfBTGYGxQKsvt7cGXbZKpAWjD_R_c93xZP08JNSJvqCWZ9Jtpz.CzTE34dsTbBNA74cKROlll746mRMPIcY5q74mz1oUSskeYOwmMRnjyAw6N07XsXs_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 05 Dec 2026 16:02:53 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
