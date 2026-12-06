@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Chemtech-Cask?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfed04de6aca09-ORD",
+      "cf-ray": "a65c5ddd2c7a07f5-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:30 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:31 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=57,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=oHkPyq6x809k7YdkeTGfPFnsCASswAUMMbkJvdsXkGo-1794930990.8524163-1.0.1.1-glMAEazURkKo9oJ4_zRS8wY1OLjeyczXReUHNlYxVJAyFu5vfzT1IHRNt6Yxfx8fxdvkM_OgzmnSjo9TJxxAhnuoQUiaQBh65m8yqdwnVkGbjMC2yblyAt8O8HVkeNOs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:30 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=QsmUMF3R8mvrZl5TBT3OqlOOiByPqPV2tr7TEvO5mog-1796571391.5425494-1.0.1.1-97Rkh6Wj084UhpzspwzV4gnF8N1NoZnYyMSEjUKqUu4mYZZbwfPskRPCy4LrHDzfhyGhnn7nePE7T3qzhnzfzWLrh96VttC3Q51whNt6i8UIB.RyHgF5T96m87CFGJgu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:31 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

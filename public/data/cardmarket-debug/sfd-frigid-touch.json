@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Frigid-Touch?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfed4cd939eacf-ORD",
+      "cf-ray": "a65c5e298c3f49d4-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:42 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:43 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=siZ6yM8m7.mtCWXu2WqbhC8tYt.yb.8iHmYvTrcqUJk-1794931002.379468-1.0.1.1-3jjMb856OagpKQ__Ibc2p8PMR2z3VfEaKiej5SNLlbokqH9Vh95JaJCxvGsbGmr.Ntk3nNLne2UrYSPn6qgcwl6XMzn_iCzII1R7vcAm8BG8zl4O0Nk4CtlgziZkytVC; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:42 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=DgdBDymmRAo1T5uqZOruHPyslyrKrgUJDChhKwGV9JY-1796571403.7692714-1.0.1.1-vRgTd8yJylT2zkbVmhXQGL8bfdBfEfJNTgXr.zR0Y9ktSjc7zzSSFj7rk8sBm7_Nzpd5ytOHrSEdIrFZVS.14067Bz6wxYMUI4SRIWAv5peaF6DSieEK.KKcmM5uIlaH; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:43 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

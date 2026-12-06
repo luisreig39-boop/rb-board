@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Aspiring-Engineer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfecd62f6dca09-ORD",
+      "cf-ray": "a65c5dad0f3446c7-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:23 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:23 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=55,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=WDSsDlOzOzI_uM_V9uMChW6fvjMBiUBo.AXE3i7.vFY-1794930983.3911352-1.0.1.1-pBnO0gc18Ag0arYmfZmQh8reebydLrgCJY7ujeVrbjJz.9IpIZiVvzpQpYJWA_O6gHpJq1FWELbLUNeFobnV9fQdmveDYj_d8qAnoZPm2qqS0mZvZ2lDyMzS8PzZGvr0; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:23 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=V506JnOa1JdnBzteNWIhlOOyCt6Fa1dGohdtBveR0bw-1796571383.8445568-1.0.1.1-v45HVgEeSkI7IG5XWCFOEKD_mxXKSbT0OoeL7Azox8lJg50wDvnxlcLip1zw_U.uJ6mKtbPk_rEpZw6cgAOTeYrh25lcG9c_E2TqUW9wRL9U46zKYpOrVAyj3XoS9hjr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:23 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

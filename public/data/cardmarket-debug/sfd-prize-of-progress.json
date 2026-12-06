@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Prize-of-Progress?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfee2cee4ff32d-ORD",
+      "cf-ray": "a65c5f103a8307f5-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:57:18 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:37:20 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=toRdC3YHmHcOP1ST_6QwF3.3Qrq6aG5SVsbRHPdDHXo-1794931038.2222185-1.0.1.1-AZYuYNyA1yPsfFp2FlPfUPmZntt832KRfhq7vQ7F43R1tbzG4RSLLK9G46WaoXnnd.hg8IRTRWIlHsrtI_uH6GKWe.aFMbmFMd6Jw0qxPHdFqD4KnP546WcGF3BafZse; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:27:18 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=TurIx86DBcKUEZJb625ewgW7A0dl09gewDfPQjr1pW8-1796571440.674827-1.0.1.1-5hzlIcXj6GTWmwk5IAJz_a57.2EjCSpO.B0Cjj9iuESYlduNmhdzE9mIw1Z.CqTCHNi.hQEHdABRcORZB.8VDwWlSVNhC5POP8HSF.tvlqq8ZkDDad_Q.LZixMFCgNeQ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:07:20 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

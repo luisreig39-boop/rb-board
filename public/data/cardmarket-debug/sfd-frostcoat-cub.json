@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Frostcoat-Cub?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfed633a06eacf-ORD",
+      "cf-ray": "a65c5e43ad8207f5-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:45 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:47 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=pE1NuhjsZZvy6bZfxCEPeeWef6YLRJH7OPDkux6oprg-1794931005.961503-1.0.1.1-bz6h6HDO9M1hAu7EFXIEgWFeIDdZteF5iA5lFA_LspTsiEDyu_EPSlQhbAste2oA8.8jbkFTNWizYhJkXsCyInM7eBpB.KqCpZZu2QTXlq7Dcu3D988cwDpFQO2jA61O; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:45 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=i9Thtx7qUIfxsEtfanTsI3U7wo.QmmfO6_NLXlvl7Sg-1796571407.9423127-1.0.1.1-fxaxFT1QROrmRf9T6w.Aazfu7vCP5iifMegda3FG2ZKu7sx2Dbro_4jhg.xTYl9mlzzVq33_NWOBrxb2ZEl2dlYtqj9wYMSCT2z.puPgXHvFbdUiYIO4eD_B3IPDKWzX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:47 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

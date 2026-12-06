@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ezreal-Dashing?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfeedf6c10f32d-ORD",
+      "cf-ray": "a65c5fc1db1346c7-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:57:46 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:37:49 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=96.PChgfidAg44Oh8EPqTs5q.wpP0EwNBcjItP41aV4-1794931066.784244-1.0.1.1-TZXY6WIZ8CIEzOnXddksZ2U1rkKpqCUCMuHp3gsF4MDdJKYDa0IEoSFsVIIVlVlIOIOwEsKana8yTx_z0.PgnRkxIUKLGkfKRbzU4ZJ_3bkWsF6RqClq5yQK1n1UlBe9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:27:46 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=o4ZNOnySsLyMINvwhe6HvbViHiomEz9pK69sWNRwzBc-1796571469.0963871-1.0.1.1-iZjx4KtLnz9M3DET8ynODyoZuRaf6NkI2Ia7_VHG8PrqeFjXam0hesO1kphjLwJVMYdaWD9_.oYuk8Hbhpqu2YvHNBm6VIsRbjkNgfIE_G3t9uMfyOOlStSSVaNdwbCh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:07:49 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

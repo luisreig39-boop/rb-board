@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Hextech-Anomaly?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfeef9b8abeacf-ORD",
+      "cf-ray": "a65c5fde6b9a2ee7-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:57:50 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:37:53 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=GHY8SLrqZiMmdVE6OiqSTb.0m.KvKiemGpGNvvD69Jw-1794931070.9974012-1.0.1.1-aKuz7MQbBTIt_bUuJYavuHaQ4r6DNjh2ibwGz4HxQJVorsLRkiKbuFn.UjgbTlV8Js_xWarxHCm.T2I0Nh_jaNKUDa5smMV.A3_eTMabzFEAcWUBgit1qNEYiaUTZ.3q; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:27:50 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=S_TuN_cdWkFt53opDZFsCzaYO4tG604mPAMBt8F.UyQ-1796571473.6647-1.0.1.1-LouvNex_UuZt3pPzNXFbzkeLg4h7UEbBDkZWEx6RtIynnp7UxSEVelJ1hKpqBI0MNi9HBvhLrhesogODzrzml.RxR5krjKgbh12OLJb9DncY7OjlZy0EAoeA63mR4PKp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:07:53 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

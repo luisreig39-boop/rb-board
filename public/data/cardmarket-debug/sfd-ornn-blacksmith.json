@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ornn-Blacksmith?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfec86adfef32d-ORD",
+      "cf-ray": "a65c5d5ed898d942-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:10 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:11 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=zRZI_F.ukuF1fBWXMhS7bFtJx2mFuwWx2NRRwsaExXg-1794930970.663112-1.0.1.1-q3sJgd2kbMbWtivN4sk2kzHIqElL0YvttajP0HVRXrI0GiGka7A3.V6k2Xy3nvl2elQv3VxIT2xhV6F6yKzEI_0Svr5qDk2fb2yFwwjEfKR1EKwwNZyB.ubrzaezPZo1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:10 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Qybg6U_o6f2x4aguPb6j2hfQi0qEcP4TWahTZ_QxD8k-1796571371.3393734-1.0.1.1-AqpVYZkTxyvCVbwkPO9FL0rY8ZzDil3YUiJIO7scT2DPbYuFIOlKmiLd0bJrqpPvZtNUVBy3FSHS00GRbpMKDxYawVDWA3kZ9nsS64bUwSFUI9Jcj8boPPciqehd99M9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:11 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

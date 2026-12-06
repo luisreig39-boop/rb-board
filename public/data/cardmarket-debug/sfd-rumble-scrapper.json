@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Rumble-Scrapper?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfef917acce18a-MSP",
+      "cf-ray": "a65c6072b96a53cb-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:58:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:38:17 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=64,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=zMKOyYpqtfxoGPK0RsDdhgqBvVrzguyCPFZw0m0hpQA-1794931095.2744958-1.0.1.1-sSCUwt7Az809QrbjbWHC2ewKVBKwDrmth7HFpav2FeTSLSVGBbPuB_8kj6Gmd0v2er7Ix392KZKrW_FZHYxhfSttYpFTr.ETcXVme4743E6wqZxp1xr4Qxd0q9Qz8iY8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:28:15 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=lsjJiEC_s3W564a1tMLk.cQa1wKFbGExQFuEzUf8xjY-1796571497.3991733-1.0.1.1-PvrtbTAUF4v6pRqtBEcA5lCriRL.jNY9UnwgFHLrtQch4ZJROcJlW9dHJq8Y627xQlW5OssvaBVhzkbNEsYSLq.IiKxsOfVwJCSLzfNPtjpoO9Uu2cq7Jzyz_cFHkIpW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:08:17 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

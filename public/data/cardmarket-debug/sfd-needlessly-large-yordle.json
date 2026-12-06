@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Needlessly-Large-Yordle?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfec3a6cad1e27-MSP",
+      "cf-ray": "a65c5d11585c07f5-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:55:58 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:35:58 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=qIYb0LJVkWHuk3ZEFWXJHfbNkc2EP0rSNTeVjHOsaLY-1794930958.4666216-1.0.1.1-55p_O0Zz.fjstkWnSHtKFe95biecMdCHEcmXbp3JjhcseEAS95wDAq4SplqclbhGCgUiNnfOsmyvzVx8kG54_19220ozVlaUT8UIHaDwSLRFr3ZPRTXZT2Jl5P7lpr0a; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:25:58 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=OG22zFxHqFoue6ICVy9eNzigQ0avUaydYizljWD9Cs0-1796571358.932271-1.0.1.1-jKaejp.7rFlY1vuPhd8u7YgP0hNGLO2egcrjc__F2AWh4lj8hAhjLOSf2fKsa0HR.SRT17av0aaHTs6AVMT9EqYXFqGyEihZuaUwrKj3jSZ60fOYuZcMdZaHB.MWGQva; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:05:58 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

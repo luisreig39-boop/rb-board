@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Dauntless-Vanguard?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfefefd90ee18a-MSP",
+      "cf-ray": "a65c60d51efe53cb-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:58:30 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:38:33 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=tyjwmyIYbVSvxJerEx8UEBI3O2uvZ9EZG.6gf2T2BR4-1794931110.3769333-1.0.1.1-wfNKSb1WjXoZCo7x7mwfpo22M72sl08je3CcCV4417r8k_WdXXgI0TBmRtfZm1rQhAc8F6KhrohWPzBu8SC7fxZJq8GekqMFu8j85xMF0xMg6ZKwL8GN99RYDsplr1w.; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:28:30 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ZeZ_LJli46dCaj0lE2fHQagMzjd46.UD7fwIpvYENYQ-1796571513.1338956-1.0.1.1-wpMUz0skSGWmUsNx9kZaCS5eIQSjHbQzJXbFNEJt6MCuLWbo3iC0yBZD7mm.CVlKr_Mh9aLAqmNyn4bbzQPaAQQKHkpXSfMYe60W1PNq9jKbAG47FYMFh0IxcaFJiL.P; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:08:33 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

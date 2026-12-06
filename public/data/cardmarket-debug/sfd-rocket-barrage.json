@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Rocket-Barrage?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfee5ec8e7eacf-ORD",
+      "cf-ray": "a65c5f430e7a2ee7-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:57:26 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:37:28 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=24G3uZ3d.k0Tx2E.zZoxX.h__LADp1UO7c0QgMvF4e4-1794931046.2067966-1.0.1.1-yl32j7ZAiKTvUfL3ABal150.viqRilwJDl7tqUQ3jyf4eEHgTUI6Ug_GBsWjLLXTxwmhjqugMJywd8oiVWlr0plyc92MO7T7z6FF_p4avkQ1DnTbmaSQDpODZQFRg4Vs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:27:26 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=O8uVU54zCbFFzzjT.UWXnDuJJ77YXWE4J8O54eThEfg-1796571448.8097978-1.0.1.1-2cK8hRAiI4AFAdOIXTetkJuazNvwvk6dCg7bVUGshw2vCAMJPQuwXt1s3h3wZCq1EHEDW0Hspj4QXxZS82AQ1Pu8ie5eOPwRKPY5KHVsJ1i0o8mFTBoMB7H0L_ZObDzZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:07:28 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

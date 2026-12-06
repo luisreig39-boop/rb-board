@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Svellsongur?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfeca2c95beacf-ORD",
+      "cf-ray": "a65c5d7a9e844d90-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:15 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=MwM1LqAwQnj7_4XiQNbfnTUoA3hfFywIgo2_EqeuZl0-1794930975.1701322-1.0.1.1-grOurCOVQiyZEZrp7B9i5_4Ut0feqajWh37pY7LaLIiIY9wTBtzoHEzskQ0liOv35DLZ2Mo9yyTq2ewYJeOtt7JWLrpQcsMJ5VP1E3RFSXSvhctY5gEQkBEg725dbQPn; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:15 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=8JNdJ9gmLYfI7nvwL.STghHIBNc0C6Hws1mO2jLOKTw-1796571375.773123-1.0.1.1-fdEg5pvWXzeBb3jWcNwb_tpTKVbR5eXGSJFnPCMZerD_uv182_HogdG8fYb0OH6Ez7rBzRT4X4DVrZldb47PA59bwzcwBs4Okhng6csmtdFy32gmPmbRqpX3084OMF4j; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:15 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

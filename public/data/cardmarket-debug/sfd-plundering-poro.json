@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Plundering-Poro?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfed929f73eacf-ORD",
+      "cf-ray": "a65c5e72fb3107f5-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:53 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:55 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=2go2H9XhfF3yEjzfwSeuAv3yWaPr11_PECV21PPAWKg-1794931013.536368-1.0.1.1-z7oRHkPmouTECuLh.8pv8PcMlNWTvvcrX7j7E9LKvWgRHCc1ndgY_pUzX7E5tSWUwkaDaTX_ME0j0CmyebdM_EjKE5DKCler_TNpWpi8w4sAPBXQJXd.kPG.biWCTDsD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:53 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=W.hNAxU0UHhHtrzhiCrou2efJm8F1HK2qM8F.C0Gqfw-1796571415.5145395-1.0.1.1-YsJ5zZR9AZPYID2LdGi8fOSnvhve_vhS6xNk99bVTW5z_nFtoc1QFMoWmaXRvbSJ0KcLGmOwlPl6mVkSz.uRgVSej8jEYkUGlYDXmGvRGhosa_z6JmbPwEAMJZOnMH6v; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:55 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

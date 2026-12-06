@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Steraks-Gage?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfec56fccbf32d-ORD",
+      "cf-ray": "a65c5d293f8b07f5-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:03 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:02 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=fTVwdH_u_NKQlMgBvNZ_bhXsOHxuEJ425BOJWCayoyg-1794930963.0322187-1.0.1.1-3tRStBZ7rxAzF1L1DjaxXSeD05Uk_.zDm2.t82CQ5DdVrEqEFBZPufHyinnJiHga8XwUnYWT0JP8YGcHT12iWFlL7OhKihZJwjO0COC46C3yfrR.taCa6YDvmmjdeTh8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:03 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=diuX6h6mnIlyN.VucCmmUVzXa_8_qVrl4IPRM9_kCHA-1796571362.7558718-1.0.1.1-MtFpSw8x2UPBwK7VuJdEPxdhbkU7K38Txy33Tx841y84AuNLzhBW478LKwM73m6pgnKdssXzD1AIgLsVlwBASV.UZjfcTDsbWVFy99C3c1Vv1_FCHe.eZqjrZZCw0kqh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:02 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

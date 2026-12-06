@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Breakneck-Mech?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfedc88c031e27-MSP",
+      "cf-ray": "a65c5ea808354d90-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:57:02 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:37:04 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=84fctT24VdQzdH8hXJWTxJ7XEQyRb7hwpIqQVR3AE3s-1794931022.167737-1.0.1.1-87xjlTM8wbRP_.UybkVN2HfwzSnnofBPmY9P96qQcAr.FLvdoekjjQwBoq9JXvghbtedM8afkTJs9GyWyPKzvx1zt6KOOIjlrEERC_Xg3DakZnxPJVH8CwgHszkojSCq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:27:02 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=NpQqY863yqF4zAs5lkRc10a9O4hED.JR5wuHXbKoyaU-1796571424.0011284-1.0.1.1-5dvUnGp4bntA9rHOaiLdWufGBv4JBp1U1m0.F8pmKoxMR3Y.5V5ghIoQxT1EDFHCwviu64Ag05x3UhefmnO4UFiSUF7glmq_y.mZJjU4yk_hZCAbAi6.OHPZTObyYitt; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:07:04 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

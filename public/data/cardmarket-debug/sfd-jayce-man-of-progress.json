@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Jayce-Man-of-Progress?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfef12a809eacf-ORD",
+      "cf-ray": "a65c5ff779442ee7-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:57:54 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:37:57 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=P065mw1IgUrZLTKMK4655HWS2d6MVFQbibWd4mUuEZ0-1794931074.9862194-1.0.1.1-t19raD7dykgkz9.c4KLVXlhJenEiHwRPrTU04JNkHRZjkD6czQaqz.AdfqcIyavSB4OvarrHKKdpqkuBRa..0V99sSlSL94B62CmzjJ3DFiiy9Lr9vAtQsPoLte0KP8C; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:27:54 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=lX25iSKgCg3oILS15x0spngwH8YZc27ntYQzsrh2IDE-1796571477.6816251-1.0.1.1-qnYd3Jpjitc8iqVVdWNp5W.vaY7JTrDelGbOFZr.5Vv7FWKjHLHMjunM.V11Yd.4hhO.YV0F03Bc5DrARbaKrX.iYJH89IvT6Ev85Kc9opEDsbgLJ8gDnjhhaH8KrJb3; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:07:57 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

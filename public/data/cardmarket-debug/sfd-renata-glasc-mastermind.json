@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Renata-Glasc-Mastermind?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfef7a3f50e18a-MSP",
+      "cf-ray": "a65c605948bb07f5-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:58:11 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:38:13 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=nCmkWgHj.tF30UmeLyZCX5fe1WikClzOgN9n5UtBig8-1794931091.5643463-1.0.1.1-0CdW53sOke0zqMx7zFQ8jItduviHrtyQLE1uHm2lfpxvloi_HmfJDpnQT5v.IQkRB0ipmuj7oHIJL76Q3X57PWVAZkupvMKz19DJcPZLTpCnaCQ2XN5r6F4e3cszfg9F; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:28:11 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=xmsie2v0KWCoESG6eMxaL7ZWK41OcF8.tIEi7QUWTIY-1796571493.3261502-1.0.1.1-s.FQSgYgmDZFjSTvh5kHOYXRyuCHn8Pnbv0aNQm.cuVtQMl5YwLCotE9nD7CKNxTB020Mw7qSUbOCVW0UWEkufux78tACB6tWIPeVtj6bdqBwsqRuNjKw7.GjLIta6nz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:08:13 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

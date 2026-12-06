@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Cloth-Armor?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfed1b9a87ca09-ORD",
+      "cf-ray": "a65c5df3987107f5-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:34 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:35 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=hF.e7t3AtOkbJAOf0oqSE5XeEbTSOHsFkZeXnCzOrvo-1794930994.4933248-1.0.1.1-NXPMhPDUFe6zmyVcQ7c0ojPVzujcB0H0pE_WMjA0t7ddymHKldybg9aCirctAcP7TYPsXhGx9Y3iQABpS3.7BlKeSJupMkC4F_RQsOePfCPdHG3AyvQd8A1bTcMHlJw9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:34 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ztwmumullUdH4_mXRaP4mjX3r0AR042Wzt0vJuFuJ20-1796571395.1343956-1.0.1.1-Y_sgF0wjTlqcIJF.Xxf1ZG3BiPr_zpint0DGdnQq8u_akjyVxG1XMEXdT3xAP8xSKitQESqWd9z_OnkGGZrIQTrtjv2VcZsyP3X6tXIetAPcpwwAE2SZCkUQggyVtmoM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:35 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

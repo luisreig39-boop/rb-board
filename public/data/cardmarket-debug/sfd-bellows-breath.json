@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Bellows-Breath?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfeeaaeddf1e27-MSP",
+      "cf-ray": "a65c5f900e8353cb-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:57:38 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:37:41 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=8k26G24NlF2aoJLxV3Ax3cJd7NoADfAN98mQJk6Tt6A-1794931058.3823044-1.0.1.1-pZpAnwc8OARDBdFHYQKEh1MOjweNqb1o5DHgyGuCpwjtXlWV0pG1Fl69K0ppB0NX1Kl6xCK5iiH3dPOjxrmi82HX3.E.3zdse1K1klSwrzmQs7iPQvMN4aiWEZSMtRUM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:27:38 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=bAokXthL4I41ZajAPAeDtnatHTq_JZQy3F5Dv4o93Hs-1796571461.1237867-1.0.1.1-fH4AqAlbw80HTXzVQPgauX9IMaVmkxhoVTwIHvD23hrhLc6O1aqCA4DD582HA0FSL3oZFUdDJZpjWSwDD8X4.FqTDJ0eW1dJZIwGYZBc6tNFLmgQflQR0oGlxYx.9kIq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:07:41 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

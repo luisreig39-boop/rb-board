@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Buhru-Captain?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfefc10a94e18a-MSP",
+      "cf-ray": "a65c60a30cbe2ee7-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:58:22 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:38:25 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=d5__qGnstaO8agcIzuvq1h_GGAgHSwt6bRi3TBCy.3E-1794931102.888389-1.0.1.1-StYsa4X_1sXEzXhWBb3PHUCmR1ltWOOppHEABzMy_AGYvolxYpqyoLB1zozkHAJDj__MMZE_A3Q9VopRwgBXB5cTZCRmZHQIw9gPJwIS0q4xhRxDqpf4kakmE.7VGKwr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:28:22 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=kaEhVUwB_tPbnNvX2yN5Ge4pt_oK42OaAs7H30GN8vU-1796571505.1237426-1.0.1.1-65jD02UwX1WAeKzyikUQ.LHsCRiSdm3CN.BAbbiihf2LZ_nPTUarVnbLMdjXzgrPMxJQ3BMzefU2cCilYXtma54o_UpIuhMtZEBXK2Wsxf4h4C0nihhmgvKedJc0a227; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:08:25 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

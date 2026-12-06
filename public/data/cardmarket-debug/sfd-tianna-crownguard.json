@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Tianna-Crownguard?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfecb9df6beacf-ORD",
+      "cf-ray": "a65c5d92ac604d90-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:56:18 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:36:19 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=9bmFD670Lik0Mo0htWZ1Au5DE6X6Yr7S_OEAbokVqwY-1794930978.8539653-1.0.1.1-pXwKPjdpUDWUqch1kyUiO9mKITxIzKt3fUA6wvXrcjElbP8xSZeRoYEyJMJfvo1j5WDhPtYb0mrap6iBB8mp1mEEfQSMY5MY4D8Nn5ZAZ5X.pxXORCPHYMBxfpvsfUJc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:26:18 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=YF4ZLWAwsAzRlKfDG.UeihSYt9FDLrN3AgE0m83O2jA-1796571379.6264513-1.0.1.1-VitfYS5mlo.RqM4U9k1KsGNvq6Zv0vl_kBWCXEgJKLqxusvmQtLzGgjSIiB62UFuJM6VlmKcBJkvUWtgI1r93z0PU3tFekOGbpRJ0NikNs0srZ1F9VC280nSqxvGbxu7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:06:19 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

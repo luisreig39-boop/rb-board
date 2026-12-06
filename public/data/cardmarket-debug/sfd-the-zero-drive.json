@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/The-Zero-Drive?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfefa85b67e18a-MSP",
+      "cf-ray": "a65c608c3f582ee7-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:58:18 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:38:21 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=RyGXk8UAtcq7wE7Vts.vooNxTxTYIfL3sDl0hk8NEys-1794931098.9467175-1.0.1.1-aTPI9rXN4wBE0QXjV5jkVF45HzQO877NmpYKi48iCJkx7D5XqOq7RLJlu62lQZfiXw9aEAdF6ulkIU7gsnbVNFY3bBhLi08tUOk5JJNayZFoWFNx3TYKb2Ls.j2hfTT0; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:28:18 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=.api5tPvm56nJ6kmxWgialG9DPWIYfFaQ_PlZo8f43g-1796571501.474224-1.0.1.1-lEtYsIBOthM7_pmxWWky6Bc9iE2X4w2HbT22U5xRomy57XxobULpNoAbp5RZK0Qvo1e64MNralddQQY4JksafcaJEwIm.5MMgcYT0EbXjUdjMUP.PWUXxCeq4qodVvx3; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:08:21 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

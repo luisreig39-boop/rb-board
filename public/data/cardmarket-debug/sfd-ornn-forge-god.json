@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ornn-Forge-God?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5bfef2e9c731e27-MSP",
+      "cf-ray": "a65c600eff1e2ee7-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 17 Nov 2026 15:57:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sun, 06 Dec 2026 15:38:01 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=qsOHW5w9fVNzMpMFflwLfBPhWNrMRG.q6Ap7MmPTkDM-1794931079.463722-1.0.1.1-ORVU.akMtUDXgG2T14qpYyymMU.BOUwcVJ0kr4htxLB2Q8lOzH5TuMioJ3T7zXY1dYyhJh7UFLUDVjta0fsO2lhXCUrkzpRM8ALTEhxZjeX2GKKtzgRt8.frW8r3_vzI; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 17 Nov 2026 16:27:59 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=CEijKkJnMigpYOsktjbQKJguA2ueDfNWPKZe_GeN3pk-1796571481.4408925-1.0.1.1-ZG8p7VXGvVGJ47R8wUWzayrPj8CXGpv_WtXCxmwtN4S21Mbdwkbv13Fn.I0E2VYCd2CGOocf4aF3f4l4_WVghVdiCNFFG9xXG3ToOgzUK4r6DnYTNiWnJPN4ipUb3FEK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 06 Dec 2026 16:08:01 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
