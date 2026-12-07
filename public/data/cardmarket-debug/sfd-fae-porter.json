@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Fae-Porter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80e012e92b5f2-SJC",
+      "cf-ray": "a665d628dffce72b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:37:08 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:11:30 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Pjrv3XcLYnpsEw_MlEpw3fzuwrvY0z4CbUxZFHfQVsU-1795016228.029777-1.0.1.1-uwOwbmrWAJkabz8nfuV.MdcBV0TxGlcHDLqp7qzEvmKsfPbMhjpKWL4DmuwCtHtgquUEGm0ubH6JcWPbQLlXtU46cpz2JpyrntZWZdkaorkIRsB55ZZjoolm2OixMcdJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:07:08 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=UZ1OXgYQSm_4rx4rfP0Qnb30R.odsQI3_2a_IJO_oI8-1796670690.6963682-1.0.1.1-vqEFRICtlVzKE7dbbbLkhcW2ZACyYXGgoo33z4byi.dq4Ynq3mJdHfPc8wJHTg4B0HLsi4SQ4cxvaugUdduQxhYIunI.yKwtY5mHtUbOn7rECH5ZDsWTRJfd62AC6pll; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:41:30 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

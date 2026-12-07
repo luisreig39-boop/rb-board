@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ancient-Henge?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80d348ada2710-SJC",
+      "cf-ray": "a665d55d3e39369b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:36:35 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:58 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=hpybbymrjHFA7rohqbRFGDZ7jAJ7ri.hxXDtd0iUYgI-1795016195.2910817-1.0.1.1-Ou2.ymvXEWG6.j_h210xffJp9wUIjmAiF9Z7evNttkz8M4M8T53ayHXu21_QEgzw7cVTLZVrm2ErNiHE._Wb_NkUNoTjb8iL.Im5n27QoJz.sy3Co4w1hzG6yf545h8v; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:06:35 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=4xLsk_HGEMDYormub2JpM53EbWqlbF4HV4698CspR8w-1796670658.121279-1.0.1.1-4N_FiJj6Pq4qvZPVGmRTyqY0HL7z19P4Th8goRv7F6HkUgVZKhM2Zg6bLKDWakhRvBksmECRTpxwTAETY9mnKo6CCvOTvvfSDvnx3s5OTVurgftR41_3VUF2MDioDScR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:58 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

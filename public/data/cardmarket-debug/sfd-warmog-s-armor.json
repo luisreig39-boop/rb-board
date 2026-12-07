@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Warmogs-Armor?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80c56fe456bb4-SJC",
+      "cf-ray": "a665d4801f2e2426-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:35:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:22 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=23,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=yZGV3SZm0zEgs6_VZAalIUIjRU5KuhFyvJ8oRGke9KU-1795016159.84132-1.0.1.1-rY8cvdfHSuVFs81NrnnYWhS8aY2LKkAprOW2JJ0iH9.NDdpN.L0ETl9PfvzCjkvxGC4HBzhEePCXG8lQ5jXEjNdV8ZYh9fTT8U9Yp9nCw1Nj78ng.XTQGErBhPMfEsOh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:05:59 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=3Frd0HYE5CtL0iRPTVCI2G7vjSRs7Vrbkzi4hbcVgls-1796670622.742341-1.0.1.1-frnwvW3XsPg4GzCvgagK5ikb_DXrhgPRcApfZHuDIgRIr6Ez76flLGtcUPX4YK1_fmF9W3MmHzePJyC_k24yx4_vukwFdkwNJZmyKpF0OKVhxI7Rt4wC6pOv0WNRRCnm; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:22 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

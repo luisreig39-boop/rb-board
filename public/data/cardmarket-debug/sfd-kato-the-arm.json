@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Kato-the-Arm?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80cbc9e76159a-SJC",
+      "cf-ray": "a665d4e22da526d7-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:36:16 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:38 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=jW1IYp0FGW7p5g.C8o0KGIIM7q.ObA2nWBJvW9l4tCk-1795016176.096323-1.0.1.1-xymUNEHoXmHm6j42yae0Ji14q7.CL0iJ43163HNXeXiLE2k5REO2Hrn4pkCqnaoZ8.ViNzL9du.AAk4OGfFY4AnImyKmmrnDh88dUSCoIituKRWyshbBov68MPmifNJ7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:06:16 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=oQgAMuH4DVSAmG.cSSP2l6waGTmkG8FPQBppeLI9N14-1796670638.4231052-1.0.1.1-vf0qhs.WgxrUtGT714PfAtUcqLlh2RUXalNySIKgQbR3pDSPwM6X7g9zQR7mdSSWMd8waCqNTiQnwpA1msr8sno8iu2WZnR7v7K6cRW6.Mg3rIv8NVTuJPA28088EkVp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:38 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

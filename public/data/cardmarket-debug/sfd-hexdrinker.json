@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Hexdrinker?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80bc04da86bb4-SJC",
+      "cf-ray": "a665d3e87854369b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:35:35 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:09:58 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=r7uKKhd64SgLlMTyMYGXODfa12e4ridJbw0xLmKlNn8-1795016135.7277918-1.0.1.1-tBzOHwy95CbumysohL5kg.uYDNcyotxxz4.zCjJMRNNdRKj5HfZZmz5PPCu9bIkBL9j01.G1nTbHjprFsPMZkugdLE41mNi_A8tFrt5Z.mzpuZhrssusU6Qrv4RZd6jP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:05:35 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=K3Hyac.nNWCd6JfUPll510RVm4vTzsoIj6zVyauioKY-1796670598.4746778-1.0.1.1-mxG2YmIpOMrCDpQelzw5Wn1gU6Gk6.GhygX4nvPXfqDWiSNN1VlCixhXrA9PGS2as.qIyFfvOS32J_qspCKMPKGkQ0Zizw0SgxQfl2ZIChpw0EBGb9GpeN5n685weYFu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:39:58 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

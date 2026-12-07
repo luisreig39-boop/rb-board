@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Fiora-Peerless?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80c868f166bb4-SJC",
+      "cf-ray": "a665d4b02a622426-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:36:07 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:30 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=PG79l7gAmq11vR4Vz5yL_ko9AtqylYJ8sb0PKxFAVpc-1795016167.4490538-1.0.1.1-ZZIBnxSSk_0g47ar_URSC2eKVU05Th.Ghq8hSQBUTUG7sD8YxNnOZVGhIgsVSlJ6B2YNaVPLRYMS9jXEkPI0qzA6epUvKebs_EO655rhSXTWaYB9eG3A5oN9H_fi.m8I; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:06:07 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=M3ZVyyjXUdx8eXdvYha4PpZ7UoXAzLU6F0A07XbS3BE-1796670630.4260273-1.0.1.1-o5ib3txSX7ATqkNlRPEx7_rpMGrB6C8lbmOAOq5beSDtDhza2Qkb29G4uhmEo8vxq.9avVjtSVf7yPs0Id0UrsDvlLFZkIgEgiI6NboiVwXByEPVKaQUUfTSq556hDsH; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:30 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

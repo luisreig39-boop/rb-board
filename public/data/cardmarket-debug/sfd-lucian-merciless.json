@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Lucian-Merciless?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80cd7be6b2710-SJC",
+      "cf-ray": "a665d4fc6f3bc4c8-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:36:20 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:42 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=IuTSLN_T2a2ac7.YOZlNOmiI78in0phsbXRwRNUsEQw-1795016180.4386253-1.0.1.1-YndWYw4__dMbzbh0tqiEMil5dZPRvIwzLDe.O9iPJ45ANhNgVbxbZ1UcAZ2NprI8fI11RBWlkbfYM_D0_NrbTXOlWuFdnGpXSxOTcDQtyvY7sBQ.UYTVudQqq_wosPTl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:06:20 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=6.X4mZpxqcG6QGDr.1ocK14Hy3A2elmr.rAFKK5tST0-1796670642.631395-1.0.1.1-lLW5wM3zs0.Y0GfOwTNerkrX0sgp_0G9BYacpXEM517YaIiJJj13Y20598prVwKbYhC3kVXkxUe3gttx8YHmvuTxBWCh2gyIaARKtQM0uNfsV5e_EHQTshpT_hBnSJ2T; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:42 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

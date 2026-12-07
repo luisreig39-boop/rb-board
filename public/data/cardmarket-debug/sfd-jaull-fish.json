@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Jaull-Fish?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80bd6ab786bb4-SJC",
+      "cf-ray": "a665d4027d8a26d7-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:35:39 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:02 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=21,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=31RVIr15zb5LVY1Y_ei3TffEEeXBMDQaJODeGhXM5bo-1795016139.3116853-1.0.1.1-nx9wYxL5EWBAN7RufLxDKrrlHPgT_3GhTFm_ezyZg5NvcotJeVj50DnIBzOnQfXD29AgKQnfJA9olVjXOtXq3otnTxcM1lTdnuf8JpR0_y4iUGahRyU5Wf2Mq8W6skZ7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:05:39 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=DwvNpHJCqmE_E2A0VQxYC9.w3K6YRatvvSR3DOPqttI-1796670602.641083-1.0.1.1-nJS1JG7Rhk4j6io9KNsURjvfUWS5eewEq2PzyaGh0iXgePRza2q7tJiJN8ExmykaQ6skik3iuZszrleu1Aeze_t2cFpvisbTk64i5cg626sZOKKJpz9frUujS5fYTeDL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:02 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

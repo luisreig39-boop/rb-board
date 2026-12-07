@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Petricite-Monument?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80bf1dac5b5f2-SJC",
+      "cf-ray": "a665d41e1f85c4c8-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:35:43 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:07 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=spFA6uYZ8pe18oZpcpJQPBKOQY4Ho5YBfVzKXJjuwIc-1795016143.6558695-1.0.1.1-cxmHntpcuA649YL6KUEL.weR_jAurIdWpttkL65dBk1LJTSHo5u.oMRL7Nl3LBz6R_Y5VzRC8uGDD9MBm3HhfYlWRIEvLzmKphlQA2PtCcLz9PrBUiT5MYZlc6I9mAoE; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:05:43 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=qMBwvrhlaGL2MHDqt6JtG0G3XGWqgFNUhxqb5ntwnNM-1796670607.060042-1.0.1.1-sdONs_0fehSKHyUIGPlzmX0r2RHpCoT9Z_2OLngdZCv2Oix_oDY4woA2N7Fj1iD1imHhnpNQMEQd4LAjetXFhZIkuexJwaKrrKOR4Zj4jK31dlH1rNcsA9TyCwo5jcHl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:07 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

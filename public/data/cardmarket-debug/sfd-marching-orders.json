@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Marching-Orders?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80cf07ca02710-SJC",
+      "cf-ray": "a665d5133fddc4c8-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:36:24 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:46 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=49vmSF1BvwRQ1TGP3ezK24mQRBzTGI4Cjd5Ybat_oqE-1795016184.3985898-1.0.1.1-ZlxPTZetBXzsHGft4kbvU3Mr9Zfn9jujyu3y8NzespRYsYU9wXwinzp.Db.CZfX1pfi4ura2gDqHtFZOFb0l4m_dvcFJkYtn_6i6ehWsQBw72vZ.6xWgPi50bYU9.WGb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:06:24 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=zG_eI_RKhDdicn9Pql0MACj8lUwX49jLwjcYkBqgRWc-1796670646.2801576-1.0.1.1-dJzRErdATLHx5IvOAiURhSO6mWVf0RD3s1ezHh1.KmVYq3v0IPhIWE2as7ZBBUOGgJVm.mdqMx.aPqMrrJj5ESB7WkvtWRhRCkj6UT_eEEgvnqMuD6ccyTqDDOhWf5FN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:46 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

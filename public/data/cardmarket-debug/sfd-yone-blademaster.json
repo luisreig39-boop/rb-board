@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Yone-Blademaster?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80d1d48312710-SJC",
+      "cf-ray": "a665d5466aa0369b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:36:31 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:54 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=10,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=GpD62Gov_yTTkoHZFXyaFX_I2PmhZ9IJynak9AaxfH4-1795016191.564689-1.0.1.1-ToByzMITi6W1bmW5FiL.tm7gqUAWQslmrFcKJVZAeYKv2hpF_icYQWvVtE0bKtgGRcWD26.Em0UDF8tsC4rbv90mzgCFmPgSQTmvc8ZKJYh90XmK828WvpwZ7zvmdiKy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:06:31 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=PfoG.CABDXWC9Benv8MsaLlqSjmve9NEN2Xm6WQCLxo-1796670654.4713113-1.0.1.1-SAsFX4PqoARFs_oQd8MORAlsnwWK2rFw04Nl6gZOiD1GfChMQ4lMY6fvcVTBafQ8MvFcYwOjxIom5mTC10yEFNT9xImSxsZ1yY2xdd0ITQ8p7eor0ETbaLMANEtznAHn; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:54 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

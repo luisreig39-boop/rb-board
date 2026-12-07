@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Strike-Down?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80c3eca206bb4-SJC",
+      "cf-ray": "a665d4696e552426-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:35:55 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:19 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=y4mIzyxfNdC5N518og9eE9kdP0dQM.I6DHMlDyzH8IE-1795016155.9629228-1.0.1.1-ZRhR6jBdSwigiDz0KKQBmy7s8DUc6BkdgGKPt6iduRJrWTGFZaPmVpH81vF2H7QuY7EccBwCoJhUE1T.oSi25MZWYD8ITkQz5ZduEqTogvcX1fV3obP8n2WU.pzSbJeb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:05:55 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ZHnpVtmrL5hzvCL_Ddn95TUtypfqPdc7TMwhv1gcdgI-1796670619.1054838-1.0.1.1-KLS2E6_CBx4R5EM4FiHjvV84lP0bAJscpgNrD1GU1aeNlSdEjLt8KTN52UJaaKKchPfa_sXr2UH9lgven21.hSQUkJNpDJ8DHlewkTqyIbiSZ1FmUn8Wkk2liTHp.gv_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:19 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

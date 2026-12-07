@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Dorans-Ring?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80de86b39b5f2-SJC",
+      "cf-ray": "a665d61148a5e72b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:37:04 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:11:26 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=TtehMkAsP7K.L.HelICHC0jl1zVL.uC3KDZcy0A8.b0-1795016224.0718997-1.0.1.1-ap_369m0N6IbCo5OQQrbtzmSvlc8OjHy0CwBcvvFHCF1ZhY.UDyJHSSd29.x.mncpSxzfyiSY3.TcIAHy6ZPpCWphnN_hzwR6v9SruVY6ZI3RCwi2s0criow42lrFFd1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:07:04 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=pqDwAv5501QOMfaVK8hxUOL6g3MPYF2bUKpdBU9fzf4-1796670686.9304693-1.0.1.1-MyJOxrP.srSInstwV1_RdQ02GT1DwoYlRSQffgBiDUaivZ7Ck5CscHzkQvtDHRstcpCf_owvmA1UIT6IB6v8o3z_RYJY.hoUnMtbSHkz.3ynewCYWos0Tah1MyG_abYP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:41:26 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

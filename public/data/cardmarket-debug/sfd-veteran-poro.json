@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Veteran-Poro?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80b740faab5f2-SJC",
+      "cf-ray": "a665d3a02f6a369b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:35:23 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:09:46 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=O0H_1CDpVHc7GSXQSQgzJ3xqPcbLaNN32e0BPxc6keg-1795016123.5229402-1.0.1.1-MjKi2FlEX5XmntVfm7covb_JUT4GnFuctfWpftkK1oe8_otIscGpdiuXQVZbDh0c3apJa8GcxHSDLl.CeQh6LxbsMQ6ZfwxFHEy0GLwYcm.OXV1I6mfdluPxgAShXCBI; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:05:23 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=VgrVidgHI0S_7MGozMs9oCqrE9fetuLjDx.otYqR2.o-1796670586.9050596-1.0.1.1-TA2xYsjJ4ppx79JlWZCsEOz0Lbd_zeNwpGFKeB8F7GuOZSzUXC8yVhZUdWtlX8RaP3nSHZTQCMrYoc5GHhhDIiFKmNBPO7CNuqz6LbcAmgcUxADAoxNtg_AfIPdtxKBP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:39:46 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

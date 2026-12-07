@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Corrupt-Enforcer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80dccdaa72710-SJC",
+      "cf-ray": "a665d5fa5f09e72b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:36:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:11:23 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=SI_9DuuHAFItHr5OlkLDAT4jNws2PGmuwm_JFxTEXFI-1795016219.657863-1.0.1.1-P8tM1DdiwMtdw5m2wEfNDUNEA9aaoYfTFr.yzHpOw2vM_gUSri1EjFvNg1OqFu5z3wWkcitHoJvfnd4BEHm54xPrECFQzF9EaPJfJP6Gk9O7zwAJv0tkVkFGJGU3wDjR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:06:59 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=0gpKKWHscYNad35VYKYeoNkvMOSoRDGdwmx.xecEdkw-1796670683.2524087-1.0.1.1-2S9a3KDq53.h4vlBFL7ei3nFPgb8vJQk0UUzGi7_sw5W4Z7Ng.EZRVyeRViX5jEoWrVtERPVO554ZQTfSxXMjO0.OJH3zpalRAz6YAvxgpCKX9q9FG_4BSfZtthNjoFp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:41:23 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

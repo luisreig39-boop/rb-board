@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Sea-Monkey?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80b5a2c6a8ac8-SJC",
+      "cf-ray": "a665d3837b7626d7-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:35:19 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:09:42 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=utny5.81XJjbkgOWbFZsbUKQT8JDndtmwI8blBgSUrE-1795016119.3856645-1.0.1.1-h6FYmr0hSRt5AXM6KxT2ViB0Iiy3GkN.YwBo9Y2CpJxcv32tlbHy46BLhawV889f.77t07FQzEZ1rv4PKe5LmwQpDUwevS.F8J7A8ecKDgaLvd9AcGnwEBC7TJVny7lD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:05:19 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=z2pkSKYLKCLGkJhZSaSXu7cOKozwtzsI3qQ16AtF1R4-1796670582.3191507-1.0.1.1-F612iJmrl92whsS352kzWXRou5gtcZDAPVqI6LrTex_c.15yYzHie7S8RTthBJbX8_xPM6uTi0ZfLsIKP6HpZ8vvoeQhtef.deNrNXyGdSJZAN3S2PqFzpKYPsfAqik7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:39:42 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

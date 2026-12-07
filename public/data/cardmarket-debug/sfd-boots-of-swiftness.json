@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Boots-of-Swiftness?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80ec98dc5159a-SJC",
+      "cf-ray": "a665d6f26a27369b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:37:40 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:12:02 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=CuicEUhyEP1HhBIrMLvS2_cAxPGsBwpXkzhCxwJzxqw-1795016260.0945942-1.0.1.1-Twxyq9lFqQ16.oUrbn2oSrsyGtWCqX_0umXxAdHaN5IgbPZ5myTQpNWJWluGzBuvGqlqsmONmgTp88.FAEqNbj9eVFAlqlfnpyLfPSo9J8.jDf0qrCFNCA2w0196bAp0; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:07:40 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=6eN6LRX1gXoU5pDaehBvnNJvUY47bVKy2s6lZw_WoRs-1796670722.9535043-1.0.1.1-Sk3fZ5fk5mTbgQ3wZsj.cJVo2CLW69UKNVrcdwfflo9TPAht5_FpkrPHiW7UUFJsponWO_cYdh.ruTb6Utty4zV.lsvoK5MjdM2t.qZqiBo1K.sxP0Z0F1.r2B.6Wwqu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:42:02 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

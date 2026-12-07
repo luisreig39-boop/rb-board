@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Laurent-Bladekeeper?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80b2a9b5d8ac8-SJC",
+      "cf-ray": "a665d34be9721331-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:35:11 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:09:33 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=LjNWaYsBT7MEyUlTZ2bm9280kkKOdzLrxT9JapHG018-1795016111.7788877-1.0.1.1-WJmub5dWyc41LPIuxZcLdoHhn7J4OF9Nugvc2GEFVFGtq_56RaSFGeke7ZdTabx2R37QRx2D5_pqzsIBdztY8B.jmsMX0bsMtEzTKy.bR96WmWINx98.MKlsSLg8N6jz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:05:11 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=VSGMYiisULqXUpoQEz6NUzk9T93zfPREChikpMsf9Q4-1796670573.428543-1.0.1.1-9JLXnvm4n5pUofDFIPLwCNBEhBMOa0M9X0FdDqOQK7ABymfjg5N7tdylq2K8sIS5M6fBZXu3TTR90bdUpDAR7AkJXoUgwW._F0yf.viEVbrE6XMYAflhyRMIwOQqYQcw; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:39:33 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

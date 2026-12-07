@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Treasure-Hunter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80e7dec4c8e6a-SJC",
+      "cf-ray": "a665d6aa3da5369b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:37:27 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:11:51 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=oMIeqJB6S66BLkMhH0ObgNnSWIys9XHXxBEN7Oj72Us-1795016247.9843767-1.0.1.1-c8WL.8MC7JNesE4blJdJjzo_qIFqJmq.w.iidy9kSbHoIAEcItnGj6O34j4se3ICaitLjWFFmc.9rkAeaqmU23VUjkR9s_QcBYGSF.ajtzQ0ijzwYku30qIGTx_WxRax; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:07:27 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=K3O_PSvrBqYemWEllVhgkDLFdedWLwyTbgOThV3GBNY-1796670711.3962872-1.0.1.1-bPchm0yrLtT.gMOLAwnsnTFTWk7t2HW3QkN.LCOPSFyJCA59CaRcngfho_9BiVppjMrebII3j3MXsh1ExI9A.f0iaerPzXUFqNISyKO.KBGN2h6GYX_Dg4Cj3Yah5M86; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:41:51 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

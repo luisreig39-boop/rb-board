@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Fae-Dragon?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80ba77ddf6bb4-SJC",
+      "cf-ray": "a665d3cf9d2b369b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:35:31 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:09:54 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=LuE_4NbDWHaD07pGLlOJ3AInS7JJ0AotVWmzPekRmBU-1795016131.7549512-1.0.1.1-08G2Idrhgi32Kty3YJW.CTTjPXD1gNsLmD_B2kfUPgnvASAsQmaGKXGv17._nKGy0Q09336QhD.MxRXnFDHFTiLET59IV21lVQxPvEdo2EnlXFEnI3ZH1UPEX7VafSb8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:05:31 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=w59Vz4S.MI08lXRT2q_UywXeIFup926uN_0RE9Sp8Go-1796670594.4978611-1.0.1.1-JY9CyuhdmXAaOqvk5jR1ITQm8iseb2BIxmXnm2CHYYS.hZw35YgxtuJPgGuqCi2.jh.8s6IorY1A4gZfoH7sb.uKailms_lLoh5ZiRsyeCPIFfAUCsB.DWX9.utO6m.6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:39:54 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

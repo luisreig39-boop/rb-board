@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ancient-Warmonger?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80e998bf7159a-SJC",
+      "cf-ray": "a665d6c2fcdc369b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:37:32 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:11:55 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=XepyCv6VhDJFovTKeWrGsCJeoKBspgGqRTU9Xye1fjY-1795016252.4116657-1.0.1.1-FrCkRr9Sp7QnXNghqhztnOCmqRLrtC4_Uwc4JG2FdPnGC1zBBIWnE5vs.FXQuDyVTvWKrSacA4J24ATKNZ3jjsvyCas5cETzpkANfAVx.BrWWXBteq2JZJI0rIBFyc.G; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:07:32 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=IwEw8rdawb0JMn.fdaCEC9bAY5kUJLY85PiiCrpyxtA-1796670715.3572679-1.0.1.1-eyQ1xlYGm0v9N154aKdUyxLdTwzAjyF5y2Yne5PDU_I4YkxCBu21q8DkIySTKwxjcTQwNSoH26AbLRxhUA6kZgqES3SDzPOEzNXJZ1NKxh1fsBtnjoaQohrLPKofHx5Z; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:41:55 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

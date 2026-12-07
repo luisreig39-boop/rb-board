@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Boneshiver?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80d4e1fcdb5f2-SJC",
+      "cf-ray": "a665d575cb08369b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:36:39 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:11:02 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ZtQ_xhXWXrLcSCQDK8Ohgmnvda7IsuXKA47objHqkVw-1795016199.3718212-1.0.1.1-HuJMFS5BO9nm6Isr9cVx7RRygu7KJLgbmJ51UC5R6xjn43v5MyULo_9GKX73dXBCq9gmwJfqo9Nogzh3RPxgJfPuXdsc3xySGl2MogsuA8H1wfVZ.Qh63mUZPGmIXypA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:06:39 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=FR3R4nfszc0GJWim.siA9iYMp_WC71nE_mMvzoa3I_M-1796670662.0450182-1.0.1.1-qNgh5kT5OzZAnCzYLbm5KZGQddWGO9dg8k7XZtpbCOLt46QyD5R5Efs5iuDpL4nyY8s7WEmpPPi9KY9R7DNaLsl866pIXZzgjruHJTDZ5kkUJnTI0a9mMNHMwZVoZBJb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:41:02 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

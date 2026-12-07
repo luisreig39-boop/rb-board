@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Akshan-Mischievous?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5c80c6f1be26bb4-SJC",
+      "cf-ray": "a665d497e90b2426-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Wed, 18 Nov 2026 15:36:03 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Mon, 07 Dec 2026 19:10:26 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=CEcmD4oiFxbemd9a8hF7aM8FLsy78EU.WvttmONy8vU-1795016163.698706-1.0.1.1-s1MAukpfJ8c9Y7mvvguarR14GTQGm6MZdvuqzSjNv4EAW7d34zV75edSVygHjw4OBFmRRSZz8Zb8380bok_ldpdyVqaufwGYup0jWtb8VRN0BX596fKGb_JigM3WCmWV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 18 Nov 2026 16:06:03 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=UHps.Kh39P410nzJ1UXAVozfAJLc4HT9ZsOsWHP7Bck-1796670626.5498934-1.0.1.1-zfHTw5HOOEVeuPlrFoFfIasnc7p8QVuemE974X2DbBrQWlhu5qtxohey8JF8glvWCDx2CPhCWkvfJwsk99gwD62IHmAd6hcYKpS4qhzW8k6jIAw7TR7UYdXFzt.I3_lP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 07 Dec 2026 19:40:26 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
