@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Royal-Guard?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d052d62b522bff-ORD",
+      "cf-ray": "a66dc22a782e23cc-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:42:13 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:15:57 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Qn1m1UUB_ip7C5VlnFLMCH_T7ZudYeANB9Lj5HZngqo-1795102933.4710422-1.0.1.1-qe7x0CiZ7sioHNkSG.xenbBeDvMEItmRDuI9BZ8LW.IJAAwNv3D9bcixvCrwOzPDbUg_MoasYwOykSqJSJBGm5wA3goxdVmmTpNbrv.J.BHHM8IanccJ85cDtyjE2ubO; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:12:13 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=YkG7etwVT3ogtGzCt5pFOvAVy0dzpVOr8duxJH6loJo-1796753757.8347661-1.0.1.1-h0wzaNtSqxdpJWcRTEIuap.eA1_AA573.JzIcqo3GQXJDLmL0RW3hWNsjYKUiSv61V0stgla0JqC7zCOVn8u_JtffaqqP.R9gZV2ZGYRL2ZVN85RYO1YiyeSXVGqdjuz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:45:57 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

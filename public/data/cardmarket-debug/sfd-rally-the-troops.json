@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Rally-the-Troops?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d053c22d450008-ORD",
+      "cf-ray": "a66dc309fa3105af-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:42:51 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:16:33 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=fy6ysL0r6f_I3qh7GJPj1qRXLXLAFmuaeFOPomhqCOE-1795102971.22547-1.0.1.1-z9SeDoE06EVnbhYxYAdLqMi5xSYL3bCeIz6d5GBhhfgRGq6WEPqQYiD8McPc1pdeRB5CLC_cCrRKVOvi9Oo1EQRygKlItHJzFWiAMjlRYVKGml.Fe1k5049HU7IOacti; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:12:51 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=dXaaz2b0EBJ35WAZxRbR.FikaJOfY6caapw04i_IgA8-1796753793.5945258-1.0.1.1-L26jl3bmOBh_dTj8sfsTbj0rQdqRoe_6K_wtLYQlsRD4XKGO70hrjx4q7dOpUUxs6cWxDcyOGryWV2cLvzggOA9Cf3S7agRTA1O3zUAKhQ2eZbF6bHPVV_px2RXYKJvi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:46:33 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

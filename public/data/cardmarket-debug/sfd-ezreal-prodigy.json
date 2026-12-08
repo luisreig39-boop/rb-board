@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ezreal-Prodigy?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d052077d73b595-ORD",
+      "cf-ray": "a66dc15499d105af-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:41:40 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:15:23 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Z2Pz7S9jmstXcKX4OjtVBWNN6R_oAhIEUobr4Wh2Mn8-1795102900.3924367-1.0.1.1-coTvpd_DYgSV8ref4NhUYvsbooAWk1LWWk38Ml9AzWN1ebBEQjhUeLEVPidSNQbKK9jKKogvBo5sOraaOw_Xv6KYAxB2onlKnAgm0WrOPAqoNq.WWO4knyOCS087eABs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:11:40 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Hu4LXXWCVo2R8ixiGdAQKl0YVRtyOchPQF4FV3kpTe4-1796753723.614846-1.0.1.1-2JlJYcHtIoCrHS6POcUWZt.18b1CFWSuQ9YXdljuqH9P5CvtRUw2Q9wVZ.eA6jMcj1Gjud2U3GGtGht1XPb_jElXYyF6USzT8oseXZrko3iJTSx9iPp8WCbvsZAPqKeK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:45:23 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

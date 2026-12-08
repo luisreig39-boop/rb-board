@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Sandshifter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d052ef9d99eafb-ORD",
+      "cf-ray": "a66dc2415ba623cc-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:42:17 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:16:01 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=QvVdA1Oq1KO.x8zEqeRGUji8nGkfv1hltRrz72pKr.o-1795102937.538628-1.0.1.1-ozskOzXmAUU8fPQbU5PBSv0QCZxpurjvDjyYNfRtKfyAWZ3CWtEI1b0b4G0nBNI6.Az.n6aQhs2iqw8F7IEM2bPCZmD13wbNb0KQQ8tfD.2ie78TVl59Gfbf.fbEIWVI; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:12:17 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=YwoFKI1Pw6pXooZyok0d70.iHjNWbRQGDx5IMuV1xl0-1796753761.4981525-1.0.1.1-ry0.cW5zdX9NMfI6SQZC9pr4SjGzMhEFEYqNUPyDXPJKjuBZcFZrvS_Rc1DbjCJQiLiehj.WQaa3UOdULWjUBM0tTzkhiEjCZgn2ZzPkN2LkehZ70Eqiwj.DPeDm_UUs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:46:01 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

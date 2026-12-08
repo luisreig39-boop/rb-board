@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Jae-Medarda?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d051569b0bb595-ORD",
+      "cf-ray": "a66dc0996f77f857-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:41:12 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:14:53 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=CaVBvgXCqkBsuwU_j434a5qJ0A1y63NGhwLpSvY_fNM-1795102872.0912638-1.0.1.1-nGDalI1LFMXHTaGnMmSV1sQTrkthoFnP_hddwITqhI2Xj9QqUY_jMveuC7t_WNGJgbwfAeqhzaU7l7KAwd6b39KA3oqRS9Du8AoayDQ2cEN5VMdgZPPGnwSLj5JWd7TU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:11:12 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=FyqrYrgkOiPplF2ayCTx8ZYwy50mGUy.Fg.Am.a8V_A-1796753693.668003-1.0.1.1-PBiYtCERMfjrqjdiy110C_H6Ue8n3WCzvpQEWou_D7xFA5hWIIJGA.s.T6LRJkZKc8Hr1uNzbU4x7rg9_bUVgWnYW46GW0EY9OAkrLFu0RrERu2_eXenfEOToHpgRZG1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:44:53 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

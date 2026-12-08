@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Eye-of-the-Herald?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d0526db9a0b595-ORD",
+      "cf-ray": "a66dc1c24d2505af-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:41:56 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:15:41 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=6oj56Ooik5yZBqbTNl1JadlJDdCYzfXiRT6Yu7ldT4A-1795102916.7594697-1.0.1.1-anksrjKM5DcEfekvfoxMl2kKoHsn38zjvjMz5IarDRY2Ny9A42CjfBIzvO.H4x_KefKw0u4LiL.2M48tSUsGyRmAPTqjBSvUHmlJX5PmnMl7NxRh_iWIgh98bMi7w96F; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:11:56 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=RxsSkL2MUDuC13qm9tZWF7XtSppLqukWRzjYQlhQ1YE-1796753741.1717203-1.0.1.1-TFroLC.hSOhs4eCfr0rFJ7zST0iS.fitARFbw0wbBiGxpTOcKBAbek0tdFGgN4MldL.gPRZ4PzFzb9f_c3U4iO_wpbncanfzXjvPkimPqGjNZDX5BEGVQbbbJGYnKjIJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:45:41 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

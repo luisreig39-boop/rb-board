@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Trusty-Ramhound?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d053092fda8721-ORD",
+      "cf-ray": "a66dc257ba7e23cc-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:42:21 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:16:05 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=8wIN7hXL_j0kG3WQTVh26h5I55r9k6K7kWhYB4gjKzo-1795102941.6235259-1.0.1.1-v4rtb1dtJpI_MnP30griExEWSGnUO8H4TZDHW9mmq_kcE5ynM4cpdcIdonkfzyfhfipjHaAaNvO9B7P1bvjTQnARExBs56AGfPA9eZsttlkOD9Ird6Vpkp9NZw_y4S4f; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:12:21 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=0TmecvKRg6h1tTyTB3_y2tSufRrfAaNy86X40f8F61Y-1796753765.077404-1.0.1.1-a_QPcrTcVP_Tep80czwlNXSY.ESJ12zpzvi1qflw5a5FSRB95oBpJ8.gn9pcPTNCPbaxJvwZQwoCHprJVibd3nSnRK5Nmm52xhUT53cnlGVM5gWl4WRClrukxaHlQCeO; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:46:05 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Edge-of-Night?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d0510a297110e5-ORD",
+      "cf-ray": "a66dc0502a6405af-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:40:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:14:41 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=XskA0F9amz9UHAOlyyzJQTE6jfyOsMUfSY5iIeluvUI-1795102859.8644195-1.0.1.1-PUZOe7_.WGhSi2tMidx_bynfe0Ot0oaqDntdPph3WImMMkYBBUfGSqlEUZboYKtRjrthpCfSFBx_BbqS.scLanwIxZD0butXkesPvHfDe8lwJTrgahB.ajPdsIpvYULW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:10:59 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=jMxubw8m_yseZdxH1rL5gcIBiaACC2a0idQp.RvkVys-1796753681.9489424-1.0.1.1-hhYz4XFvfh_R0qQ15L6So1y8nZvMc7eWo09tZ2A4le7ptCJY_.Lve3HVRdj_8DWTBNk8Np3HhJd57s5R8qPdObGoIQeud.XsJ9JUpLmr57XPeyVQ9KB8wBJ7u37QewdZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:44:41 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

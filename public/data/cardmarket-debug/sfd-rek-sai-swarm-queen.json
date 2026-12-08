@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/RekSai-Swarm-Queen?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d054279d11109c-ORD",
+      "cf-ray": "a66dc36feccf26b4-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:43:07 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:16:49 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=wa7RsXu3coVnniv5zbo7ppvxLM4aqbLRS7bq3khT7gY-1795102987.452957-1.0.1.1-J.kyFK3ty3.bFKRY6DMelb7WAvZZ4mXpVnefyQ6cfhnnT75c2fC8LwGxInXidi.WHpFWT74_5vFpUA0eRjLvcj5yBjfkOoivAGMX08dmilwVnYIvQn0J93gikxM2CyC0; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:13:07 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=If5YAppEwL4ht52qiN6va0N28g36_ZKO5tA7fQF1tOE-1796753809.9039917-1.0.1.1-gRhCTXPl3MFGYukkyfgTq2wb1qa.EDkXvMVqeLxoPluk8O6LBbu_s6wflxAGIivzfiaOj0vRHNJKjjsNbgXaJMZEVcME_ULF3tpFCGF1b3XyqId_BgbhTDkT9r_EUEuL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:46:49 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Vanguard-Armory?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d053f52bcd2fb7-ORD",
+      "cf-ray": "a66dc33f495526b4-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:42:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:16:42 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=7yy2D4QN5I88ovSIvKtdDLFnwSxm7yX6yo62YQRjikE-1795102979.3909333-1.0.1.1-1s2kmMlbHLl4ldN3nKu3vCNvR9epW6kvCJNIpyEArsT2HLRGu1jeHe39PbbIzO38LY7_F0ckp0jV6SB29envOuvzM3PSMOGjWMCYui9vAkfJMvmNn1E0DeykPYmNNeIJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:12:59 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=b08XDRmU5dK9LWU8SyAVcpFsR0SxzAlEWwCdnUTwieQ-1796753802.1228938-1.0.1.1-dTRTnC8nd9uq6ub5XOE240JysnBwsRNp5EszlZKlYEgDU1MmgIqA33i4UNLpLdb2VeWNyth3kwy4V_aG5nVG1KTcLkZxQgVd.GurZk7nztvZr5A2iUCUG1misRtPC_yW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:46:42 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

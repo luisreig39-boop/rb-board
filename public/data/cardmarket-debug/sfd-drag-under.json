@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Drag-Under?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d0538f4a012bff-ORD",
+      "cf-ray": "a66dc2d69c0823cc-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:42:43 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:16:25 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Y39.p2rgPgP5YiRVGQrOI_U9PlJ6PguBgxsR3LEvQsM-1795102963.0841494-1.0.1.1-FehTJk7xitJISwcs0hCfZhuUZLIL5ma2LnX6P.bNp0_IsrEWxPoSGSNAMzrTyIvZNULHIzMTr104pU7fXOISNtA1_HwjT711hbaKmTglkxBKprRp1fFohaxXi8KNoPav; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:12:43 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=0s0FZxwqgAFRfnvo0U639bErtCfY3GmQIQ40p0bPRwg-1796753785.3790932-1.0.1.1-4mSf6ets_6mXpRHBn14fK7jfQJ34R9BQug77EC4pfHoCqYH8T2JJH4VLX6mQ3jq9O24t0HYZ9V6vqGr3CyKs_bXIaDqnHihihdn_bYVBlmXnRDdglcV06rE.XLNSc3cf; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:46:25 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

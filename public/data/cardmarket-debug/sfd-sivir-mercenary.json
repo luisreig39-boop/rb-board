@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Sivir-Mercenary?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d0516d6b7cb595-ORD",
+      "cf-ray": "a66dc0b2f81023cc-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:41:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:14:57 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=YDHP2EEWrl9e3WWCR1cDQUc6_EczCrsrk.4NRljBQTg-1795102875.7498515-1.0.1.1-I2Vu6jEvZJ1wnDxQDmADpKdF1hmE9p6lExH7pFI8vtKx05S9mIwDMkjykwJLHXt0wG7iTyK6DRDyUSZH7mCGM3z_KMHOuy1uIwldj4OpK4nYCLLKFw8jvygARa_KXRBB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:11:15 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=wk3y4GVyUg7bQobm4MHE4qCs2ZG5Uv27wiT4ZTAwh9Q-1796753697.7572489-1.0.1.1-tfpc6vrIOHagr3RAxyspd2deIP0RHEXdWOz3eHo.V1zWIX05ORnkbNlpe4lBF3l2sVLJ03Aa6DXGBDNdR4DRmRMp2iR6RzVXKCc1sNV.TenQR1sOmlOU1OA_7nPgbr_L; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:44:57 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

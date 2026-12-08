@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Altar-of-Memories?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d0540ea934109c-ORD",
+      "cf-ray": "a66dc356daec26b4-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:43:03 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:16:45 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=_L0ZuES3tGVFHWaqCE9g5q1NMZE24TUV0pTAlj8Ttbc-1795102983.4710093-1.0.1.1-ibnWbYChnMrEF3v6nS2Fwa7a1TYjuHE7P0dZrGIE9HOOZ.6B3QmLSWccrOPHr2oK1hSgSfKFSA2dgqdMSKqs66o8qiSBVBlOM1Ib2za9cyyHCOs_hOxet7n3jCtkpQq8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:13:03 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=7LMLy8Z2OYxZNvrvkhqKBWprZi1GEN5pa1wAWo8N2Rk-1796753805.8920524-1.0.1.1-DRD70inY_vXZfXJDHY0t2sYQmx7aDFUvHiVRTl5ep8ePrsWZwKCqs6brl6PGzEkotkqjDvfK4KaeKokwzhbQWDlwPltPSU3Ut2oBonfBpdu3n.aUi05kf2o8Ad1OovVj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:46:45 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

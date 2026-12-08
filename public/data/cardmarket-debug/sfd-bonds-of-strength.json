@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Bonds-of-Strength?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d052384f9a10c0-ORD",
+      "cf-ray": "a66dc18bdfa9d6af-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:41:48 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:15:32 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=IttkE642b9NGD5UdqKqa17Bj79JKb4wSoAUAuDI501s-1795102908.204441-1.0.1.1-hhQTzDH_BhJt_7Z8DTvtK1XIXnm8bDiyn8ZWqHI6ZIMAukLQD.panLJUk.9w6GfAJpj.k_X_spfHm5ouQ4f8XA0ur4eNjF604GiSqvKdpJgCsdzwmGsOiQtYq3w1r53b; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:11:48 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=fHUEt775Daf6eiujNK5EMJiyrYY0HQED03IFblKCOds-1796753732.460783-1.0.1.1-UkdONAzZEEyGjugX4q4L6ea8FAlx11EZ.gdRp6gPtmuZIn5MF5Hj5CRR7Bsi2Q9eKwz9AEi1lV4SM9Kltpg9CndvSZAhY4skg7FW6_nLZjorea.PujYltwX7mIJiwVzv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:45:32 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

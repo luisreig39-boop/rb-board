@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Harpoon-Squad?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d050da8a1f10e5-ORD",
+      "cf-ray": "a66dc0207a2605af-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:40:52 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:14:34 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=5YIgRdhF165Tvdpx__GJx15o2qpSWViNjTcSgKnN5lA-1795102852.2512357-1.0.1.1-1J7fu.0JRKv8MtN9rkwzmD6Vcsb9r1cAn6aYs3xIwvQv1ig7a4.G2vZL_YY5zZ0QrhFtYl5bTY9xtgwWgSIMRWQkFNr5FONvAxzaYxjiGHVl78KJ5WxjMWz_7H64ZYUl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:10:52 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=_tFch2KBmdtJTikdMcJ0OB3B2thnzFPui0LfT_YTThY-1796753674.3172112-1.0.1.1-LoCdNTJ7nEJJ2O3KLFLdPoW.WwF11yz6SOZzRjcWbAOpDKsmVQ11atLcmCM5SQ0cZ4.hnrpoYUvLB5yn9djDQx7M.rAiS4.BD4BMZ1U0sdVmkaItVTVBiPcvstJrR_hH; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:44:34 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

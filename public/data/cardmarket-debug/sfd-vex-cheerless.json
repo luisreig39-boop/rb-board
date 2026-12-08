@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Vex-Cheerless?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d051ba7cd69d1c-ORD",
+      "cf-ray": "a66dc1041db723cc-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:41:28 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:15:10 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Sw000i7pHP8iAFL4U3t34Qajyv_J.oS3BeLIZ6MjyTE-1795102888.0806456-1.0.1.1-uzhdAlnG1hpkQv8z7tZQDfX7a1X0dY5K9aoYLRsZbdxKiH1sjqgXoIgkAw3w6DIW_1sEjkFcWAq858kUkhwBUKsd3E7VTJG5g.PRguep6TJ5gsXp4PnR8mCG7cmTKuVB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:11:28 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=PJ9cib1o6m2yMYVPlE3MBDS0tSHgrvVR.gCPOcLBSMc-1796753710.732578-1.0.1.1-KavGUHCGKLTdRIe7J.qeaCki_MOexqyrDLXb8FW08B6HW2es5.fmsG8n8uP6fj96hq3tWRQev.Vw5I5aR8PynVJlLfD4CIGji_1wHa2x8J_uVrl.79VRcpe0QNwdvcww; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:45:10 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

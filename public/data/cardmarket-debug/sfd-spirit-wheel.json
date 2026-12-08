@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Spirit-Wheel?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d05186fa7ae822-ORD",
+      "cf-ray": "a66dc0cdd9074f53-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:41:19 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:15:02 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=.yJ_e0k.poh_Lv6fXRTBl1U7CRiF07W2F3ZB_nxl5ww-1795102879.8391945-1.0.1.1-fTVD.zDI16lcUhHbHTNhmsNGwHZMBHUJBp3cDmo9gkE565cTHT4Vp5_dr2jqgTye0_CpH1FpXJEZFg2wf4y20zrsTx0vYHelmSz._PcWQtAvp_QCF7dnsJLZJM3SBYY6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:11:19 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=K4xYFZG9t_k94vDMFJWLbQxIk3zc7etvqmIzSoEBy2Q-1796753702.058237-1.0.1.1-oe4cFQ.Ajz1cYwI2yc6VrcHIvFVosublrKPkC7DpgngMRpR1IGUQzDQF1yGOslIKyos7YlnvH5WFiNw8B1G0pa5PpgIEFLm5RPKoui0zLa.5vYygjzZ1GjnWwL3IUCBR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:45:02 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

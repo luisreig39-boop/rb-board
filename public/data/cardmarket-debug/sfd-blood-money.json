@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Blood-Money?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d053588e388721-ORD",
+      "cf-ray": "a66dc2a32e6405af-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:42:34 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:16:17 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=rzWfIeJZuUCRRJxKUeR_E5fP0AAeB2qp.IQMhrcMS8M-1795102954.3292289-1.0.1.1-bXBIaJ8S1o5s5lmj3KIRKGNY5fhwVKXzKZYdqxj1hgl_1eCrrQo9hOZWV9vVyi4a5G_CmjwuM8RTrxoH_EHsn3e3wMJovThXpe7mTjtn1jQyL46TIc9jc9s3ShH1MDdZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:12:34 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=ATvpz5YNqe0ICGCAVbqd1mAyg9mfQFaCjLvpoKTWNlY-1796753777.1494155-1.0.1.1-a5b91_vFTZpQsBe81zbybhoPfItVOWmN_2gzPRSkyDNE0dphUh9BLg6Y5YuOrUW0SXToS0aQ8fM9mmqUZd2s7hg5JWvukvlofkg6L7O.GF3LXxh3kvCEuAV02D_5RR7o; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:46:17 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

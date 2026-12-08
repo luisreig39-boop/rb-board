@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Downwell?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d051d58a4810c0-ORD",
+      "cf-ray": "a66dc11e5b27e8aa-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:41:32 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:15:14 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=miQyfASNvwssinKVlqI.14pLQY94qzhZNxsa0lOO0Zc-1795102892.4063594-1.0.1.1-U6H.oZbKArPBJfOonSi7fj1OymPoJfMPwzMDZValwesTWuRENZiQyE9r0KfDprDvn9pIaF9Eyqr3naImS14pKlP_4AdrCVt2taQeTWzaqzyePq9B3dCujTl05Q0gbzrt; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:11:32 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=XcglDstGvsQogZpUsNjSfZWLHWzF55ZqdlyV3_sU2po-1796753714.9364104-1.0.1.1-HmZwSEbm7jdI_6dZd5DRv9qRLe1iz8WFn46fPw9eJhbCaM5pKuMXmg..f1wK2WmMpVmp2YEKFMjyDlgU.JKuYiZ.m2kgfvdM4BVdBV5tCOnzlg3IxAUGZj1xUgoo1CQl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:45:14 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Soraka-Wanderer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d0547679cb8721-ORD",
+      "cf-ray": "a66dc3bdbb2226b4-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:43:20 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:17:02 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=fInO7jZrr7nF_NJrrFP7oUQ.nNoV6Q5OYXeKcfB4V4o-1795103000.0809424-1.0.1.1-lLNDb78PZqyqkUEZRtlAMNygGcMxbILHS86TBQrgKwTjIl6y44XIsSv5lbpZ.sYW9cbSYzfxjGOliBo9ws9Pt_IMKyajWYHI4fmpUT0ZcX0.0VcnzWiZgirdgg7vnOnn; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:13:20 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=gXBRE9NLCztWynCR6rp_OEoPRpYvLH297VY60vJ74Ag-1796753822.3531585-1.0.1.1-uvLPFmH_NCfcYicwCkSse5KT0175oRHTEIzGTaZ7nAbjC3GNvZvGTwtQKrYbloWvRbTz_At8_JUg8WA5sAJ.M9oLbdFRi8iPRUP_cSTEv2LaY4wVSZqQJNFGr57GiI5_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:47:02 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

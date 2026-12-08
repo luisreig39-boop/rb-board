@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Draven-Audacious?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d051ed69c810c0-ORD",
+      "cf-ray": "a66dc13a0b30d6af-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 19 Nov 2026 15:41:36 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Tue, 08 Dec 2026 18:15:19 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=27NOk..Jj9nOlkv0rzkWwQsgNhtlLZEY721dF_zhL48-1795102896.2254968-1.0.1.1-6TTjYKG1lRuc5RVw4y7Xzzg_3UJr0iqaahtVKHCV0qV.IoRCG9_odGMzxJeHSYVb7_9W0zUQUx7txANBEGiNwsM_rKeAAwNG3F1wuHz8RBaIUuZnvGxpBhVrpnK0lTb_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 19 Nov 2026 16:11:36 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=UHL1eZWKuLfXiSKAO0RS8NM2JNa0Gr5Qm4C7G4UqQQQ-1796753719.3704638-1.0.1.1-Ox4FPls9Punzy82unxXRV1mrRattqdUme0qTed9_yCJCUeCaYEqdIlcrjHwbGwVc4x4d7A3NwdLUEspaQq7KSA5owu.P2XqQlK8_uY2ZeFa.AgwmhG5tcpUYflNRMV2P; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Tue, 08 Dec 2026 18:45:19 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
