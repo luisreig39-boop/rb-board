@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Fiora-Grand-Duelist?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d8754cecad297c-IAD",
+      "cf-ray": "a676e0739cddc130-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:51 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:30 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=R5WEqEnT8kXnK68fIAC2tUziiai_4RQQSLZ2hfJuaG8-1795188231.1826816-1.0.1.1-2X_quEGdNwS8xyQtFRNS3zjaRpUUhrxqXEFUV2_HWU8OQCcEkH9s8vgRvgI9CtSQa6auddi0ikszP8.7_ReFRX1sZhhG5kv1GH9dK.kLWITkUYssuRDsbUYTj4CLwwly; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:51 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=vwU3qDjmKHEyixWMhZUSHagCvW4fIc0XvrR.7bVDIPw-1796849370.1716437-1.0.1.1-xlt1CnOq29YK87sDiuKqLPkPDiCzOXjcwuIUUDxTEXT7rPjA0sE77Q3kad0d3K6leWAGGBBlZWzbIfOSRMMGuJAbZvJBx3CjYq5mKAzAB2dJ_YcWzW2GhhgZyEmr8Zi5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:30 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Veiled-Temple?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d876c658a7297c-IAD",
+      "cf-ray": "a676e1e6a844e600-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:51 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:29 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=5O1OnneyXBxG5d_K2oUjfEeDAEpw5dom11ltuAO5SSQ-1795188291.5759835-1.0.1.1-ll1Xf1QBZe9pG6WOejjRip65yP9GqDmfa_LV2xNgC4kKmkXLUCWuc8nETYZT6TkXeOb5I8_G0SJWl4BYktAPzil707D_86OAGJkSjJHR9gGpN5neIM2K_AqC1OksXlyy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:51 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=BuwLCZSGfjGKLIoBcisayxdCOpH6l0k8w1ogt_El2GY-1796849429.5475914-1.0.1.1-zCt0ZOMP4RtY64eZpGcLcMbQTtMqCBz0nVghqcxjTlwhpWm9uUG3z_xpwnznIbGEyjmQ2qgAvAml9X6ROWy5wEdovZ2dcuAp6dCgYjWFs33sEbzDVJDhRC4o2kJBopZq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:29 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

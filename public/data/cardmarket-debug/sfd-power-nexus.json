@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Power-Nexus?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d876166e2fc5ad-IAD",
+      "cf-ray": "a676e1346a2e394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:23 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:01 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=fvbRfUUq52Zxs9fjP8ty0QFFtn5hzqTnHo00O_yyWvc-1795188263.4251454-1.0.1.1-emqcrIy_56PStjkwUbGtRlLMFy0uYhEE43x8cyUS7w1mevEtm.04M92Qf_aP2_BO3Q3wTedyiZGwtUx_wNIiE_kU3bk8ipG2ELd5WX6KNC63esPiqRCbPMXMNKYvdTr9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:23 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=trfIM7iQE_oZKrUvD5IxUA_18.mPdESBtSp0UCy6FLQ-1796849401.0299907-1.0.1.1-SSKddzZu.pc3qhWWq4V3mmgEEUT2vwf2ANatJ3mG_Cnyx3231yagPhW9LOgKRV8C0Ipis3Ie0Px8sT_pC8JJpK3UcmqmvSoC5yRzzlCVe75g6tCJ6kbdxueqwVFi.eiX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:01 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

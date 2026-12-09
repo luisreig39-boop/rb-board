@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Prepared-Neophyte?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d8773d6e77c5ad-IAD",
+      "cf-ray": "a676e2625e01394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:25:10 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:49 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=h9q1q4K5TGh0L_fY4gTOD9CtKPXw9hjrr6pGrW38o3Y-1795188310.6304557-1.0.1.1-JkLyPaVeoGSmE8NpUEg9yDQrzW12m7va9fOV4jfA73WFHyZOvRV62dcoPhjcvPmV7It4HAmAWvFQRbiRGtJM7AaW9GexGQkQnoGWbFjn04u9GvrgtIAJaHaZaSwXqChU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:55:10 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=suBwHAzN.YG16P06CSADo1sIueB0BSxfUtrI7_.wTHk-1796849449.3346384-1.0.1.1-v1SPfB9_E9Y_7YuqVzuyXDyT.b3Qth_POwNSoluA.WO7LPRUThuY5h3gG01dRIEfkPX9XeeXmyAK.TwxKE.in3cx7G2cNGGtVKaBrriegZYBqxg0RUwQT6u_dkeej3wg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:49 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

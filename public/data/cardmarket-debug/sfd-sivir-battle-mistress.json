@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Sivir-Battle-Mistress?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d8753319c7c5c6-IAD",
+      "cf-ray": "a676e05948b2394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:47 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:25 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=KkoClrcjF7SPGXiR8pOhBrQ_aENjCqhJyR0Z8dJzJl0-1795188227.0572376-1.0.1.1-fxDYXwI6H1FPzzyPrQUGURa2khnOEwB1G1D8pdSM75Zi_gc9HKgVrxHZWSG5sBz1ixBxbLrs0Q5MQAzR1IfR1m3LR38dZhHpeLaomn0DMDEUkpe4mEu.lSW9QAAd4CQv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:47 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Zaov8P.iSOObZYRcbnQJEjwIVt85kwc7hYIx5HzG8pM-1796849365.9648187-1.0.1.1-MIJlQVuWOvgkJl8P_ppvXvr0rRh.ZdlnjujdiSIQ.rSrj_lKivlHBVr_hSDlhsZxLKWGGNjynLJWPBEbt0e3Oi_RhStreqz3jmF5KzbeL.F7oWVpnwvVd.po40P41Sjr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:25 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

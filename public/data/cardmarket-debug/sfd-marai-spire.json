@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Marai-Spire?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d875ca48c6297c-IAD",
+      "cf-ray": "a676e0e8ebc0c130-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:11 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:48 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=rgu4JByH.N2S88Gfna_Oeji4PAsfCBuGsTO8RATh5E8-1795188251.2503183-1.0.1.1-rMxsxruMrHDRIXTZmoFHX7X4yzcXAZnr6Y3qOc5kySOH7RqTyTI56kNM2t50azM80MNk6aWT2HmKXCv7cD0sYVANc_kCnOJnJ2Xk0LRTfVPAYoAkzyATvwYCU8HQiAIi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:11 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=f3SAaiI783FLWfrWfyxyUk1cICxl1knkXlsO1idHZFw-1796849388.9451427-1.0.1.1-6xHgJifxfdXK7nfW9O7voN.UxMcwiZBU6c4HyL90gZpENa_SX9f9U75mBh_Lo8QbBlKO1BVl2_IA_A3Vl61jbEuiI1aP9XtZ0sprkFhPnuwP9Fwch1Q6NXShXCoWF5E5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:48 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

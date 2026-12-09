@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Undertitan?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d873957a30297c-IAD",
+      "cf-ray": "a676ded1d91ac130-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:22:40 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:48:23 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=8FF.DL6yBgT_4V7WA_uoWbpqN4OXp2Zh6CoMpVc4uPU-1795188160.8743396-1.0.1.1-VJzFtfTrHQgs_KabLqlpJkTCnNJJSGF73.pvlTi54UM.vIxavfZE.o3cZ3xtNa7xOiHaofCYY4Q3WAwVvhJLF31BrjJ8D4mbQf_9XXWkbWkMDq3.51eCdboMjaeRMrk9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:52:40 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=8,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=0oXvDWkVyZiMr3q_RhIglF42sFr1AzbK2kEzrj6H5DI-1796849303.340255-1.0.1.1-DPkW8ZNqy64wt9n83D_IevFwFnJR5CehzUzcXzDH4CCuo6QjsxkzNqmZOBiKKJqgSK0FZkBKZOJaRVZUUmo57FVz0tQt_uBynWwBu3i87Ny472sXoE.zhkon8SRldNdL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:18:23 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

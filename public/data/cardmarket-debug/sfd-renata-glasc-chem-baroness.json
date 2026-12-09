@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Renata-Glasc-Chem-Baroness?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d8751c1eb2c5c6-IAD",
+      "cf-ray": "a676e0415fd5394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:43 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:22 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=FT9YV.OHs5gRiKZXU2z2buDyiuNQbMWToExyVUupn.E-1795188223.3737314-1.0.1.1-.CYzi0H97nU7zyzwJUJPyLPyv4UJJxl543RwmqmuWO2mM5Y.sppo7XH_oo5sgF7UIOkcnaod4Ld_MpXVArpN_qWan0YDVvIePAn8fygG8BIYe1uQlYeZjkj6rfyZm3IA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:43 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=vXJekxmDymMvI.Fmdod_cSHwnC64O6ll0temceHe6ps-1796849362.1341772-1.0.1.1-tjRWBlYr6KqggxtW2Qal056nhrX8vL88IK7kDwkM9_rfmeWExYNojYk0LICiDYtYcCe2_HMerlfKHXV7iPGuaVZhGnP9AQ7UHBREUWI_UOQt0hTCPXf4h6gTipSjcwuj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:22 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

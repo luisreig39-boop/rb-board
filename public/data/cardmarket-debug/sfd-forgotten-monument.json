@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Forgotten-Monument?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d87598bc8337a2-IAD",
+      "cf-ray": "a676e0badbf1c130-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:03 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:41 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ybEQSFbazhgIL4pVXL11Ic.LvfhueICW9BUjfKjAfYw-1795188243.315852-1.0.1.1-bs7lwlxVWtmCMhiO8OetABZ1YDToupkLUMHf8YytdjwoWzrews0xGVzmL2jZ8Nuq.Zhg_nHIWJrwnxeM2YZ1jBamN4_Pim1j7hQ0EjbDxXfnXD897eWdeH2eTfY6DS5h; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:03 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=EODExHOijfCsez703LUE.EQ4Q1lMwPDeGVcaboyECRk-1796849381.5751576-1.0.1.1-qeAFbVchIDJOQ5ZIIz1OU8B4_QjK6SKQ9nxnCvu8ZypvBf1bLgo2cOiMJ2aExVsQurfX50tgDjkY_NKpxRipoeezpRQyBPSnwuzuSK4JmV9WvbvzebA5PQsrMPR9.cBp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:41 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

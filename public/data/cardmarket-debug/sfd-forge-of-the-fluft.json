@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Forge-of-the-Fluft?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d875812c7f37a2-IAD",
+      "cf-ray": "a676e0a2ff44c130-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:37 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=vxAaM74CVIkFetfJjB5jb0qKPSeCQjOwgeswwSEFhgM-1795188239.542539-1.0.1.1-lOt1cCHm2YTPWEJalYAxv4edvro1mWvf9s.Lod__3K.gcEH3xu6IJvzRbtegqi5.wWCeO0l_uXNNVrMV8wU93jwf5.61sP5aRgauHsE4PdbpZIXyjZ0GHjwzEgR8KUAG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:59 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=iTGOrP149JyIu18HsnbTWnhz.yTg5GF6VWNUYCTXz3E-1796849377.7518978-1.0.1.1-xdNip7jOYP2SUPFcMhQycNULUyMAkXzkdzhRwST_wPRcEsF7vO6gLShl3KsFVHh1B77E368s7c.iuJPA9sdUcAvKybqzo1drlByIhqITgvhenfX89PQrJXSoUqjaV78m; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:37 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

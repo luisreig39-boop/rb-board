@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Azir-Sovereign?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d873c69cdf37a2-IAD",
+      "cf-ray": "a676df049c9fe600-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:22:48 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:48:31 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=tUHL.OsAnzWhCmGpbPY7VofJYwVSVkGzMvqIQqeLInU-1795188168.7341995-1.0.1.1-8Pc9q_fma6USMWSz7NmoffhY_BZ7euMviJFbXvdjgg0LP0NUDuSE1JW0e_C849L4Yx76idoVgdLr0eGBzY_3HFtaGwiv93R6OU91IVXcIz30ZqY2jPBG1nQw.DgFC77a; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:52:48 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Rad_lKYihMwnlXj9sNEGzCCBBDG2TXLuMPJ1fW3ktGo-1796849311.460236-1.0.1.1-qJmp4ZhuZbmktYcnpjJFMP0Gcc7n8x.DTUt1KH2f03YWvfynS7krRIsNzqC3l1yjtQNYhC8imCtxNx0uRcAYikJcFCYC47aTivA5oPaYztaJXUhjY_4My89EXlRDW8nQ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:18:31 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

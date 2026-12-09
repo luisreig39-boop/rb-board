@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Emperors-Dais?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d87568d9c537a2-IAD",
+      "cf-ray": "a676e08b3bfdc130-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:55 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:33 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Gk4XKMZZnSXB3OWq_4nNjC.1fEh7uJmH12O1QdsBB44-1795188235.6570032-1.0.1.1-m3Gr7iTCPxwuO0DFZQgCchdKd.8KpKjv2Jubaqbg1buCesUesIn4qfEf4bUtgpbhHaTZXaJ5LtjbIqFbHrxVDzJ0goU15ZxScRbMgVfZmh8LUn.159SSj7cCwdRjyRkq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:55 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=vTI8O8GE93FgrLYeaW8GnaRnIVOhSdQmefVIZc.EeRE-1796849373.9590745-1.0.1.1-gbdW7gbnfKZCLxGVdRdo3sLcUIdRrVdYbSLSXpvNkFmawLrg_ypiLj4ClgIdh2xeVxBSWt3b1iNn0pgsrfYSBv1tSM9YnhBHph.Fm5FsQ2KUkLXFTdxIWCZc1E3Dts9n; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:33 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

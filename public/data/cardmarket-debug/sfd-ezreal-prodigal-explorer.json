@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ezreal-Prodigal-Explorer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d875050bf4c5c6-IAD",
+      "cf-ray": "a676e0291d97394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:39 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:18 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=h.ElO5LOdCimloBSzd4vS58QsjBSXwmqPz1Otsvpb1I-1795188219.6890855-1.0.1.1-WN3sVt1pXlMxu20AxaS4tl4Zwz4v1URo73toIKMDKKbEl_0OaRjjI7zhSxGoAHNM38_vpg7MSHuBAipS71oso7y8ptrnqGOCDKc5hwfp08amqglpNOPjcssIpLHVwMp9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:39 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=DY6o2xt02D0TwvSvA8pOhDGsl4kAlWQnRDFOLpSLrZQ-1796849358.2556882-1.0.1.1-KiEQ0Yp38qWerKDDj5A9yNbDbALDZdj8TBfr.yvYe1Zj5Ks4BcePk.orVBIGJcUbYuYRGTCTFgx.Q3NpvfEfj7YFHYsBnBz8DlQWqgshApicrg1LCj1k6tIGlP2sF3tR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:18 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

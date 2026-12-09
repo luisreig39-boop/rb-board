@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ornns-Forge?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d875fa9a65297c-IAD",
+      "cf-ray": "a676e11a6f4f2978-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:18 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:56 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=6U7xYXsGtWIQ3nOcRvdr9oKQKX1_mA3TTovNmrO8YXs-1795188258.9722538-1.0.1.1-vSIXDs0Q583UQOMLFwpP5KHChyrDAtWBYggWCOrecvu7bcYPknqhmXD0RWLCItcW2aJ0GKVuzb35dT2Yz1lOtLO5xoQT0oR4FbTimkB9e0PmeA0BGT_YDs5iTh.DvarQ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:18 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=QyRt.4BUGCh3MP7LiBSlkvL49FxqIFzozFmW0.OH0Fk-1796849396.8684149-1.0.1.1-oEbmgOS7m5ImK2betX75hmz6eLL15SuCx6PVhxyQQQVe7VJ74qo9O_QXuPnTwfkDm2CmrIx0qmO1OfbuOvl7A5PvOJINEg389_5R9czGwPx.Q4RmaSB3tZgPWLe8wt6S; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:56 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

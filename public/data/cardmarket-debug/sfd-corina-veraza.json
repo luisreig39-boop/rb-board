@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Corina-Veraza?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d873f8bf0bc5ad-IAD",
+      "cf-ray": "a676df34bf6dd694-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:22:56 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:48:39 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=25,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=jZn7C98q_xUYobQ2yff6olCmm_V0BykJJnd2rwIA06c-1795188176.7547107-1.0.1.1-MzLOREMzYzn21V3GJhEKhUn6nItfHrrP2jmkjgv4qpPUTpfQY0pYC2w_Us1c6lB5EllmPla6kbabb.3aYOvF3RwgMMuH1.Iyy.qOTz37OiLxx45eiORVMzrng7mf02dL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:52:56 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=X4VXDfGQyPJujXKBOfdkcnwegRvjEGyoSNdlCBHDzq0-1796849319.1552389-1.0.1.1-9aKA88ND8vcO2L97l9QNHFlfq7an0qkEaByQDcLufwFLxWuC5jjZvzEajp0GcW2brx.6pLo5ktXLe1doV6F1Vrq_RPtj58hoNy40mJXTOWEE44Iq5e73vLmdrY3sa25C; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:18:39 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

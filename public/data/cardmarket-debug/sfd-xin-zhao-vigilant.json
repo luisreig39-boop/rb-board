@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Xin-Zhao-Vigilant?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d873aff91f37a2-IAD",
+      "cf-ray": "a676dee97965c130-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:22:45 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:48:27 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=q5tAG_NmwsoxZOgJv5Z6MzeDUstNmlNFMLeKyo_GVMU-1795188165.1148484-1.0.1.1-7y7cwwAE5iFmkbuzcb1KIEXTuX2vz2jfGKhcuc.vSDriIFUXD5uIPKja7zDOLchuCkng.LmWfnoP6.xbuMdG54.EE.cVKwzmVcgoMvHlUjnqQRvr1GERG9VjRtdAGqBz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:52:45 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=RjpsjhmlOslNhNWJzZz1tEu9kHURw4MT5MJa4K3zFpQ-1796849307.113226-1.0.1.1-kTZQwdw0FtYRIgLB6UwbWI9ix0zQifthvyRmWdx.KaRG4vCmTA56O_d3uNdzdjCfBjviINqqnEKBlhXvaj3ZAoP4ROm7BL59bMvjvmSIX999MuwuH6m2k0sQ8Zijj5_1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:18:27 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

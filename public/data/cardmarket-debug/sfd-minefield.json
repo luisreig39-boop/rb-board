@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Minefield?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d875e359ae297c-IAD",
+      "cf-ray": "a676e0ff9d11c130-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:52 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=RllW3HCBBzUtCCsP4eDFfCyCYm1ZjXaHzNJtYNKnhOE-1795188255.2521834-1.0.1.1-fRcbPr1dh9l4GKOQEdpEjuCa_9sLiKe0a2NSqd264KJpCf096DkX4SAzMNVEOYxzmUkY0tt5fe5YFqdAyM_W5u.j9ZRrglfkJ94EBYglq_QtJdIbMveoetIeApPnttCT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:15 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=893Z6M3t07saSLij0aqAXxoFeu.I7QuzB3LJaltQD9s-1796849392.5810947-1.0.1.1-iJvadTk8loqoht2P1PP5dvXzyg7pzVFshU_vrWWla8Avn4zAJC5XlwOBRbjZDnUKktn.ZSQ_6NTpdjk0xWGTrkiNd_en.yuF5ByYnHeVpj4ePEjwNMWD5euLyjVgw8LF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:52 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Draven-Glorious-Executioner?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d874607d90c5ad-IAD",
+      "cf-ray": "a676df9898528429-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:13 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:48:55 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=12,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=xzZ7aD.aGCFFfiiQwajxCt2tmC2l3bueLYCyWTNEdPI-1795188193.3607514-1.0.1.1-B07EvtCUna5r7yBfP4JnyFxlhMYimvsDUZWTQ.DSylEU0HtQcEKyy0WazgI40XGQ8UC_8XJaxGqn4kkJ6A4EHDuBZnm7kO9dhTL7XKGEUW6UO0M1anhlB4Wok3Ne6G6K; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:13 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=dZeJojCA_F42LDDIOWKphbJqBsKtDVIeRNBnKK4glAc-1796849335.1357093-1.0.1.1-4PoxYhUk9M1PIeLIgdZYDJ.y5tNMr5yIvd6zSUe2VE5tRT0y3z8xSycB.fCbcmwXrq2TtjJD2_9lVynZ59x9qQwicwAqJrVSNyhtcodj1dtfE6SCQIcp8_nn3JffkcFr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:18:55 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

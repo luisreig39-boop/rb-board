@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Rockfall-Path?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d876478828c5ad-IAD",
+      "cf-ray": "a676e167cb4aaa23-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:31 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:09 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=12,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=jUi_knQZanNWFy7nBdwdLo2yVsjVjUcE0mvw47TV2S8-1795188271.285158-1.0.1.1-2p4hRmoVtyWDIKrMmrsXHuXw4c5vb_HW.xXwbTPtvW1O6tWz78JOleRmhLZkT76gmkVDZSDnef1Yua3M3ZzeOKiXkPpA0p5GklFgAOqmFseRCROxnA5kavmbhECMQZVL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:31 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=JdcjNNz0nKWjm2R0QfuVXmf8BO.BrOQvo1MITHBpJo4-1796849409.2514586-1.0.1.1-p0deAI4TS8yNm_PQdOfTDNBNEMSXmQM.xwZUyGNZzAofkPXp42vvXaIbyFmmZMfpkKNhVHo_T5KRuDbkGnShQaJrTKeqHhufdIsQCCV3kJZAnbgIosfBUN0xqsHc2om.; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:09 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

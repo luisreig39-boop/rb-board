@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/The-Papertree?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d87694d96b55eb-IAD",
+      "cf-ray": "a676e1b6ee89e600-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:43 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:21 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=RScT3ynHzsrEV3phaSry6H9jj3uD3NeRtYYmmv.jCcU-1795188283.6525726-1.0.1.1-iRTW3ukkNPF5l6OpYsqYSXyA6CS.toXNJoqs7Kg.oJH1QYBdIYGH2cYA_P2ML5imSL_.WzYRelxKdOSUZml6554YJx3s2jXRubt8w6fmyvIstFj5gi3HkpWEW9vKggvl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:43 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=KzAFd9B8t8c.TlgRYmcBr_C2WQl5BbjzdSRu4KBCgkc-1796849421.9079692-1.0.1.1-Wl1.tIKIl0f2Lz3njW8Qx3_YUIAmEA3WYTOR7kaSPHOu9BX03GvGvM6qXkhnyEJl9Ge2G.KLzqMnYqGs4l0vh4jTAopRgiY8H4g8T0qpxsdd1qtOOkoMsKg5t31V0dEh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:21 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

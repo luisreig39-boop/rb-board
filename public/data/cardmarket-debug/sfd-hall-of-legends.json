@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Hall-of-Legends?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d875b03e8437a2-IAD",
+      "cf-ray": "a676e0d1dff7c130-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:07 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:45 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=o2IdKGcnWgz.wu.SwqipZr2sen1AWhgFLaWMLx71xDk-1795188247.073101-1.0.1.1-nzRyvGEAAIBforH7LNBoMCxxp52CkRP36Inc32lKQYv81AFPFGL6uo9uwEfyCrKoo5.ZD1og9onyzzeGPI6at2wLb888bo7ecDrZh2WCGPqHE5DQgL_T7x2coJ97SCza; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:07 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=BsLA9yqp6OMlrKXNpIXwgqX2TJ.Y_nQB4i5eYcjPgko-1796849385.2609806-1.0.1.1-i5131ZalVrWoKAOJ2SGcXF_95D9eMyoxWmSNHHejpL5.UacLCJDBkWLw9jRKX4LD2GBmWLFITW1UCII6ElUR72o8ATjsNb6wceHupSHfdc6ouUco4rw.tP9C8cLpTncd; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:45 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Rumble-Mechanized-Menace?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d8742abeb455eb-IAD",
+      "cf-ray": "a676df6a09208429-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:04 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:48:47 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ZZXVU.SlNAIrLizaI.UdycJn39F4tjnbw4ZrmrWLEz0-1795188184.7571843-1.0.1.1-fnH4hu5z.WOS8X0o3GrZKFTWq1wmZ7H2pl7wNlREWnG2BXCgqCM0ITVTF589feQgVwlCtOTnTkC1.NlVlop7eCe_ONr_KTYam5f3eqBmAXvYEj2ONeXs_9xxX03I_UqG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:04 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=5iFWV0jW1doa2wU2zUc3G_TZdijkAXwiGFQnbh0RLJE-1796849327.6894028-1.0.1.1-aTWOhTgaGwVfUPeKUOays4MOpEPcCmPCBl.WIsiLd8MqJzFWNELmQ6Mlioa8rQxXmJ0ddwcX1T6Bkayetb3Zf6RT5vGoq_xHvzQVNRuph2yjamx_WAHgjOme6dcACwwm; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:18:47 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Reksai-Void-Burrower?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d8747beeed37a2-IAD",
+      "cf-ray": "a676dfaf68318429-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:17 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:48:58 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=XMuw3p7LS2Ln5ZPlzChhlPNE1fnB4FLTOU_wqrNH5qk-1795188197.741948-1.0.1.1-nM8M91IrWOZMSMPo4XRR.M0dx..XYzzLkWanmVYSaZZCvZj388JEyKbGtfieb2sSKaG0URkWtG7cT94PSQX0iZp9pxY.LNPKzRU5c.TSHiSm5rOh493UH1iDBWHRcGvF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:17 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=49CPoirGQu_sU5VdaipZ4hLY.wK1ZyRIyGRVxz.3zyE-1796849338.7863815-1.0.1.1-OzyzuTezKnWwPuazrnyNG5c3RUmZMXp5Cd8e_tjWhv4FL4NmaxogQGQhVcB64w8mq5cK2B5xTkE6oxiZBTtStM5iMuXqKZoc52fbUVDsVmNb3Igy0z_xX6KXADvzas9l; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:18:58 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

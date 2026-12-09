@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Treasure-Hoard?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d876ab3c6c55eb-IAD",
+      "cf-ray": "a676e1ceba3be600-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:47 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:25 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=C8fUbPuRxwi1Bc_Chl4DtNAdX9sN2tAZyopt1XcJq_8-1795188287.2367835-1.0.1.1-SrfzD4YZY6bLJ3BpC.zkq4nfX9elOGmIQejjVeRgySNcpmheXm_zK3MYPPrSK7wro7pdvw5XjkcvdL3SkzVD8BQQSh4NBxVQpdqgjBwuWlYwHr1f5H8XvS7_QmfnqIY8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:47 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=I2K6.qpTTdFk5bcbl5bWMUftxXIYi.jswCDAmdH3U_M-1796849425.7146285-1.0.1.1-AYZji9ujDBI4ofGdTdXZgI0Tk5oukcEAyjdG8Ktodw57hOWK9eJr8HtA5mzhtHhbsAU29Fhrnvoah0RcvTvNo5lvVC3fd64Bt.XOK5AO8wcwQmVrR.g1OY7xDu0GfEF.; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:25 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

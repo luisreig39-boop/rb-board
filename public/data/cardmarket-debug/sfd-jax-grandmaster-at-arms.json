@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Jax-Grandmaster-At-Arms?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d874b22b61c5c6-IAD",
+      "cf-ray": "a676dfe539eb394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:26 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:07 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=17,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=DeNLSsb3y3MtrnmaysCSZXAxvWBvntHCiH2V0I3BzX4-1795188206.427453-1.0.1.1-JVpCbFkNY_elGpA6LX.DvqT4Db8_XVNGA1JvCO2bW1.sYb5A2fBzyxIU..Ry3ZdxG8piSRUefWaIN3sDaEfXvau1_QPTUaetB8r9c0GWyUlhY5d4Wa11j4Zcm.NPpi4Q; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:26 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=X.bTlFq2SKh2KdGq.kSEpGdtsi.L0uXBzU_Nkng_uBk-1796849347.40017-1.0.1.1-0ZHoyiQeQcx6FAogYrHLtMOXns7pgcNL_oHygdiwihww05aDUTnMdOR1ygRjntZVsgcAAvHc6W6pQRrstUOt8UHuQvyR4.yZouFSOnvW2iVSWilDOhqFJquA9aeZZPWa; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:07 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Inferna?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d8770e4cdbc5ad-IAD",
+      "cf-ray": "a676e2354bd2394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:25:03 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:42 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=7vWP3Lr3NuPiB9w2LkicXGKt4B1x_OyP_8eS8OtxPis-1795188303.08609-1.0.1.1-uA5NN5bU9SEQmW8qaHG3LnujUJVXHszUeA06eUJB1IjwsOvqtYcytfPpvuCsntEVoRWtwz8mw8pjfxqj.2jOszGh52uERxRk29XH9H6W3OaHDBiMg6lDeu6Fhr3LAvO5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:55:03 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=WgHJOh49WPr2r1HIWgAlRbD2p0BcEjRqJDQQvkcAiss-1796849442.133718-1.0.1.1-vMGm2yAT36Hq3vWpmr9PAqLIhHTtFXHPWbproLMduPSjbRZxhukZLUlAOhR5Ml9QHK7kM7l_ZyKdF3fZlvtqTQ0_Os8zjUuIqtth16QQXbJnR3lS7IUqZwJjyn3Q0oKh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:42 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

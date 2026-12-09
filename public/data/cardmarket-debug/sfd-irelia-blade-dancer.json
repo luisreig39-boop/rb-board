@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Irelia-Blade-Dancer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d874cd48d237a2-IAD",
+      "cf-ray": "a676dffbe9ac394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:30 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:11 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=MGjAZNBSOxdM.TtNXDqbZN9N.C5EH6k1QlUv4hOyPig-1795188210.7682753-1.0.1.1-awMN29zBAjN1d4757VXbuKdIvw0i.6W_UF93AM1iUI93loYQXna4Mt8AUIANqk_b6q_Yc19t0hqLdI2KlsTruA5ZZGs_tJxgikCC9en2HSd08vdgMVslmMa26Kj0ebpL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:30 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=xOV9MEwrvBo8hJCb6Ox3_29PQeYUsFz33lvP5sACO04-1796849351.0327659-1.0.1.1-n9LkIz1j43ChCFcddVekSPM_E0jHHpoxzPyX92yT7y0YjL_naEQ0CAIPwKxjnIr_79Usn1ooTrwupZGRL8spUNxXq8B8C_0b91J7QKjjDGQHp2r0oj1GAx95vEvte0ML; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:11 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

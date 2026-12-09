@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Ravenbloom-Conservatory?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d8762eef00c5ad-IAD",
+      "cf-ray": "a676e15008e3aa23-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:27 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:05 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=10,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=r9iZDuptWYMyyXCEV3KJtYMwFrA7O4fsoghVBRMy620-1795188267.3479285-1.0.1.1-L9.q8IQy2NyjG.MiLQzDmY9IaHHbw14uKb0qsIK5P0RLwCyrMwTxNFDJY7PqkE6n6fP2R8Yb8XIuF6.dduIKCPBxiYLpGi4IHNOzCRIeNE3kPUjo4XFI3uVdeYKz49Fy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:27 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=o8beFjZOwefAlTf_gZXfIsIySH.RUfrN9gfL7XI3RoM-1796849405.4474945-1.0.1.1-TTwVpaDpx3vyCUiYJds3xteuCLTDwn0iVIurYw_e9lp8Ft8OelcSkidg.67nv6mn9X53IiWtaFVJHmqwv9DZNwuYonZeC7Y6hfe8U.Q1O4XhYCFQnZqgE2CVyc2QKbsF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:05 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

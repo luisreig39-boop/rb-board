@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Azir-Emperor-of-the-Sands?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d874e8baa3297c-IAD",
+      "cf-ray": "a676e012e847394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:23:35 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:49:14 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=tLEpLFb4x3x0ycu4zJTqES4zd.BmVI6LVnuqp2JZqnY-1795188215.1550236-1.0.1.1-zOYCydFKB5ogOAot9hmO8giRoB6Fj4xGiICtFrzBFIrxD6hVlJOd14U0pJbBrwPOMmEflKpyXolSmI0LQQMDF1tz0PN3zxRypo_1_c6RXdKtXioA2Qz_fqhLpCp.tX8X; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:53:35 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=1tGBKEbRe6kRaY_goFZ43II99CJx34ZXTk2bZbctzjw-1796849354.7039092-1.0.1.1-9Poop3znzxLlw9YK.jMquVKyVpWYKARdtQgXRiVn98KH_XNqAx7YWPeUGwwkXhE24nw1szP3.j4mSvUbR.UqrcCns3uiB.aglPHoxgT0qfrxKxh_yEYQ.Llyn5l2y71w; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:19:14 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Spiritforged/Seat-of-Power?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d87663ab2655eb-IAD",
+      "cf-ray": "a676e180b98faa23-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:35 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:13 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=K3Pexb1nCFoOhn_hNEi8R9XGpeWBo_cPnF2bEXnjEp4-1795188275.7834911-1.0.1.1-ixiY4KNdB47YtqXhAyoWuTgdTDFDUB7BtdG.z1i3yWwz5geSPCNGHZFEnClWuLs6agskCsrq0xcbFPBzm_49Ce4z6V3gXX8g0ASrWv2.6cSvi6I.mqXt.lQDQLS5D6i9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:35 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=EPB3Z85iS7ctYbnCwoyxuLdWatJF0T3Ybpi7VNnPEjo-1796849413.24104-1.0.1.1-NJwFk2eSwnKPAunCmyF.WD6vzqn2VZJB2PtL1LSNmuCrwkFFb9yKAl6rWl2NZJBSnvULh.1zfEkG0plubL9rIjQi2sf2N8dXNwVJCFWo9iWY4WDFWpeKrQfD4.gLUvY6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:13 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

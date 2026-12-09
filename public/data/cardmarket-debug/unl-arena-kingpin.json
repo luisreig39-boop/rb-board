@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Arena-Kingpin?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d876f62a19c5ad-IAD",
+      "cf-ray": "a676e219ce8f6fa4-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:24:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:37 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=DBDytAXPHJmWgF7CXn370iPeMR4n_ay1CiFCagHzaMc-1795188299.2318177-1.0.1.1-3y2FBAOzddYQqTa1bF19lu.ILngFDCFEfEIDTcMW25iQqwtwInKmvRHlg9qtzdUbWxEf6OnD1Jt079_MKwCt9mJGurCDS8eG_eWwcBpHl3ZaXqz8hKQIs5GymEZqZ6_m; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:54:59 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=12,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=WRU9mLr0DSCFqjipvsD2P8WcRyHukkYrPFfULREogMM-1796849437.725509-1.0.1.1-h3WJhQJ8jAPPaYm1hsjGnkT1_VMPsjyOck5MHTno9YP4qn1zpcfWnGTLdta58ri4D53zybCMY3fvLWP4ecPLHAJ9d5KAPD6sMel..8h89nAIhuaveyDYprR23jLCmVSg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:37 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Mischevious-Marai?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d877251d54c5ad-IAD",
+      "cf-ray": "a676e24c1dee394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:25:06 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:45 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=tw1R0cTy8dlle04PAd3gwGELmBKaTnK96ZdU5kHkB7w-1795188306.733187-1.0.1.1-AD4W_GZ72OtSLBm0nrdWqo3D5RRP8GbtND29tjXmqYrrEdtQ9m_7njTTYcWT1mSmi3xcHtI1t33sy3R47eggG0MyNICvI44vuE9xtMuwGzX6MMZkMURVYPi.L.jBZ2qD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:55:06 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=c0ucsclqDVieNrB7XAnXeYlTl3fpAXB6nBlXFQG2qv0-1796849445.7813652-1.0.1.1-jISMItWg6QUy6hALjZ0.vrWr9QC8k22f4O40.6_HGGQq.S9nltoZWGipqPmJ2wEXKDdI8cV9wDFiUGOuxSTeg6hnX4QJXF8NSOpjDb9AoC9Qiai6p8LcbIzfKrTMBeOc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:45 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

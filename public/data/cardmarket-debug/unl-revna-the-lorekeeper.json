@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Revna-the-Lorekeeper?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5d87756fa59297c-IAD",
+      "cf-ray": "a676e27a39b3394f-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 20 Nov 2026 15:25:14 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Wed, 09 Dec 2026 20:50:53 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=GA5JjKVERfRO1Eidu8xQwZHcUX9iUyU2TXPhJE_vSss-1795188314.7175121-1.0.1.1-e3N6WeNIQFzobMKAqGLHFrAeFPoJUQrCpEx1LOFwMfdktpezqSDe3rrrr9zCfZ.Vxt5i7VRGaOmH8a5lzchxIgz74KCA6uSBXkip6Dz6DnuXTAtZVKbrAHvqUJEbxacu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 20 Nov 2026 15:55:14 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=24,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=AzwWZdFKQ7qRey.AYRFEBU1otKDs94SmhWQv.rTkQ9I-1796849453.1554193-1.0.1.1-z8No0bHmMIDRBMreG5GNEZbE9XnsyPKu5vcrwdRFzu3EhT8Tc3SMjot.R_CV_D_NgNOx50oRmndaXN6moVkHj2qR7_8Ew8zBP7xSfP9H7RxqwItprZFI3tH.8qTK.Taw; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Wed, 09 Dec 2026 21:20:53 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
