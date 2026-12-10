@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Rengar-Unseen?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06e0c5e7d8292-IAD",
+      "cf-ray": "a67fb5e56ca5c277-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:37:00 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:33:18 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=e.TcAEhCraN7y8IL648Qc10lvH9FnCTjzk3Q52apxKI-1795271820.2135303-1.0.1.1-orK_bTeukTvfwzXdwYtfdimRi3VfM6D9.Ms4kkKVGmVj7NSR6YSjScEc3A2Al5FfUvPIe6T7k_MTV0orEfY8pvl9rffuE7adK3WGK1gvWfilx3DesJn9iDkuCGy8vjXX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:07:00 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=geyV68.GMrHU4hbiLpAFNn93fYYpIumzJSojjx8N9ks-1796941998.9522266-1.0.1.1-mmZOt1NfxETarYL6NW3d_XUGxS60RtDVHJREZYqxt0C5C3_WoKe3Wmnm47Jo4clw.UDTh.G5fMnsN3Vwb8seVVIP7.MNMzgAa97k0uRq2KrpbZf96QZw6BG5j5YFCYpI; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:03:18 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

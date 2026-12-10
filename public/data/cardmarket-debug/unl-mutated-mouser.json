@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Mutated-Mouser?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06f3bddc28292-IAD",
+      "cf-ray": "a67fb7236b562a9b-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:37:48 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:34:09 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ToahXwLuNNBtfzenJrPdMyezUVa1jhD5zKbcXy4JYdk-1795271868.7763305-1.0.1.1-p04sHHYmRDcxacvUF15zivDfCxPOCqXWX_A3HsEKH27W_iaXqpikR1EBKv_y6vL1hOnk2RFh6I9UX_e9kSt0b3cAKKBOOwkO81XRzx1ECRCzrvEZobN_6C5cAbFsCmYh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:07:48 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=kjzok3jl6Wz2SzeWtHFwQNzogFmFQX6tC2BCWdxqc8M-1796942049.8281906-1.0.1.1-MFoIZaIIIp11o34APaOeUyZ.rjGlwNRmRUanzwi4YRubqWsDtdwMots3KgaxxK.222jEblb8O8_KiDqqRxG4GdrzC5F20wPqH5CkhYjJgpNA1l3kGEwGRkFwNAB6Hjf6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:04:09 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

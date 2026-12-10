@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Towering-Pairofant?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06c767e51397f-IAD",
+      "cf-ray": "a67fb455eed92a9b-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:35:55 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:32:15 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=5ygSlqsuo9k1ecezjy5WWD_SMMDFXuNp4rnfK.crT44-1795271755.2760043-1.0.1.1-Opu0ssvGRAwBCYaGg9iv5KCN8PNwwcejG7BcEt3bKpKBc7Y_5BYqz8UvUhO5D2sY1VpaGhbmwjd7Z3MuYGZjxwzpQgxbwDuDSBvCG3WRUSLvFZUf0YVsVY6BrBN0p4QW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:05:55 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=DogjI_eTkjkmhWk52H5zKqp1fUrUs407_GlU8tMrC9k-1796941935.028668-1.0.1.1-G73cMNoCGZtKW46OfgCmL7BefLpKROzKZJrpZVovITXnrW5UyYxsXvmvJw5tzdiHAPCW2w7G4BSY9A_UxMxqCyqKFAJHT37YKvhPOBm90ptiWBRoI0MbQWUCLS3zihbI; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:02:15 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

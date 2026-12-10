@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Skyward-Strike?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06f6d5a6f8292-IAD",
+      "cf-ray": "a67fb7598d502f63-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:37:56 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:34:18 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=1TzRoPkX_nOkm03h.JWcKwCQUL2AbGuXuKzH.vGXF6Y-1795271876.702464-1.0.1.1-JM0rdaMwwlC0i0Y_KVLnazv_OTcO02tnVMususN4yxGKc12ScKjrnf8GtXnhf_6nr.lpALCrnzFpcKdjhdN9UkSbSlwI9ivfvUyCtsFDjOqD4wOA_oNOzVlyDpo476er; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:07:56 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=H2MPxacNBRIHLQiq1wz.2k.MeMlE3zujLpkrbG1JBss-1796942058.4917834-1.0.1.1-iQmvIcmqV8z5JR_OHHlBy4ID.jNuQEKhNV0VeCt_4dZlwp_72KHbhnCq2CKnFHNabI07EXo2nYpmKT2VaifBL7ya8WlJVC5FxYoIZ3bsPqZ53.MffRQHlhjvsgjvBjD4; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:04:18 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

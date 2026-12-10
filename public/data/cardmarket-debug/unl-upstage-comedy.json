@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Upstage-Comedy?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06c914af7d6d5-IAD",
+      "cf-ray": "a67fb46dba5b2a9b-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:35:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:32:18 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=etGNMMpAg6OKoeYAdQFamnX3txOoqwoCt3_R0hHu8cM-1795271759.5668378-1.0.1.1-d_CpHoTN4US5o7LZXqK6coU.m5zqTe.0TGjG1reThAnoccYfsfy3wOyd0eY_WmafCZSa4k.KRsngYs_2ta_dO5ZLNEwPuVqeVeF6kT9glCh2k.TEIjxD3uzETEddwf3w; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:05:59 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=CA3S.7SUkmZdIVn27SkVCQ_U1kxgFsn3Xqr9IHlDIOs-1796941938.8413024-1.0.1.1-RiHZl_coDuBgb4yxsDCmTyL2bOKh5dH9igxhixM0UML4LJbQFj803EQNgnkiv1aHnao8e0xSdLBH6i21mCTTplYdBYTaZDJYV8QEBBzQxZyAg3tdBIqb25NDKQA2Hs8F; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:02:18 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Wuju-Apprentice?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06fa1b9d28278-IAD",
+      "cf-ray": "a67fb7894e6e2f63-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:38:05 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:34:26 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=TUPmPq8iHSK9oUpTFYl2XQn2NGzdYMsH1oh6yhwRRn0-1795271885.0808616-1.0.1.1-wEdsRdW5OiXUX5s3Lc_hEAnaMVN6qEbwgqPJT2c7Pb4xb71u3D4FafmZ6I2Ua4QL_h1q6ZsmJrlafjUXoQeLWZkJn9EtQHVknyd7sp1VGfEGHOLKYknTHyCEp2eV9oaa; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:08:05 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=qc5_e.HH7gMETyggW7WTXaI9NjGkyq.zoZFwMgTgC4c-1796942066.1262772-1.0.1.1-nBsWViKLsS5l3.GBrQS.zCb1MxzFnvl5EA9KutDUOhNqfro.UqIeh.ZW486Af5ioB5hccncrHQk4seMaTiQM.t2IuXWYqYEktF2YgvXadZVtORT8MWGsJjICKftFULBT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:04:26 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

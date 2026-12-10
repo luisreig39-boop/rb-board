@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Soul-Sword?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06f8638218292-IAD",
+      "cf-ray": "a67fb7723a3b2f63-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:38:00 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:34:22 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Qjyfi5QHTnsTMZsR_cegx3BfE6C9Quf21VJLE7Q.02s-1795271880.6796088-1.0.1.1-0WDAtggQ63kGPNIlcaxNSjiaNyHqghmr8hUiSVH4Ah2i0Ev7eVfOPVBEWg28OaDimZHGqzl4Xmr1JYJ1xlAp2xv3TdZ7I64tyLokZJRG5y1KBxyjiEn9cNKqvO4QwYuA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:08:00 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=6BLL07EpCKH9Ea3zxFgCBWjkQU35ogXM08988ZAQqDU-1796942062.432582-1.0.1.1-Xhr9BsTFwAR.16hkLXjk5Sn3zym2yUk4umPLQFvCrIIWCsXfuLFHQmbJZZ0o_wEY8iJuqCRO7eS2zBMgb5jnHBbL1aPFXp6ziQRBmlXdJMDDGMNwrvTuqw0Xsq4QK5NV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:04:22 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

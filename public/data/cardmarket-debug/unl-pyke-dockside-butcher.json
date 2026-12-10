@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Pyke-Dockside-Butcher?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06e6c7bae72cc-IAD",
+      "cf-ray": "a67fb64b8b6cde8b-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:37:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:33:35 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=ePBDiqb9rX5xhscEVPTypatcNfUk2p6XL8d72cWKJg8-1795271835.6003344-1.0.1.1-WmXSCjIzaNijp2tnaiyJIViDYDUBwfgKh22vRu7KshOr97saBpTFSe33ZhMesdflEoxXwo7OLYxsNjgkj0KXrirxcccA3jiS8ThGRJLrR9t4yUn6aon6UbX3XcixQxl2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:07:15 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=BYToWKrSfbV0K7F6IvNFDzIni2b6cjaP8SDbEtJ6BW8-1796942015.2842133-1.0.1.1-lc3NGi9q891sRBQ_IZOb5ZKW9E9uO4gWbUwJO7M4q1KCmmHQmc0kRFbyDoJoILhoUSwGEGOO5.pl74Y1euUxt.O72P.I3kKxG6mm5EQSFbwX851IwK3RJ5rM9y26QHBV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:03:35 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

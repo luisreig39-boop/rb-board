@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Blighted-Battleaxe?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06d947aa48269-IAD",
+      "cf-ray": "a67fb565cbae5535-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:36:41 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:32:58 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=kfdiH94eHYJXw5Zq5w95cf8BR2ZQeFw0W3pNssQHqMI-1795271801.0351508-1.0.1.1-TBWGMg0Ft_lCrc.6CkHTvCxooZ8ne8Wamy4lX2AV5KWFKt5XCKPPZg5crhzyQRWQCkDftltsN__E0Ovg7DvwPP1M7Cotg8OU62ekT.oCrlxo4OX.LWUwTFdnVg1hFgSK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:06:41 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=Mg5y_VzqwmZpjsyQhNMNP6HYm33kMwIM5tuQKDdUfe4-1796941978.5318892-1.0.1.1-9kcbiizn.zEzRvc3CoyLNajXCIfJJv.2dygGzYUZNLMFzOqvbvOInsyMNIeSzP3O_FsM60fgRNM9Yu68BUf9xZ4S0xSQ8Y_RFgaRMG6gcPk.rlcVis_iwB2sQ9wx6vnz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:02:58 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

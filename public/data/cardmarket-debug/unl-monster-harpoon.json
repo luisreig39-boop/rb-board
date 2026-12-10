@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Monster-Harpoon?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06d145eac397f-IAD",
+      "cf-ray": "a67fb4eab87f2a9b-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:36:20 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:32:38 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=8u02iPuYmpkIO4BhBewwEmjYetqPyJzCnReSYLEqdQY-1795271780.5365043-1.0.1.1-EszvjkxJz3rEfa9izaZFB.hA_esuos94Np3GAnfedWqRvivsoaHSozJUgA9puRnwvnTNnAe21r3XBo5zZsfJRL.5hRDIHxdu.KI_8g6b84X847J2XcRBn_yBzY9gKtp0; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:06:20 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=Xjj1wuNC5Le0C0_D0O0OZHCm1DL65mxZI7_9kBPsbPQ-1796941958.8404613-1.0.1.1-bRtVCUfWCaIn.fpD3zIeLObR67lOcAVJJVN1tKT.X.Xmz2WkAhb7tXoyVPsOn.X.bkkEvqvWMk.L.gQ3nreDoh4RTJSZXUvC476_9B.t43xe9vmhNb42twuKpus85i8m; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:02:38 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Frisky-Hunter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06eee8f5bcce6-IAD",
+      "cf-ray": "a67fb6d08ab69e1f-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:37:36 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:33:56 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Lk046tVXpZXx9yJbx5AUt7ihMMhHHsiNMOe.OI4V_0E-1795271856.405332-1.0.1.1-ktg6XdcmYsIkek3JBj7fzeQCahB5tt6hgM1cjwTSFnf4YqKZqw5j1FaU0_ujaEcevvtfAET.8A141f79eir8YEWOYFMoaBTi6kttBOHYO6uwJ39xmH1oT5BqQ5C_Y.Pe; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:07:36 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=IQUZtWo5ym6RWzG3gJTjiHZ5oOOflCRYo1sm0bVjn6g-1796942036.562653-1.0.1.1-QVWoorWZvyAqFOIWIgYdVvYDwfxssJo6.JaI5y.G1YM15eYcJ.w_t2IbOPhQPU4seKy40_RqJftYA.pKYYkSpaTKs_oLUsV9frI6K1WnyRAJVtGE.N0BA75mAgVZF1kb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:03:56 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

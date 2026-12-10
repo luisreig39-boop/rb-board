@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Double-Trouble?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06ed4fe188292-IAD",
+      "cf-ray": "a67fb6b7f8e69e1f-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:37:32 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:33:52 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=.PxMedDZWHqF7ZlelJClDWpnA5vb5fbGsDRnw15dxFQ-1795271852.3200586-1.0.1.1-vcPY3dczXMv8REhTTFsK_oq8P7GVV5KEhDYCeHa1ft6sgp0NJ7hDofnnAJYSYno72NYGWdjTocBU2her2Wb4GoisSg86_IYfbx.8v_ZV1ep6Z2O_yvkah7iSNhcp9Svy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:07:32 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=kfOnJmRnor55RMDBdF0xbtsqunqGVKIfS.ymORSbr8w-1796942032.6401277-1.0.1.1-6KYYgFyRh8AW1ZxU1av.9STYLkuFcLBeEwXh20sT8wir9dYUjCdOinBGBRfw_kpWHHREo30QhA1Vu4jfAj3g46ZbA53d8v5x23hdi5BHkloMh4WSju70v.8pRC1anYa8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:03:52 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

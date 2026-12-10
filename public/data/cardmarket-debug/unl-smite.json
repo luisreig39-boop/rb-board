@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Smite?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06c5c7c1e23bb-IAD",
+      "cf-ray": "a67fb43de9552a9b-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:35:51 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:32:11 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=GviW446lHulJlph6NX3P2hMC8z_z7Y3JtI.S1O.UQko-1795271751.120938-1.0.1.1-8GQENz9TvrErCh_PB9EH2Af2yY3eCm39ROeU2dkbJg21i4Z0qaVQMTSpWrAS5mPTR0I7s_bIVrlA2FCrlp5Y8FqpOVrBtlzj1YZZ_SlMr9MRj2YNBsd5tYOCCjUTTrt5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:05:51 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=8,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=sDR.hA1OJV7RwamOnsvVXt1CEITLfgEE7glVsYLwnG0-1796941931.1862717-1.0.1.1-yELTwlT75oS0NaSyY2uCOgQ8dKCx4bE7gbNSSE44_0SmJZ8RT7mubnwf3szy6qz1ulJMyvZOSs8QBY6ulwlHuzLgZcolITs4T3NcLImWtr_iqr_UtaM1cwcDXh4WPFFB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:02:11 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

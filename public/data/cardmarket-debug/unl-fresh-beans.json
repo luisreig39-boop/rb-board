@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Fresh-Beans?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06cc54d4c72cc-IAD",
+      "cf-ray": "a67fb4a10afdad60-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:36:07 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:32:27 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=xD9bmEgoLgvC8Af_MdyZhqHaeKXT.FFKmsY_flKQolI-1795271767.8899639-1.0.1.1-e_LwUfmIJLtBzRdL9uBOMFyW.PNLl_102ChCgCvsc.NknJMcurWUQ_WMD90.gZdeM0tovY7Yp84UtgdDIUAqWTinZr6T5On06jYXB8qhcP4OQrbvJOtOUDqSsQRhgDID; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:06:07 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=kYothIwQmZy6xIw_ufD5iVEdyBUxWhSTAZbj.mWJTQQ-1796941947.0442798-1.0.1.1-gcBLXiFza6OikaWjoURaIjY6tkPX7ybFiqbC.fCjscQgLpgOIVEacItOXn8mlWvA29KymC_drx61RN.xGcmm7TMopgzKZXADr20uwNjfsIjwKAlLOXbszUYu8a57.2D3; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:02:27 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

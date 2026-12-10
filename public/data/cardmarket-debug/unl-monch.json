@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Monch?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06f208bb48278-IAD",
+      "cf-ray": "a67fb706bdbbc277-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:37:44 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:34:05 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=z4gJAjsAC.slWyPbU5QkP2_zffi0oZdjDsDCSq1i_EM-1795271864.4054916-1.0.1.1-8T1C9Xx8nrzdM7GOcTZUBCVRdgrR0L2M.YcZNiavLhIC7tKYaNk5oxgoL_BJ4u0OvtKtZULmoeBTDpT5XWLDPnHqOzWhbGvm_C4_0NFp02CJge1D17CeThzIkmgnQiF4; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:07:44 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ww4IT_ytBmjceq0kgsVG0FFyPzaNs4gFftVLlS1h0ag-1796942045.234132-1.0.1.1-JVfT00kxtnZl1hJP0_u8sL3aj.OXjilCwUTegOD1VObCwTs5B4459z1a2wV.K1sslAOm.5twup3tUWs.yLQ0LD5fIdxr8IUJ23GkJPVHrptGCU3tkMyfo4N0rBtyrCf9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:04:05 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

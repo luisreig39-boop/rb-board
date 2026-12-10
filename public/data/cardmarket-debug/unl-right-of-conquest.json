@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Right-of-Conquest?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06d2e9c028269-IAD",
+      "cf-ray": "a67fb50188482a9b-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:36:24 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:32:42 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=s0HmGYXcPItQ8FDncShCnawMUhcsydRm9Juijp_mrLs-1795271784.7360623-1.0.1.1-ktR2hsKmvOd7Y6lK0T4lPDX.Iq8jBH8ZboQYsYeXk.B2kQs.1PqLI8DH40tKcFAOeoc33Yt8hyVSq1KkhpeURfEwUg_3NUScCu_IPj1ZX_Ty6nIobYTOYrxb3uwLXse6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:06:24 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=bDn1FGBn.cPyHYckL07gxa15l49tgUmZzOvqZgCJO.E-1796941962.4838042-1.0.1.1-LYjgpRIMOb9OKINNfbZ_QIKvqjIC6vFjDux4rpRapEiOlXYZK7p5c0y0OLUxaT9wCE_kHdzKTuQtcTm8_IE4WisQsldDiRb_6pP4KV.LG3QgEt3W0ZxHghwXPWzOKFcO; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:02:42 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

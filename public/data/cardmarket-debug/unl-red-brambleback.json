@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Red-Brambleback?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06e872e7efaf2-IAD",
+      "cf-ray": "a67fb667ef87ad60-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:37:19 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:33:39 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Er4TASiRwZIddK6QDrKOGgBwuUuhmz_cqrh0vjskumM-1795271839.863218-1.0.1.1-.G6_uU0Vk.VF0y4zkUm0mqLr_WWmxXA0oKA_3xog.JAhTgliVvERe.sDH45iHrqNStdpbNeoX_1X5G.ZFhL_ceHB8eeVOH0CpOqR5fKAFkIqoKLdXxeAXrlTA7eCsID.; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:07:19 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=loffeMx30oLM0tjSFGRM2UzVayxfq.ADm.Gf_OulD4k-1796942019.8314586-1.0.1.1-4eecTWBop16uF8gtI8m_I0Ox0V35j2RJMs_rw4WmtVTtBjyJe3RevneOOTRZIzwKYEaLnsh011cCn6s4MHC5a0nwC5R1fiIIkW3KCMU7kGRKJlKYsatl6AXOhgRL2LF1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:03:39 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Jhin-Murderous-Artist?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06dd92d118269-IAD",
+      "cf-ray": "a67fb5b4bd4ac277-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:36:52 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:33:11 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=4W5BukbUAFXQTI36POA2v3c6y4TRUQUfxnZRJMEZvcc-1795271812.0311599-1.0.1.1-mOD9kVVOvQn6NtmlG0d3ZbUmNeDA4D46sorPXUzfWBtvT6ZjfIhF0TG4qzNaBoZWt9Ia1iQLci5ojKQrYcGfSbQrfxioDF.ZkRrV2zpWlYER5hE413Y9n0R.nA0LyPHu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:06:52 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=x3nhFU695SAAAi_MzEKY0mx.s0R0qjsf9a3LipT5e5A-1796941991.160973-1.0.1.1-lcWq9.6OmWoRaFSBEiwTOn3Yfb.lGV44uvqC7UP5gp78FvtTtgxZRX6mgbw5k.Y9tzwKLp_ApeMQrjJHtYwN4YNWtLiGbwE5LDy7Te6gNWAFriSrfFB218Saa4WTRQur; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:03:11 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Forgotten-Signpost?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e070055cfc8292-IAD",
+      "cf-ray": "a67fb7ed8d9ead60-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:38:21 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:34:42 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=g3nf7fCSF5iR2hJJLFdujmW9sbWNJAykySwzxX7bvWo-1795271901.0136597-1.0.1.1-N_I4_lslmVyfXur2LwQY2bCbGM8YQpTav6FvceaBC3vtf_Egc7phkJq5GT1YFSQ5TpVzFOM8xhDmVazyJadLijTCGxAEYlQt1ymmbQXE8RZJlXJim.myBHETVo3gAJke; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:08:21 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=LnJNT3Usk7._W7Wr6MW5RtEPo6SG8K4KthXfImHA0ZY-1796942082.1696794-1.0.1.1-ThOKFJxERiqOKYdDAngWesZzxHrehbO_fnEzOjzoo0kjVu3HVyaR4Bi3sitpxiMdTBXojgGMdfOY9LW_AflxClndB6Y_qkJapNgubLYwOgsdhJ2vemcijphe8xSe13Z0; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:04:42 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

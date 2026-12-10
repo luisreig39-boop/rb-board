@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Dancing-Grenade?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06dab7e398269-IAD",
+      "cf-ray": "a67fb5818c5bad60-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:36:44 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:33:02 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=H9B5R0wNXYIgwZo1JsHneiPVvWIGUnMMg1WMyaw2bBg-1795271804.7198412-1.0.1.1-r9ET34K.Dmlb.A_v2LojiWpP9Ws7.YoxW2WFsT62OHVsK9_f3j2Gj5pBTVw5Nz_BTB46ApV8dtBaB8uw8Fxg7WW9ipKZTPDdENAsDimI7p8HiGa.N9al40wrvdiFLCnK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:06:44 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=6hrAmup7jWjTmT4jGQUkHp_MdfBnOfKe2MG8LCI912s-1796941982.9696405-1.0.1.1-lXxMr2O7p20GsKDf_l5VXDqU45GLVVYfeQ7P.TRlIF.y.PC6F8HFoSfuOptnnC98AGhSutNYSIk_H2_V.L6Po1IhqrIilglXaQAsigAl929eprW8OErnydjh0glWV5wb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:03:02 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

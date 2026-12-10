@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Lotus-Trap?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06cfc8fb7397f-IAD",
+      "cf-ray": "a67fb4d0bc50ad60-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:36:16 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:32:34 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=47lGd82moR1bQsiEYxc_w2BDAkeJRsQ2dnFmF0R9DtU-1795271776.7249632-1.0.1.1-3IlJWkL_9sztGdlsoutJzsi9kY4.54aWNL8Ar2UwBATmBW7lSro9uCHkkaHsSh.3AUDfOVFibCGWqsUYZAoMO1x5p3jkp7F5dsuHXfTvyp17cpUvIRPLOatmj4vvK60R; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:06:16 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=cmlGmCSld1hSFnixRdhHuZBDcZ8ipkZvhiw3YzqjYQA-1796941954.6742024-1.0.1.1-8a9laeFBEage2L24BhmXkINwYcWhqNkqAZ_MeRJjap4Txfg.HqemHmP0.M8mSIZlv4hXQtmgoGRC36DsaPPYPkfOT_nPhWzwUimgRz5d8r0QEHkjP.2F7ShyvP0eEn5T; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:02:34 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Flurry-of-Feathers?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06febace30be5-IAD",
+      "cf-ray": "a67fb7d2cac42a9b-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:38:16 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:34:37 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=HuekxrD4MWMlV528p1uWhZ_49u0sI.lJ3IIoUy4KNtg-1795271896.9068778-1.0.1.1-ZOYVNzkhgv3eW1lo41X2pgGoJhsZtlbRoj1Fhw1BbUejABjLTLgDPKNH8Vgzr3dLvsvtdMVZgWEBZKL_HweDELGfB0Ds8Nw5VGkw14TxzQSRjBS.da28eXxsTfxvynEa; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:08:16 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ULm5A98Do.ArdpNNvPevYaiP50VT9D_64xu6CFBaY0E-1796942077.8902788-1.0.1.1-w9KDtkGfniz6YJlNVwKwZY5VpVopr5YjCx_h..cmo1uo_egq0uYl4Z4Y2WRzOmU7FHo5acAEFyG7qocZKuzSe2dMccTJDbq.L0i5sTtc0U7IyqUsyCfMYaGWPGFq_Ed_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:04:37 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Lord-Broadmane?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e06ce15ecdd6d5-IAD",
+      "cf-ray": "a67fb4b92dbcad60-LAX",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sat, 21 Nov 2026 14:36:12 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Thu, 10 Dec 2026 22:32:30 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=nzjtbYaTH1m1NG0xgHDyKuaLGWUBC9YmXvwJoWvK0YQ-1795271772.374936-1.0.1.1-RV13s15SjYgldQyMQs2M9o08ZSd30H2EwvdzxXw2QFC3RSaow5VuUFhd1zFyOLhCQ80NAbzCu0IfPtM_RlgA0l7245AO8V7Y.gk.Hi7wS9OU_qJMTZrgclLgXl7Y3fc1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 21 Nov 2026 15:06:12 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=UWAv7wOL08P5lSgoQTzriziZqyVAxEVaM5jUNX3EITs-1796941950.9103384-1.0.1.1-1ujuqDtRe1.6K2K0iZH1BhfY9wV9wYwGAb0X_x7hKj.NtqS7cm5Bxt46j_VVvoWUBHEDkfFvEn3QWweNBc2NPAoSvlQmPIN6VYUu43o7hbn2cuawt5cMSD43eXAKsGVI; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 10 Dec 2026 23:02:30 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
