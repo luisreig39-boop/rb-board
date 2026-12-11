@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Blue-Sentinel?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a4f9fe651643-SJC",
+      "cf-ray": "a6883dbc2d0674e2-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:32:36 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:24:08 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=CRdVuQTYQvEdHJwYGEKLgACpJ1roNCU6IecxZzqo8z4-1795357956.158898-1.0.1.1-kBqAuTC1jcIXrcDQYDijSIzIxbvi_7.VReXCk2YTq75BSeEmVi6cVPksJbUeeaB7fx8AblulzgDK2JhLj1eXjeh0ljaiuv8EdCMJCGxjb0atOrq_g5SFdaFunzZ4fnZA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:02:36 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=55AMG2pLzP9j7c.PinfDAjZGuuYzBbtlVFIFlkVjrDM-1797031448.9820468-1.0.1.1-9WfxfUnFi8459IgzUONzWRE8m6ZCBebkOQUBovCqkPMke87TOEjsWOu9eKVNDK_JL7Z99ivSSOoqrw3hXtngR6XWFxYjdnVDCOsaH3Mm9rxorK_uqRsyy5swYr7VGoap; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:54:08 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Ivern-Nurturer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a15f583eb8e7-SJC",
+      "cf-ray": "a6883a22ebd27c35-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:30:08 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:21:41 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=UOnRKqrf72ouDvJgHOwJgnPMVm3LKQJJUKoLkF5FpbM-1795357808.5352128-1.0.1.1-ugAJGk6LHBrEo00s6bvn8m0tax2bIMUO8JHTFN5ATaW3CCO6_MwuFQy1zHEe_qVlliEHSCkliucBYjrGBsfIo9NOhSYbaMPDCVKO2_PHfe3sDiOiYCCz0S9UVCVYqcGU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:00:08 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=mhj.k2SdXrCZ5QHz29JIZ.hy1M6ptal8go2jwWmLEqI-1797031301.5858932-1.0.1.1-Y4talAh0mfacVZEBg28uGAcJ4LE4KYwvSN.D8Ly9iTcAahBuqcn1NJc2xz8PMaPFbL2ppEi_vVWd5fWYaMEG64RTHCu9YOZY0z9mBCNU842S0mWqv5fuOM2VTZeU5QZX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:51:41 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

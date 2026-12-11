@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Zilean-Time-Mage?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a4e1c87f1643-SJC",
+      "cf-ray": "a6883da0d9205fa6-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:32:32 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:24:04 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=YgQ2RBP7AiwH22299T2jCYqzP.i0h2WtODuysxJ6Ar0-1795357952.2904441-1.0.1.1-9RPq2_VFkaYsA6pKQxPsnYy3qYv1aH4BgdBIvchd_Q6oMGAyGT6FUqHqx19a1pR6NiOu8s4fsnwDkZIAw0rJZg_WY_TApgnCPwwKnI2ij5xBTbA3eDeknO1oeXwx99hS; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:02:32 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=DgiKKZ_Bg2TbfNq_cKzjIiDdBKvu3Mc7dK_VKX1z4N4-1797031444.6177828-1.0.1.1-Z3MYFt0jbaOEJhp0a8FQpigkZmEOUIGMeKB6Msam_pKfisSWhTrmHEq6_I6I4SHo_3d6Ie8TiXPxRNTsHTcqZDO1TT8yALB2aHFbHftYFQ8IHhHeznhp.0VEBps0Gsq6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:54:04 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

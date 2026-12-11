@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Honeyfruit?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a1299da2945f-SJC",
+      "cf-ray": "a68839f099d55fa6-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:29:59 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:21:33 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=x5RVvpao15L4nSozPUjmyY1tPED348DzrijoqNF2VEw-1795357799.9356744-1.0.1.1-ArSvRuPRAfcdremdnd.QVGE0RTAlhCEOdWgCRixk2eEQvBBOk849Jh9fCBcavYvxXJ4MI8LuSHVE7NzLv6QquCa4_soXE2OlAQ7uf09gAvG9LKmgAo3ZD6wB5PkSv.TR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 14:59:59 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=r54xmgRRI5dhnqaWO668cDPvJFas8.NvnMwDSNW7Qdc-1797031293.5407133-1.0.1.1-SqINyugqM9lP5SeHSSNIyb4LpBrBuA_s8XNwFTsoEb71Ufh2ku7l9WQiJkzWeGDA9Lo68lJsE7S6K3wkUQShDu9q0duqDVaRslVByxFUPOIcRoXZaf87XQlLdvewUUIW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:51:33 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

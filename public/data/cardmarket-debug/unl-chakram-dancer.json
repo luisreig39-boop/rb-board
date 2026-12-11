@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Chakram-Dancer?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a36d1b7d1643-SJC",
+      "cf-ray": "a6883c2a89a474e2-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:31:32 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:23:04 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Q2sE6qlVI1.FzIBUpOengMVVXWA74UQvCObhb2Gf32k-1795357892.6584747-1.0.1.1-FExOg0._cil__156niPlBovlIXa7dP1eapupFLKSBgvspp1LZInABgv5KBuHJgmeYwzg6iKICekZNYXc_znl8jMz8rirNHMxgiLX5kPri6LPV70SBkP5M9zhMZRyuhjM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:01:32 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=vF3mLmNz_UuKaNXZgi1r.RSuxZ.mU9G.KzNroG4ooig-1797031384.7244122-1.0.1.1-nZxxQHSpoQAFJJWKZRIkf6H_d8Xh6JBBLKf9aRZT.sH1ebi_tt1CIpWKKYS8mrqpaFJ62OGYVQa9TI9XK1B5Ibxh1s9UwjOPXbM0tpeAjgzh5_V0ZoIP6ldDpaHVh7kr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:53:04 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

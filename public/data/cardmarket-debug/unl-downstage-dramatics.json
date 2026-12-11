@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Downstage-Dramatics?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a263e9f8354e-SJC",
+      "cf-ray": "a6883b288b307c35-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:30:50 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:22:23 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=PURxAGOBvQ9IhcS7YcoENoXLta0I5ZXF5KN.qw5wIi4-1795357850.230453-1.0.1.1-zOyy3t_YiaCw1K6nBjAc4rR2gmGQzkTcsyW6fOiIS6IMswDgFcr5N71yJ7IirsWdaMOJ8LDoi3zi0JDEZgNrLul3hqdryKoFH8uJ_9Y3wIEjtZCzimfwSlcfyIFZwUHH; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:00:50 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=NstHS0qHLy8M10mH0.NJeJeUSjM3Zy.5wpnD7iicmgM-1797031343.4464746-1.0.1.1-23C2eBLROQz4YhBvUDkkgJuH4T9cTUGfezm1cABC5j07cZxFN8tuIoGfTeceh_pxq853mh.8nefKH1YBGg75e5WqxnsYDiOoZMOPPBqG1_GUxTQxtyFUwRrsU3nRfY9j; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:52:23 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

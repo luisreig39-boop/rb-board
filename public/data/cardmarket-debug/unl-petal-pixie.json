@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Petal-Pixie?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a3efe875945f-SJC",
+      "cf-ray": "a6883ca629bfe581-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:31:53 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:23:24 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=8vvZrmpMF6wJwz3jKnRD4gK65KRP7m4mjIzazettSXk-1795357913.5916548-1.0.1.1-uESzN9CJNqPngpEraU6hak7ngAqM3PLJ8JCOn1rm06LCt2WYQKpytf1KpL9VDXMQKFdlQB1BTmujdyvGuXyqVf0e5BPbSmMKhoyP3oFeiN1hgfqwowEfqayWmmh2br7w; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:01:53 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=okyNkfl7_2htZ4ge5pLekxttbYKg11oj4QmbhRgISHA-1797031404.5099206-1.0.1.1-_8N1GIXd5EAc6DoK9BVGTNs8r9OG._NFQ4iI9tOCLD1gVr5pwVtl8soPFV48hOTdj0omM84ioYZtPBxRoh_01bgMozUfC0oJoUdQ7P13QSem6UvPgikwwRO4.jgC_6LT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:53:24 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

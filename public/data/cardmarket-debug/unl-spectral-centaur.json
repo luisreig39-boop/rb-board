@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Spectral-Centaur?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a31e8b50b8e7-SJC",
+      "cf-ray": "a6883be15cce74e2-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:31:20 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:22:53 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=t8WNCNTwiK2eMkyhkBHNJgu4uA13LLcFkCVkYvnVWYU-1795357880.0879264-1.0.1.1-pkga9e9HR6v868nSJU928JTMiK2U2hwvuIZetdHYtZwe.XcScfZV8HImZQDJ9cEc6DFqJp0yzqrcwC_yOs.GB1PTQ8IXEzFEFiHIt88daPzmHbRYdCIS.Ei8QMlPEiJM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:01:20 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=tjX7qlNTFT753_5xozLjJMIIQ30cEJOyjOLyV6s3gOQ-1797031373.020184-1.0.1.1-JHOHURF.9JlbQdSskcVGHFBcaaGzKKs4edOZ4xO08JgB38FRcaXAgtpSQHw1kHwbYJagZ9rvT7FQG8EFRkeAUcJAccB2zT1ydj.lWt0_R4Biw18QDsa4QfMl9GdxFIWD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:52:53 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

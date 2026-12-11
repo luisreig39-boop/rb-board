@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Soul-Shepherd?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a407cab7945f-SJC",
+      "cf-ray": "a6883cbe2bd2e581-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:31:57 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:23:28 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=oSltwcQ5ChEBW6DwPTYqOztTyEN5rdGPl25N3NE1p8M-1795357917.402848-1.0.1.1-xq_nj.82WsSc5bTsIbOP4oBNQKZ7Op5K6JAFmN1Fxn0NhNaEOA6RCb3VsXB7foD4281GRGz6_MaRmOdryUa80jKBF7iXoiCuQyahJX3KTxhpRkiDtkmjEEHwyM5pIbVg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:01:57 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=aokq82kGM9tlsp.Cr7F4bauhc70qlm0WK1jKiuGM1YU-1797031408.346273-1.0.1.1-Ew3HW71EqyD9YMSGKqYvdh.ykbGXkgYPfDCtzqzdHHnLGsoAu5mgkBq55xJs91A1U2npzjs.wqqAl42fgD728prXI8UPo9k3d4aJZoP2.Jb7wOZdk21rUMAPPSVUz_7x; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:53:28 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

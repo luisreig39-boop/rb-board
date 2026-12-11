@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Master-Yi-Unstoppable?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a22fa9ddb8e7-SJC",
+      "cf-ray": "a6883af41c2b5fa6-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:30:41 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:22:15 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=8,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=pwBTLGxtouRMTJ2IKKWsFP1NyFz77UQLWN8a0NqAtOQ-1795357841.8668973-1.0.1.1-8RP_ShNS1EN.Eg2YAXU9pIP1NbdSWig67RRyD8TFlUPWmsuDpdKnaUwvp9Y8g2p.s1FuYO.DpawHag4yxAOQjXct.qqlyJHjgSl.qCYl5IHySjA6kae5vGlhFqn.3lv_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:00:41 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=RHE8PeomJaKlZVKyvwEPnnuOQDjyjNDnpS7dE3iRDl0-1797031335.0601578-1.0.1.1-5LygGy2YSIDMwLCgSdGK3hQXF5Ys_Jll991ftkLGtXvA9f3gBPXbiV_U5TdpI8UJjdt3V1_wlSmCzl.cW8NsQhPDlA2mo89flLzqjeZVSIdOU6PXUrKIkyjxNcwMi7vH; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:52:15 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

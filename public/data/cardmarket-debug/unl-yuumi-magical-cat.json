@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Yuumi-Magical-Cat?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a1e2eace945f-SJC",
+      "cf-ray": "a6883aa4c80a745b-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:30:29 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:22:02 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=K2FPOR5ftq4a2LM7EgmLdEMi1VL78iwOOr0BVTkQVt0-1795357829.5847073-1.0.1.1-ikcl7l9MQS8h6uCbYt3VdHHy0bP4rBppkxkiUSlIl7rRc8Z7EYjswaSvmhNGWX8uCvMaUcTZ9QJ7sgM3cwdUbiVFPR3zG0fIn1cSzTwsUgE3NDZTaDqefEelgwcKAy3_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:00:29 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ArApFf84JiRxUwjBGxFXoRZoP9B_MOQgowo0sLTenJA-1797031322.3667047-1.0.1.1-gBYl9HacowoEtAVeKLjtsEcnyq4Nm1V3BfDGafp0l7Um4Ed6WbILSWtdEU_xi5nX89y6H5thSbGaa5rVu_yIYcWtvlJD53W3kQnO_bC_KzvzoAh9YZqpTivf8cCcVbDy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:52:02 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

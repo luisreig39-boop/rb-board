@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Frigid-Jewel?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a3b96a69d005-SJC",
+      "cf-ray": "a6883c75a90e9c61-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:31:44 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:23:16 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=eXKKI4I2FPUBbIOtXkdP8L0KbMmT8NfspUT_De7vNPU-1795357904.8656924-1.0.1.1-vqYYXBrjglkx7BT.eFGL9sbwO4miDqF7pj89wyhKOZsxVpzsGjNoly01TkuwpcAk5aBzqLz2JaHkj2uheB2DYiAUVPV5XtYP4pTmWe.LQ4J6c1eEg0hy.laSXypp.s6D; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:01:44 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=eUjVRiXq8gTffo1tgjFfNFuCRZhED6B52rcthCEve0k-1797031396.7495263-1.0.1.1-B2e6m4qQ7NBrgo_OW89T.oJkokEkufJ7ccw0Whv5g33aXscnn5CMHXilSeKu5_Yy7NOSrAHcSxWWAs06GWWgYSjieNQAwAmgXPSiSe.p95oJoVTgzgl0vq0oVWXfz.Nu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:53:16 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

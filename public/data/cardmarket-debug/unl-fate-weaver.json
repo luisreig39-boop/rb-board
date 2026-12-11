@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Fate-Weaver?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a2b5bddeb8e7-SJC",
+      "cf-ray": "a6883b7a2ec582aa-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:31:03 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:22:36 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=eNDsPJBreJmW81HcN95eUzOuN4okjA71zfwKVRC_IT4-1795357863.317236-1.0.1.1-Rw.24Co7XvFbxz8qzNJs4uwuPkmhGPgnZfq7WrRkrDTMYaUkpgNxwdcRNfYNCdV0WFP8nF_b0TTAb6fZ7wqohmZsyOIlAriQMpFPxi3dkK9jB2SgruFNAcX30_dpeEWj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:01:03 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=0dVKhkXBjSZ12Xb9CIoWRKh6hljr85kjl2A4HrjMkVM-1797031356.507884-1.0.1.1-dQsnBeJ7ORJkU5efkghTht_314GGHfwa6E8vlF5S9tg70BZts9WrlPjjSk3_AgMdkmWNpEP5Z1wjNNqR9o.xHqKZZ4F_zE01VDzGC71BXLAjgn2jzHCh5UWCPc9daSHh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:52:36 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

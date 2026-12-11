@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Tricksy-Tentacles?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a1b3088bb8e7-SJC",
+      "cf-ray": "a6883a6e6f9c5fa6-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:30:21 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:21:53 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=iaFFzOiZMZuveZcaenRhmIqYkmcW5G.ESyRbPPqU1.Q-1795357821.9247508-1.0.1.1-IkH83JOI300gGw23noxdytXRApVHtnqwyWy0vaKBE4ikfmyuVE4m6qd6CHbubrs.79LcQpIqlHHd5jF6Qmt5E0FqyQbC6OOWpRdPU0xavgxhpnHvj0TcWIFQE1dvLSCX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:00:21 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=sAr..f8VxFBO8D1PnQSXNyX20V09QIvK8kta9xBiK_U-1797031313.6694725-1.0.1.1-HdGfZLbHc1kxD4KCA0NKZDBSghBolol_MUzU0hnjtmnlqKSGoSDFDPq_f3s9vf8MlW7B65JCbkqF3E5tv3QYfoYUgi7M1DPBuDPH60y9Bdp3E5tg6LQMK_LOY66fkAy9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:51:53 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

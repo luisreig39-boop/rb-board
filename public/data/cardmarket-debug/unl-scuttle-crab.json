@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Scuttle-Crab?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a1971e0a354e-SJC",
+      "cf-ray": "a6883a561ccb5fa6-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:30:17 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:21:49 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=v6LoXOwhWkCwRv2sclaAs_NbrjtmxAwBWMnpPgJPpfY-1795357817.4580288-1.0.1.1-dbvtZ3VVU60Vwmi41qJLQK0eY.wLU77YZr8.7UGAgbQYF2gynztLjamyoVTSOvEQyKqDhqofmmvgNMl5_5H.2BJM5mIFOC8vfg6up.gEiHmQDsFn3m7gy6_ABKPRingg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:00:17 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=ThI1yq24fOFfilxnFbeurfZ5kpr3oLPUSqddVjnEtx4-1797031309.7791996-1.0.1.1-vvGbOIP80TxNQN4oZd.QbfpBaUcstDT5nPEbotFTXtDyUW4V9awvM0dDdFH_oumOVP.Zl2NSVU2.cf9fd2MVAm5hIvtMyw3gA8F6DlUhFMPz2BdUnc5YVj9XS6SPCNo_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:51:49 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

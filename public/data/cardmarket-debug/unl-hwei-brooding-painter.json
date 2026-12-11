@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Hwei-Brooding-Painter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a45228af354e-SJC",
+      "cf-ray": "a6883d088b35e581-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:32:09 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:23:40 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Uod3WZDtTJgSi46JY5eTeVSvu8pVwe3s.UeHmIGDa8s-1795357929.301474-1.0.1.1-6VMHP6TrEIZ8S94BlKXCVPkYhotUNPc5ib7dexUEivEXIP9Gri3dDhvE32HludbKRwEGsoJ8aoxY01sebWIK_80iMn.frQ_Zx5czype.XOc4R4Op54pDMlPe3RctdvS6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:02:09 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=CGs1yIMe3nJxQ3B6zPJGjxVYRDq6C7yzU1focX5Csbo-1797031420.2420547-1.0.1.1-vIizXoVoNFtiVZJ4HDyafqsUDbxP2e7MEnPr4MQTXAO4vAYGDexp_DAgYEbFWSN.9GylEMZKaijl0dv8XdmFjJ8FZ8spl_kSFXWdiKzZMOlyZjfCPsiZkUqXyqhM_cN6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:53:40 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

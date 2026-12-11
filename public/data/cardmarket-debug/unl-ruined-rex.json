@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Ruined-Rex?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a30418aa1643-SJC",
+      "cf-ray": "a6883bc64f2a9c61-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:31:15 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:22:48 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=c6uUTg3zTQjruA_AVTfWjQARsvxdSl7zToAqTWzjqZc-1795357875.8610947-1.0.1.1-tygjIort1idxV9NQ9OoalQXN3AfsVSJAiNZNDWzoVtfyRF6_xZjnlSkHE05fvwBiJeSAcwz0qe4ot.aMa17FdmsM5KV2EJ8eRvOt.vSQPB7TzsL871wlYcRbearXU36N; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:01:15 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=8,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=d8v4PQbXIZEW8Zbk8Dbnoxx9eYjSRAz6mr_xb32PgcI-1797031368.687804-1.0.1.1-VQkN9qjF7h5Xb73GT.A6zNsFNceBQ9xGATpRTBbMAWcoCZy0UABNKIoKq9oHukZSFxdY4llTbQ75kn1niXBsiKTh0yQ80tDZ.Mr5a9_UfJijx1Bz9P3lgWqJfQQ1UF_J; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:52:48 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

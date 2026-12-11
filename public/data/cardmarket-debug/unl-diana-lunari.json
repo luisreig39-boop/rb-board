@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Diana-Lunari?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a43ab8bb354e-SJC",
+      "cf-ray": "a6883cf0099fe581-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:32:05 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:23:36 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=FLtpCCynXano7ahfKl8_FSOpvkIHUq89pxEJdBiVT.Y-1795357925.5534549-1.0.1.1-FYke.oAqLAm6CY0Uf3bR3pzqkz4jXjGbcVGtq1KWxIuIvJkaKTLgnntzrPyo2eyTCQtNvKEuxyfrgDOxQn9jMtjR4Bl.oG1KfTemouFJwjR0GBzt0OPuFrsjJwjB3DUT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:02:05 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=qu7O8GajXp78Z9.r0Pfk5uPPr.5O4o9nEC8ii8OHcZM-1797031416.3243923-1.0.1.1-zqzVVwNGr5A1rJfACCvsKdTsfiRTKxHYn7NXC0v1EP9vnG5akXjNKOZDD5FEVwccW7pjN4OqnFIreg3liIWutbJ3VdTladGYk1gNd9_XNNZNtWuv6ePSi01qyv8Q4vLC; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:53:36 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

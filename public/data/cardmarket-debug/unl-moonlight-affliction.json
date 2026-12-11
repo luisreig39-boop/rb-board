@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Moonlight-Affliction?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a2e83c1f945f-SJC",
+      "cf-ray": "a6883baa0e1582aa-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:31:11 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:22:44 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Lah4YtdRuQ0vTmzuyiKAZJbGJT4lBcZB9HJNDWJIo_o-1795357871.401714-1.0.1.1-Hor_zy9j7v0RYt18vk.KE2oo6WqmwEMR41VTXNd73vXlyOw87_rB4injdmj_6YdnoW39OkidwaZ6XIz_OXZOjXx81V39dAvqn8yd4wpR34vSIyWM0ar.9hSHn6VT7lYP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:01:11 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=TevmHe9iTKLLpLYVAGJRXjKg1Hf8qDPAI.RZarGEbDk-1797031364.171983-1.0.1.1-LTn19qbLMLENv26zQr2o9hqIH6lzt2iTEW_EQegln0qAdjJZMAw5u3S1fu7ijhW1v.nFqvk7LK0.zrfm6Y70cgxoGc.Ku7ANHq8j6rcvmPAQdkyILvJTIaGugrSJok1L; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:52:44 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

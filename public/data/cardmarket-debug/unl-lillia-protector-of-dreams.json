@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Lillia-Protector-of-Dreams?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a2156a221643-SJC",
+      "cf-ray": "a6883ad9dff27c35-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:30:37 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:22:10 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=D5VzMMnXrnzEBLEMXRdIBK4FDoOULF_7wCqtAUYpr9g-1795357837.6618528-1.0.1.1-PV3rryWmUrlfrJ9yQxV0hsvHbbNxDAajzqXCdovvOZZzXrOrOb2VTpglLGsyUKuSAxyYqqb..bY8fDwj6n44QKnrb2VECAO2YeT_4n.0Oee_U7H9eae5799vES6c0_oz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:00:37 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=GsWxAvilLOHYiZRE6kZW5LtgDMpetZjeUgmY3S0uCv0-1797031330.8613353-1.0.1.1-KWwPa3CqO5Jp1MprmoxIe3fIJq4CsctLXd_QSqL69TfLwSxNLslENKQhz_Lznb2WjQ7OjzpciWc6D.Ud7LySUNEzl0KdngfNliIxEuTRYUJFGsOtVquZ49h3pi4PKKAc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:52:10 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Gustwalker?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a3d51c26354e-SJC",
+      "cf-ray": "a6883c8f5bdae581-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:31:49 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:23:20 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=8mOG2v01Fs_fptDw5ww4Tq0hYnzyuCX6lmPp2v5GVzY-1795357909.2927814-1.0.1.1-Yv1CZfcl3E326uMXy71RUpJ5lH9AYY6_SyOAquxT_CibmJwH4cCYRcNk0npemr2sRsb6sDplSqGOTEjPLifv5PTqgMWA9nXLinzSFbL.IH83_lEgnODetvc8yinIUV2L; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:01:49 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=WSwkT1Zw3ohXvsiC8rt1ulbY_IHANewa2hM110rmuu8-1797031400.8611434-1.0.1.1-netK.wUpkuQQr18FSbU2yAi32P4ypYou26wlI3Tkm.Z7INVpgbiNZVsMbITTB2qPU.yeaBbWkrUsYg_m7f_qVEIxN7RU55IYsV8cw5XRRhDiW5G8pFz4ha3PJSa9fIkD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:53:20 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

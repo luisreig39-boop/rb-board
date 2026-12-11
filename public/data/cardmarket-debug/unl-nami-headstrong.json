@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Nami-Headstrong?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a17adef2945f-SJC",
+      "cf-ray": "a6883a3a888a7c35-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:30:12 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:21:45 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=lUOKij930ZwOKVmw0vgamIy8PUXLovTTfRxXKo.Fn_k-1795357812.940553-1.0.1.1-wj5jIw_bfOl42y0Et7eNDjuouJ708r6wYYh_PVcPGkkt0YU1KBHqeTNlx.gLoRxOgu8FxGaCr00j1OfUPxo4tJvey1_ztTnstIms.iCW83aw2cSE8nZREHITkhYFF5iI; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:00:12 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=KzdIWr9yN3ioAy.WNW67rx4r6hRu7fyYpU_5C8iqakM-1797031305.372367-1.0.1.1-nlP.oyZPXxOBwFa_XuMTKHGMPgSmHCH8NCc6UJZ1LZkqUkpjcJrdovltFNXzF3EpHcYi97gzrUfdhd4YvlbtcU4CMvWK2ngCp6xiyBQCIJdX_mP3zxayH..KmsWjOGvl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:51:45 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Iascylla?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5e8a1455f4d1643-SJC",
+      "cf-ray": "a6883a072b025fa6-IAD",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Sun, 22 Nov 2026 14:30:04 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Fri, 11 Dec 2026 23:21:37 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=YzUH1wXPO13IkczUIC9xE7rD7GRKUL5_T.vl8T0QUrY-1795357804.377603-1.0.1.1-kHbeXXSBqDEyJroG0fMHRAjpV9rD_hDFtTmrmXL4AoV2zqUSFoRwr6G6c8P_nOQsdnIaTn1v.urQYDTw4EhHsZDcFCSx8kG3CAivzVJgwZeHJ7K7mLH8Zc.fOH5tDD5J; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 22 Nov 2026 15:00:04 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=yXwyFo8E6.gnYQMLyvcR_kfZD2KMzxffkuDvdmxcvrI-1797031297.1475637-1.0.1.1-KR8EIGkkzMzLm5ENXq69Hn5T60zNhFZeiqXYd0SUPZHmWsDRmW31z4ymZe0UPkQPAr7J2nu8CFKVI2ye0VgrxZ0gQd4zMQPrd.11oqiwIWBPQSLmh5QTOssn0h.IPh2_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Fri, 11 Dec 2026 23:51:37 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
