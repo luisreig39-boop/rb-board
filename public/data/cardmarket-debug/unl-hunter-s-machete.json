@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Hunters-Machete?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f212192a0dff3c-LAX",
+      "cf-ray": "a690053e2acdf96f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 17:59:57 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:03:41 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=Z5X0EKz37PfG8gdF9_i1nlsuDCxeRr8p3JAw89xw1fY-1795456797.6282873-1.0.1.1-86GcZ_Kmc0nH6MAPPV_pKaadMNYUSE9QV8yPQQ9ZOe_Cjv9V7CNO4eEQA2pzICj.GiUSYQW4i0KX_XxUfUu7sGKmOch6lvg2zyHc.GaBp5zIYU2Z42XdsUBHA_YIYgbP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:29:57 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=EtAhTvfVU9FMDrXqHnKYasMy7PDWblZqnY_T_8C20F4-1797113021.1498086-1.0.1.1-cpV1aS0OQ5dImDv3_SJ3MymnU1qAZ6.ZbNZE6ZXRF60zu5gj3bnw6s4AnOxJ1T9kpPPPaLJz.mrqBkROAM4vQQ97YS3_FWWcc339tLupGrZC6o_kzg8J8TP8HVUg.Wn9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:33:41 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

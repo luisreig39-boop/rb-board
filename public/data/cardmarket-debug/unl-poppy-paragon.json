@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Poppy-Paragon?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f214103ebf481d-LAX",
+      "cf-ray": "a6900733b9802832-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:18 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:05:01 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=.RTin3Jmnz_I_LaAU9NVO2wp5OQQmxEMbf3X2SSN8I0-1795456878.1181588-1.0.1.1-UmMGr89U4oHD9R9sLjJ26mBdqCBjaengypC8FbmmrbWoOw1ZfbyJMJn1P0i6uuxEYtEpvMbDWk3AbD_GUMpRpWaQ77.gEMltMsGVY9gbTrul7Jxm7gafVJuwroT_AjWQ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:18 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=8,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=Fhzl7hAL.piqRvI.ljGVLYNNfX_sqQgTMgBMxM64Crg-1797113101.3956816-1.0.1.1-ER3ZHFqufzSGvT93nJlw7raSyQErCEEPEqzp8.wnLY2RpTTN9akdYFGkRobWyKHobgfPmMUiV.m.jv2W_Fqmp9u596A9Vuwcfl6xySfWs5KXbc7OVyKIIL94c5xnIUHm; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:35:01 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Arachnoid-Horror?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f214270e5f481d-LAX",
+      "cf-ray": "a690074a9b1e2832-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:21 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:05:05 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=tbbFPm9GjzPO9gIFV1ADoiCnTc6EwTnPWGpOFmLqL0w-1795456881.7696006-1.0.1.1-lGr4tLA2c8HEUQ76AycAYKBpxbmU0SB5WGRU6NQbkP1o4J7dufZkaDv8jCgBE70Uko9A8R495Ae8YaEXK2ZHwsv6qSfZ7i6HicJFuvv4oT5QJuk_cjc3oFC9epWHkVNb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:21 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=3FvL2GLwSZ3aZAzN21NvfvPe25DK7fEp9IVah4jXs7c-1797113105.0538638-1.0.1.1-q0Yl32HJeEHQg7.tRGA9Y_yvGapilvzUs9Hw2TtboXEg0oCUQ6_soCirnSbSldMNqtd40UCMcSNx4PpIusaipIDEgJ1rWirLZoYMWfz7IeSToUQzPRzkXqHGmFkyW.vW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:35:05 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

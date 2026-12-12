@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/LeBlanc-Everywhere-At-Once?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f211825a9cf6b1-LAX",
+      "cf-ray": "a69004a3c9212db6-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 17:59:33 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:03:16 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=WJW1vUWtE1aaUM909vBwpVIZEh5Sx5wnP.Om4SFwVKM-1795456773.4930596-1.0.1.1-jp6Rx.Tk99sEsLX60CrYZXtHkvZlgd3qxIKeVvCqnjzuWhBSJd578kb9ktdjcuuPdGMeygBvbKRFHRPQFCu9nXKUE61TlX64KgdwN_W9opmHdRHZ3V99788QlSYvQ82N; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:29:33 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ZkmWEIVkg.Jvf8RBfD_aWoXU8DeCV5N.e.Kpk2cABVs-1797112996.4425983-1.0.1.1-3a0Z0MmJW45nTBAQn9DxRzMWu3pkLLac2lgPxsacblHShzd.SvcJo0LeKinJd5zySCskJF9TGDFjpgvDT8EcXnYlhVN84GkHACQTUrcyaGun6Gya89fHtga5Iqp.CNUJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:33:16 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

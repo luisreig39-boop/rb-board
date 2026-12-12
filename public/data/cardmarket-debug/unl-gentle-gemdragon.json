@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Gentle-Gemdragon?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f212e21b64481d-LAX",
+      "cf-ray": "a69006060f2c3222-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:00:29 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:04:13 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=POTy4xB2JGZXrUGBbUnyKqUmVyqna8NB0GndMj0E.CA-1795456829.781554-1.0.1.1-faxRvqqbRujQmbsjZYjgHCAxU6F61c_MNJFvVYXgWGq.KLvXAUpjwsX9.x_wgaRt16xokdJOjUIrdaHJoXWaXEn1E2hKKebvYFjfo.FhTp9DBXr.7w93YwJPWSqW4zuj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:30:29 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=XWwP.Rai9zEgvm5uU8zzcXWZh4VNmnVANN8VpqYowp4-1797113053.1279075-1.0.1.1-Ar3k5g2Gp88.YD1xdF4jaYLRy9L9alMvYTxz9yYH9oUavUiejTcHJ9jBXSDhIDOs4Nn90Tf08ZDSWjPzaW.GoFum.RF9pLGU1WVCOVuk.36xCVVRnxV7XlLsMtsYKkDs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:34:13 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

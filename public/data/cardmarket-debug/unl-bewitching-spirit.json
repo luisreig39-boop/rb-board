@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Bewitching-Spirit?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f214871ea5481d-LAX",
+      "cf-ray": "a69007b31c093222-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:37 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:05:21 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=p9ALC7i67KkVxDgd8_rpyjrmFzqF7GZIhR25f973Cy8-1795456897.14066-1.0.1.1-85J9Rs6pTodd1DLFDPoKuF0rkXCr2Gn2plS1_cILt2EoQO4wMQebxOxJ7NDmLvcTa7ZsQ6K3lYNg8xaYAxcanSEi8x3TpPXDlJSn7D3dTwKv_7YY336csFG9X18QaID8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:37 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=zEBejVfuKJtWiWtwQtjSiLICqjpwcJiddCwGpDdj.fY-1797113121.7817998-1.0.1.1-IAN8n2KHpYzC5AUvg0iN2UNm1Gnn_gXk4IIBCLOkTKVQ7Z_3Xg0TeGLLYaQPlIjNPtAoYBYxFck1POlQB4FHV8qprvyGWkvIRL5MHbDy80ssXAL26h3D1lt9FvTu7eZP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:35:21 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

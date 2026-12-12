@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Elder-Dragon?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f2143eacbd481d-LAX",
+      "cf-ray": "a69007637e482832-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:25 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:05:09 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=mrzgYnS5qHu8OTtImmu2gvJyMJKgsqNoLGlnSmp_Kk0-1795456885.5480597-1.0.1.1-zbBTM7DqhE5S1P60REIHqzw5sJT3bq_uWHSIYEfqhx2Tan91KsYK8b.XzxDUqUi0G6hdoCqLgTEXntsCuTmIPXzPem1BXFDlhvtTLG_XFiuHlM.CSV_nydueieK1Av6a; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:25 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=8,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=xchj5ZVcZEsKUaG7VXefwIdwJSegQLzgGKyJdHLTGLU-1797113109.037566-1.0.1.1-3RQPENcOU9aywy3F9jK26ubw1DBNHmmo3hThF7QY.pG6f23JhiaV.t2Idgiei3uscuQZgGfuzyvO71YoM49xSGwinMm6d8nav4M5YmJnbS_XD6cOk0IGvUvetkEIm6GF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:35:09 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

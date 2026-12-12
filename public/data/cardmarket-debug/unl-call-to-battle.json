@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Call-to-Battle?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f212963884f6b1-LAX",
+      "cf-ray": "a69005baeb15f96f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:00:17 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:04:01 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=zUZIpoE25MVNpwm0igX24QgQb8xN8cT6oy_4nNhefIM-1795456817.6380367-1.0.1.1-9BuEtfQjvrDzK8zzdfnoyzt.jM5oyWneeJykPlcKWQdnyG6rbiCr.9g02jcjb.M8_5u5n3Ai54EZsuPdFEK67JgnIbR7LDCsC.YEIzvHZUWCdKdk4CZ01MOUpHScf3Hp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:30:17 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=huvbAh0l6EoJUVJsz3iXHPj1fUNQjO_sGDLGQ4jm868-1797113041.1030731-1.0.1.1-Zkhbqz.vCISXKAU.Q6ezHnmdVqABJXb6P_iJCZyK2hjCVDUot.iZ7FMcl2KXgq5ZMbd37Lv8gbfFofMJ93S_ydP9cRrzVcIVkG81PHa1ZRQZPlYYDW7NMKqfvThZquK2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:34:01 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

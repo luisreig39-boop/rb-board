@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Master-Yi-Tempered?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f213c5786aaa5e-LAX",
+      "cf-ray": "a69006e349313222-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:06 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:04:48 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=GOjWHz3XC10oner2Jgo.ld_Bkl4MrS1mc9t2RHl7NE8-1795456866.158016-1.0.1.1-jEk4U.7U_tY3g_xTmvE9qf7_R95MCvQ_gV1yKqc8rwSVoovF.1ZjIxTnmjwluhJfmS3NdiUOKzUSFEOX_NHEM45xa5qM_mVo1G4jaFpUEBy4iFPlN92Yptw0TiLgeN2o; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:06 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=LDsSHshRHqahnCAzfgfi80rJPJpItKPUrwPXU1yf0UE-1797113088.523738-1.0.1.1-IfARLfDMfZvjlfXtUMyTH3t1BIlfJLFd2zHY70fBLuCD0eEsB14qkv8c4coTw87QUUXOKg.9wFzEN.S5fULkAj_Jz72eFc_CRSAK6wqIGwpka0JcYg04bkCwsdOy5agu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:34:48 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

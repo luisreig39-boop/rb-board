@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Nidalee-Cat-Form?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f213dcaf30aa5e-LAX",
+      "cf-ray": "a69006fdafc4ebe9-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:09 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:04:52 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=pZvuljfftka08eWeYD_D5d6QTDnxE1x8U0HTCh.yMQI-1795456869.8728125-1.0.1.1-VhyAdBfWSMnTx9AqYmf_R2cTDTkzojoxdvO4ZS0ln_cAclkpZke41xKme71Dppp8Lr2sLYmqqIqEPKa9rEnWGlGc2QylcE_R6zWcYqu7OwHxg.prM6Dyv4aPu6g1_OSU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:09 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=irstwTldETLDlG1aN6dHkyw98vuywTpKU_dQwr8cvS4-1797113092.7465143-1.0.1.1-7K6llwyQpwG5ndkXZCp0pJ7kBEMX44dTCl5m2HsFPkqfnM0K6z1RDSWOXhCXoh2BZihPsd9vHiVDkVrh4qzJmind6XFc89AwZoWvylCto8P8.uEa5Xu27MBKc0jS1Oms; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:34:52 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

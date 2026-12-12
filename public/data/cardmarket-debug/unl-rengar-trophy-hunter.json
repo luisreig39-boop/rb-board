@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Rengar-Trophy-Hunter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f2146e2a3a481d-LAX",
+      "cf-ray": "a69007973e172db6-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:33 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:05:17 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=QOsPXcaGeCl0bm5eML.ILPysZTUULDlexEejqImcznA-1795456893.1488016-1.0.1.1-wV0eGNb5dxKoSwePi3KRXOHT5WM7lHROarivTFKIRo3RYXhkTZEsDXv_GuTEp4plUB3UBb0fCpNpPq0SbMkK1vWOxTYltZpvSWULPkqKv7kTaTo85Ut9WBnHYi0_0wzt; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:33 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=m5E0pZrtKygQSXtANo0DiZFQmciiRIVx2xELqfOthT4-1797113117.3131464-1.0.1.1-L.SuOzYFeZaHOMosQgh7ioBFAeWv7dEEcNN2TW7HRJx0GOoAZX__BjlNxzuyuLh2JLtrKW3_itz8N5H78x10Ee1nO1HmNBwL6NxUfD2SMmJJ9gMEqRfPV0O5JSKj1rk5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:35:17 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

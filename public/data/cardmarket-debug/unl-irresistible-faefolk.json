@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Irresistible-Faefolk?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f213ae180faa5e-LAX",
+      "cf-ray": "a69006c7ff91f96f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:02 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:04:44 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=cZoHunE5EVSuKTLRMJ5R7MDmUaabyJO..Xuof4WoBGs-1795456862.4150014-1.0.1.1-IPXqsxjUmH_iwww6cIqhXg.z54G2FrH_wadGdmAJHaKLb0KJQrO4S5fXC4dqFebCFVA4lFHJBUrLbXGvM9QvhT4ucePBZKuT5lpfAu680xv8VMcyi.KUCUrrt45LLM2A; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:02 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ulwj4ghlz5eqCyKtWGJ42OTM5Q9k0PST29ZPU7KMWTw-1797113084.152062-1.0.1.1-YOkbS3vSaFCUUvCgwocHAvOWc6miK35a5jiBYYiSlY9X1a9cgmZejOcetRIQVEBb5JANYf5dvOKMZSgvHdM..wSmeb3.yUwy_Tw7nLGbGHLnm7_JPWf3So2GtCU6..W6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:34:44 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

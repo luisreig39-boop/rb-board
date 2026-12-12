@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Clash-of-Giants?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f21379fe1bf6b1-LAX",
+      "cf-ray": "a69006970c03f96f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:00:54 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:04:36 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
       "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=RygcrZZbkFXJRYvXMNyza0t9oyk.Jl2uE2s9frZpYko-1795456854.0812562-1.0.1.1-S4p8TkteupT_faVlx4Igraz96g4PEL2ItZgJKiymBLX6hkUQx1gQ_.JAJLWPd2v1Grwpl8OWj4Nb04VG_hmNd7aCkatgasJjQaGwtQPgiSkBY3DGqLgvjlOHloyyseb1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:30:54 GMT",
-      "transfer-encoding": "chunked",
+      "set-cookie": "__cf_bm=mnrxyVeEREFtX5XJVeXqUBPRYKxvD.pXvu.99vY_zhk-1797113076.3278205-1.0.1.1-7iC0uAZ7KDmxyY6RjHLXIt32iTGjPzw2d64.18AfJglmyDzYlfimxuqnQ5zABSBcdVp5pd2TXA9eiIhHUodcl0XrT2Rnnq5Ves5dqyw0RMQIBV4cQKNwQrUO2ZMCbQB6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:34:36 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

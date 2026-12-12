@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Lunar-Boon?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f214f17fcf481d-LAX",
+      "cf-ray": "a690081889e51ed2-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:54 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:05:38 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=h9UYBmRPiNycB2WEnmUw53r1dJ4TynYMtlPcZ3vunOc-1795456914.155307-1.0.1.1-WfAxX_5tXUgxEb9gvlNfSVdczcYhIJmTdzBh2xjZjFBU0_wvKvY6zDfejAfUZ49751LFZW3fCZJ1aqERM.lCBCeSNsLzxB5R0jFQj9uCOW.RBcM9Jd_WZcXipoagNZhc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:54 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=2ddb3qQEK8suuDHHutCkL3BmckRBtCZKh9IHAUv6_sU-1797113138.006148-1.0.1.1-ncx_g8MfxkX6BqPosNHFxfl7mmXgS8ojRl7nI_Wj1iyPN5btfTqPE9cLuqhiYC9qth5jSUieaS_gE.BWrK.voLj8TVke8uW83EiN.A8svEJzEj6TDAnOXJgTmgOE4Ltb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:35:38 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Wily-Newtfish?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f213469918284e-LAX",
+      "cf-ray": "a6900668388bf96f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:00:45 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:04:28 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=GLzYQw4lwTruh9.VnWe5Jee2.Wr_IscKA2QyGKimj6s-1795456845.8623655-1.0.1.1-Yma5j0zGMkaqyXRUuB46YAykW2fjJ0iVbsbiI7KiUVgG0EClaEVSHIUYm4EZAc42wyEY6DCYaJtfNoVeQQA2wUmL7ONiPLpNZlAUor38XPbWvU0.b5zS3dLb1LNT2Sv_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:30:45 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=PkWMNzCMMnSYG6AZOKn29b3dMGrD08SSU1K259iD1CI-1797113068.841648-1.0.1.1-P_qskYKkpgvpj_ISFMMeeWVb9B6bE4N6dM.3pVl4m9VksPvUNQ8xBctGT.v8c6uKGdhX9NGSuziDlTSSn8Y7M3XZrnO94HeqxJ0qX9NpayCkdbuHzICr25XMeDPR.3BL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:34:28 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/KhaZix-Evolving-Hunter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f214574dd8481d-LAX",
+      "cf-ray": "a690077ede4f2db6-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:29 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:05:13 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=VofSwkiLNG2UEnZUZ3pFRBZ2jejdLxDt2xFoPiIHI1w-1795456889.4834678-1.0.1.1-cS2EuxQGM5a6pTRxVvdd3s60Vo73TLtP4XzHvSadQOBCww.qMhvbNbZ0TvQFa_eDhKQWnglTKhNydYX_291pAlq_VoHnaF8ijuMMqmqgmy2fg9hZU3LuLIL.PR4r51Jm; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:29 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=s6gaAeyTp4gWrw0URO.0P5BvQZJAu71IP0ezkDiS9NA-1797113113.417813-1.0.1.1-gyVs8bd6K3KUF4MWRpFyqBJYM5QysWlzpd9Yrz4RzJQWHeLRBfTf2.55iigSNeMw_MrulgCtS8JBndFdaa.CrzWKOjmmJwrkVeqKKP43Y3n6I.8zwJp_elHGSf7SxnZO; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:35:13 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

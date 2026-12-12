@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Evershade-Stalker?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f214be487c284e-LAX",
+      "cf-ray": "a69007e3ed2accf8-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:45 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:05:29 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=01FOe7MO3aCwJzveOlxAqSOQAyO3HTrsis5lbI7YIZ0-1795456905.9712-1.0.1.1-aYPRRLW6ScptScBmGxvlQG9DbaXb.LMxvg3yBea2oZSdHWh.8j3DyTkakdg0VfHLRZ1MBSi.YmHJtKXGdN1ryshMbXgtI2mxeCO.P171NuwH8FYd8eW12kG8T1G3M03M; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:45 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=dLKtvGTQqJIs._wAe11QE28n3xz6Y86vf4L7hzBC4Kg-1797113129.583062-1.0.1.1-CnudmDm6cNF2Y7ldcjWXarM35DCw36bjvAFVfcajd5VeEjpefXaZYMse3y1AEBkvIl0qTdqGub9Fe_Kh5dsFogzdasrnDgVZY4e3ENrCL.XnoMDuLFbehj.VKMTvvF9M; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:35:29 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

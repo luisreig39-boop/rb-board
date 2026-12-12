@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Blood-Rose?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f2135d9cbf284e-LAX",
+      "cf-ray": "a690067faed9f96f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:00:49 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:04:32 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=AF2VhXeXFWWDQHS0LFJXaQS6LedKrM4A0_1zlgXm..A-1795456849.5447161-1.0.1.1-3Gy6vGvG40KJj6hYCev_AiOf2YPBvVliNtSzin.oVpGRBDy.8SSM6BE8.GoZNPm51aniYt9kKmVxq_bceOzxIBmeweN4I9kH65mttqniVFKZblcairJUaCtHF8.6s83q; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:30:49 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=7,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=u0seHX3gLmqQU_7W7aj.0E8DT.XU5HX5tkGQ.4xj8jk-1797113072.5850656-1.0.1.1-0fYz57psIxmeSS42twNLzRU2aQVvxBB3TMAE1.qkUVH8wgf5amdbC1qpFPtAfhkaH_5Cssd6.dIeSMLfK.nqOHi.yG6MamHbPAM_Lo7CEH1iqo8hxsYG1K4wMOlfX.0H; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:34:32 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Gemhand-Hunter?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f211e75c06481d-LAX",
+      "cf-ray": "a690050c3f9fc67f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 17:59:49 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:03:33 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=IWgt0ExXwjVRHTMctq5lj1zOtJceaV_jRSY.FvdQ0zA-1795456789.658516-1.0.1.1-o7rvosJdbuUrAqZJUBedkUyumIe2FADitWQRQcKklO95THBnWdJemHctSnidKojtNsa7FZSdvX84T5gIIfQ1LKpO9I67WIoeUstHJJPTgG0cyJmqItQs0tKKiDRFi1zT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:29:49 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=6,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=hjKXXSqz3ZhKPImLGkjjFQ_KiZowe1elaghdSHFQS3c-1797113013.1611252-1.0.1.1-G9.6vUTO_6FCoWNeoMp5TziIX6LRgqT6wh6DgfFxSk9_OWvwbn5XIYHiEG_vH0gV7lO_2URulDb1hXYCBw4rfE7zAV1CbOZ5Mp9LsvBmRO5BGNCBIyyeZ7u0hpCmnJog; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:33:33 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

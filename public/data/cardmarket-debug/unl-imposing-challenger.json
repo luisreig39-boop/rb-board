@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Imposing-Challenger?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f212f89884481d-LAX",
+      "cf-ray": "a690061d5a4c3222-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:00:33 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:04:16 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=LrIqF9luHi3_V1JYNVE2Oz7amrT272Qvy1a.ITR8qlQ-1795456833.3781636-1.0.1.1-U6wPkXw0wMQK24WN6CNVcON8uwBQurKxjqbL3V9V42mQr3_q6d9nAuo4by09D6l2OvNxNbmGKGLvwoq.peaqep3Sa2Heb4tqSsDJNoOmK4Jt6gya6k5_9URJqgGBHPzo; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:30:33 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=1jhtn27KAplJp1lReYiBSZqQ98.ThnSJipOvMjvoigc-1797113056.860077-1.0.1.1-JMf6QeyKpD5swX.bgfA0Zsevw1y.hFaecWpPNQRRnYv7Bhh.iZwDMSUpAF9yYyVi9HUi8XGyHEhr2wqgn2dhOZSIR71YDoUYsLLZ1mOJN4UNc3Bu4DfIplfHFE2hai1X; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:34:16 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

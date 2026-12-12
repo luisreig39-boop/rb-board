@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Dragonsoul-Sage?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f211d0f88a481d-LAX",
+      "cf-ray": "a69004f1997ef96f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 17:59:46 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:03:28 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=3,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=7QGf7p9B85Oroqjjan1kugnD0e.2Vz__tIWh8_w8O.U-1795456786.0799625-1.0.1.1-zwOmKYAmfvj7Jg2NrfVatP1d_TP.J2b7JWWYPqzRwjCWCVVhapAORNtKg01zb8vIZZWd_X92Y.VmcLE.KPI65hcKdRtbryfYs.w7T0DKFcFh6EIzw43HOOEzunt0FYdC; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:29:46 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=10,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ibpSLAoOdEfi5P7msjFH7.BeF47hGfd3WDfRF2mrQJE-1797113008.8949566-1.0.1.1-DuOsZWGIRENm6Xh9K6qfMLWScIASBKnq3W8UjNdRkIASR_SRpi.OKTXQcxxtFLGKuWpVaUAJYd2I4xbl8onReCUQ6W8Riyh90mHa51suIWLjnzuehgPD0qq44zpm_fWe; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:33:28 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

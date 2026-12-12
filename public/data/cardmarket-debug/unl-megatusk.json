@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Megatusk?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f2150c882fff3c-LAX",
+      "cf-ray": "a69008346ea7f96f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:01:58 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:05:42 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=2eBKNaz5t6kWK61xaVDIm0d4PU3LNuvWGl3jxQr9UCE-1795456918.4911888-1.0.1.1-kvWsvmWf38C9jILjl3fY2Q2fhlWoTuPy81UDje5vhQXMmE4gM65uvh3H1qtWORzq.GKI1vYYKYEsufjeCf.RBvD1kd6OnkKSsduuIuHSyzn6R1xeembD2Bj1DjRQjZOX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:31:58 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=2,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=gTw9UAzz8hkujFsQyfCto8bz4ael.ehwQZsEwo64auc-1797113142.4628832-1.0.1.1-y8.4MlRMyrrEnbyO1kDX3CeUIaWskCjopVIGpLZQjs6TUn_EgU2ZowB9MMnR5vVnShifTcURXVI081F0qQANm6krYW8zWEINNjfKjoWsmp4sWiQMR0aINqPf3cCSp90h; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:35:42 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

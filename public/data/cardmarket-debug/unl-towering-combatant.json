@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Towering-Combatant?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f21263a9aa481d-LAX",
+      "cf-ray": "a69005874fb32832-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:00:09 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:03:52 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=00O_TT0nCHbDURODxCdeMOldj8kE_XGId7zbkA2HLl4-1795456809.5478904-1.0.1.1-OZ_UQoeyIYERR8YQl2QSY_23chyjHxMenHRoxlotDjfehfy4st32vt3SvIuzqQE3YyV1XBX3XBeV1W3pSwTLwu2j.3yGe0faoy7Z7Uqu9.ep9mAeCc9UGs_8HDV3appR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:30:09 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=hH.yZuqCjxbFx99.HR4rSW_u.F5llTduOCHg6UotFLA-1797113032.8504326-1.0.1.1-WT6LQWh4aW3NWbM.7.QnTk_Ai4e66pwUydWx9Rb.W291nePehpEc9T.NlQIbSEjPKV56M2DkTg1qsUVhc9EQztPHhuakxXHSCCyk6SeZKuUdbvPSbKO8jkXeyUGnjCEQ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:33:52 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }

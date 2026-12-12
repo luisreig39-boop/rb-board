@@ -12,21 +12,20 @@
   },
   "url": "https://www.cardmarket.com/es/Riftbound/Products/Singles/Unleashed/Kinkou-Initiate?sellerCountry=10&language=1&minCondition=2&isFoil=Y",
   "parsed": {
-    "status": 403,
+    "status": 401,
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a5f21230fdc3ff3c-LAX",
+      "cf-ray": "a690055649e9f96f-SJC",
       "connection": "keep-alive",
-      "content-encoding": "br",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Mon, 23 Nov 2026 18:00:01 GMT",
+      "content-length": "24",
+      "content-type": "text/plain",
+      "date": "Sat, 12 Dec 2026 22:03:45 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=5,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=w6qpQvRKpCbJ38nuoutpq1W0NE2_XsNTNOWy33GWHEI-1795456801.436961-1.0.1.1-su_dfcY8iTXeNNdX3Ig0Js_gQa_LSSpRwmnOjFbGkfmMgxXHafaqNpUuIBZynkwHQ7Q0F8un4sEMauWAI5JCkOBHNWVfbFVVN5z2RhV9ZYZk1yJE4v.04VouRf2srL4s; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Mon, 23 Nov 2026 18:30:01 GMT",
-      "transfer-encoding": "chunked",
+      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=ncH7B6Fe.zHpvagT.SeeZn.BOAAXy.vcXNYdrDRp1Tk-1797113025.0083556-1.0.1.1-45aw2KtfIz8d.coDCAMC1aov7K0xxxymjDLPrqMhY24uADKtE_HfSqT0atMewENa1SSNgJjTkuFFfmSexoSE7CQQY2U7GRNE3wT4F24re84RAQofsuB6AOik3fDDnzy4; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sat, 12 Dec 2026 22:33:45 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
