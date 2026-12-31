@@ -16,16 +16,16 @@
     "ok": false,
     "headers": {
       "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "cf-ray": "a6980a67ccc44a33-LAX",
+      "cf-ray": "a729f5f0a8d31972-IAD",
       "connection": "keep-alive",
-      "content-length": "24",
-      "content-type": "text/plain",
-      "date": "Sun, 13 Dec 2026 21:25:18 GMT",
+      "content-length": "74",
+      "content-type": "text/html",
+      "date": "Thu, 31 Dec 2026 14:26:41 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "referrer-policy": "same-origin",
       "server": "cloudflare",
-      "server-timing": "cfEdge;dur=1,cfOrigin;dur=0",
-      "set-cookie": "__cf_bm=lGaTw0ai1DqryKuJzK.YyRkqTR64UyU4TGlkxtZObSI-1797197118.6821287-1.0.1.1-eRJRqt.qDeTxYRHSVoyvW3ZqOK4GVz8CzN.guBGUjMJRkJr_HwzcINPDbh3n11uOC.uhx6gzg62kCWMOVsBglU7UEYgibrM0Yg1KNyhl_1xIK0Z2gOcR.uctPAIqx1aT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Sun, 13 Dec 2026 21:55:18 GMT",
+      "server-timing": "cfEdge;dur=4,cfOrigin;dur=0",
+      "set-cookie": "__cf_bm=pPwxTQMPF50w.XU9lqZqmiD8isUe76h_7tRaEn4D6B4-1798727201.3858619-1.0.1.1-6f36nrBQJFbOcdCr8l.epDJmFNx6eDacJJwa6.91f4t8_k9O8T2MOdbCQFjO4kh1auxzSdGsJZt3WiUCRFtywezdLvWFuGHhKYI4FO3Ye8jmi5j_PZpBy2ezEarsGj2A; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=cardmarket.com; Expires=Thu, 31 Dec 2026 14:56:41 GMT",
       "vary": "accept-encoding",
       "x-frame-options": "SAMEORIGIN"
     }
